@@ -1,0 +1,36 @@
+{
+  "manufacturer": "Sierra Circuits (Standard FR4)",
+  "capabilities": {
+    "trace_width_by_copper_thickness": [
+      {
+        "max_copper_thickness_mm": 0.018,
+        "min_trace_width_mm": 0.1016
+      },
+      {
+        "max_copper_thickness_mm": 0.035,
+        "min_trace_width_mm": 0.1270
+      },
+      {
+        "max_copper_thickness_mm": 0.070,
+        "min_trace_width_mm": 0.2032
+      }
+    ],
+    "min_clearance_by_copper_thickness": [
+      {
+        "max_copper_thickness_mm": 0.018,
+        "min_clearance_mm": 0.1016
+      },
+      {
+        "max_copper_thickness_mm": 0.035,
+        "min_clearance_mm": 0.1270
+      },
+      {
+        "max_copper_thickness_mm": 0.070,
+        "min_clearance_mm": 0.2032
+      }
+    ],
+    "min_drill_diameter_mm": 0.20,
+    "min_annular_ring_mm": 0.125,
+    "min_via_diameter_mm": 0.45
+  }
+}

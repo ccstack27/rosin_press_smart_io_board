@@ -1,0 +1,82 @@
+name: KiCad CI
+
+# CI just calls the SAME scripts/build.py used locally (DRY: no duplicated logic).
+# The KiCad 9 container ships kicad-cli + python3, so no extra setup is needed.
+
+on:
+  push:
+    branches: [dev]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  # ---- CHECKED gate: PRs into main must pass ERC + DRC ---------------------- #
+  checked:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+    steps:
+      - uses: actions/checkout@v5
+      - name: Initialize KiCad global library tables
+        run: |
+          mkdir -p ~/.config/kicad/10.0
+          cp /usr/share/kicad/template/sym-lib-table ~/.config/kicad/10.0/sym-lib-table
+          cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
+      - name: Build (checked - gates on ERC/DRC)
+        run: python3 scripts/build.py --phase checked
+      - name: Upload docs + check reports for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checked-docs
+          path: |
+            build/schematic/
+            build/fab-docs/
+            build/reports/
+
+  # ---- dev pushes: keep docs building green, no gate ----------------------- #
+  preliminary:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/dev'
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+    steps:
+      - uses: actions/checkout@v5
+      - name: Initialize KiCad global library tables
+        run: |
+          mkdir -p ~/.config/kicad/10.0
+          cp /usr/share/kicad/template/sym-lib-table ~/.config/kicad/10.0/sym-lib-table
+          cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
+      - name: Build (preliminary - report only)
+        run: python3 scripts/build.py --phase preliminary
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preliminary-docs
+          path: build/
+
+  # ---- RELEASED: tag v* -> full fab package attached to a GitHub Release ---- #
+  released:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+    permissions:
+      contents: write        # required to create the Release
+    steps:
+      - uses: actions/checkout@v5
+      - name: Initialize KiCad global library tables
+        run: |
+          mkdir -p ~/.config/kicad/10.0
+          cp /usr/share/kicad/template/sym-lib-table ~/.config/kicad/10.0/sym-lib-table
+          cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
+      - name: Build (released - checked gate + zip package)
+        run: python3 scripts/build.py --phase released --rev "${GITHUB_REF_NAME}"
+      - name: Publish fab package to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/*.zip
