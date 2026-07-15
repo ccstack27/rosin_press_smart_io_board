@@ -1,0 +1,330 @@
+(kicad_wks
+	(version 20231118)
+	(generator "pl_editor")
+	(generator_version "10.0")
+	(setup
+		(textsize 1.5 1.5)
+		(linewidth 0.15)
+		(textlinewidth 0.15)
+		(left_margin 10)
+		(right_margin 10)
+		(top_margin 10)
+		(bottom_margin 10)
+	)
+	(rect
+		(name "")
+		(start 0 0 ltcorner)
+		(end 0 0)
+		(repeat 2)
+		(incrx 2)
+		(incry 2)
+	)
+	(line
+		(name "")
+		(start 50 2 ltcorner)
+		(end 50 0 ltcorner)
+		(repeat 30)
+		(incrx 50)
+	)
+	(tbtext "1"
+		(name "")
+		(pos 25 1 ltcorner)
+		(font
+			(size 1.3 1.3)
+		)
+		(repeat 100)
+		(incrx 50)
+	)
+	(line
+		(name "")
+		(start 50 2 lbcorner)
+		(end 50 0 lbcorner)
+		(repeat 30)
+		(incrx 50)
+	)
+	(tbtext "1"
+		(name "")
+		(pos 25 1 lbcorner)
+		(font
+			(size 1.3 1.3)
+		)
+		(repeat 100)
+		(incrx 50)
+	)
+	(line
+		(name "")
+		(start 0 50 ltcorner)
+		(end 2 50 ltcorner)
+		(repeat 30)
+		(incry 50)
+	)
+	(tbtext "A"
+		(name "")
+		(pos 1 25 ltcorner)
+		(font
+			(size 1.3 1.3)
+		)
+		(justify center)
+		(repeat 100)
+		(incry 50)
+	)
+	(line
+		(name "")
+		(start 0 50 rtcorner)
+		(end 2 50 rtcorner)
+		(repeat 30)
+		(incry 50)
+	)
+	(tbtext "A"
+		(name "")
+		(pos 1 25 rtcorner)
+		(font
+			(size 1.3 1.3)
+		)
+		(justify center)
+		(repeat 100)
+		(incry 50)
+	)
+	(tbtext "${ISSUE_DATE}"
+		(name "")
+		(pos 73.2502 6.9002)
+	)
+	(line
+		(name "")
+		(start 110 5.5)
+		(end 2 5.5)
+	)
+	(tbtext "${KICAD_VERSION}"
+		(name "")
+		(pos 108.7502 4.1002)
+		(comment "Kicad version")
+	)
+	(line
+		(name "")
+		(start 110 8.5)
+		(end 2 8.5)
+	)
+	(tbtext "REV: ${REVISION}"
+		(name "")
+		(pos 24 6.9)
+		(font bold)
+	)
+	(tbtext "${PAPER}"
+		(name "")
+		(pos 101.7502 6.9002)
+		(comment "Paper format name")
+	)
+	(tbtext "${#}/${##}"
+		(name "")
+		(pos 20.0002 3.8502)
+		(comment "Sheet id")
+	)
+	(line
+		(name "")
+		(start 110.0002 16.0002)
+		(end 2.0002 16.0002)
+	)
+	(tbtext "TITLE: ${TITLE}"
+		(name "")
+		(pos 109.25 12.2)
+		(font
+			(size 3 3) bold italic)
+	)
+	(tbtext "${SHEETPATH}"
+		(name "")
+		(pos 99.7502 20.5002)
+	)
+	(tbtext "${COMPANY}"
+		(name "")
+		(pos 57.0002 31.0002)
+		(font
+			(size 2 2) bold)
+		(comment "Company name")
+	)
+	(tbtext "${COMMENT4}"
+		(name "")
+		(pos 91 23.5)
+		(comment "Comment 0")
+	)
+	(tbtext "${COMMENT3}"
+		(name "")
+		(pos 92.5002 26.5002)
+		(comment "Comment 1")
+	)
+	(tbtext "${COMMENT2}"
+		(name "")
+		(pos 92.0002 29.5002)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT1}"
+		(name "")
+		(pos 95.2502 32.5002)
+		(comment "Comment 3")
+	)
+	(line
+		(name "")
+		(start 90 8.5)
+		(end 90 5.5)
+	)
+	(line
+		(name "")
+		(start 26 8.5)
+		(end 26 2)
+	)
+	(line
+		(name "")
+		(start 110.0022 34.2572)
+		(end 2.1022 34.2572)
+		(linewidth 0.3)
+	)
+	(line
+		(name "")
+		(start 110.0022 31.0072)
+		(end 58.2522 31.0072)
+	)
+	(line
+		(name "")
+		(start 110.0022 28.0072)
+		(end 2.0022 28.0072)
+	)
+	(line
+		(name "")
+		(start 110.0022 25.0072)
+		(end 2.0022 25.0072)
+	)
+	(tbtext "DRAWN BY:"
+		(name "")
+		(pos 108.752 32.507)
+		(font bold)
+	)
+	(tbtext "DESIGNED BY:"
+		(name "")
+		(pos 108.7522 29.5072)
+		(font bold)
+	)
+	(tbtext "CHECKED BY:"
+		(name "")
+		(pos 108.7522 26.5072)
+		(font bold)
+	)
+	(tbtext "APPROVED BY:"
+		(name "")
+		(pos 108.7522 23.5072)
+		(font bold)
+	)
+	(line
+		(name "")
+		(start 110.0022 22.2572)
+		(end 2.0022 22.2572)
+	)
+	(line
+		(name "")
+		(start 58.2522 22.2572)
+		(end 58.2522 34.2572)
+	)
+	(line
+		(name "")
+		(start 26.5022 22.2572)
+		(end 26.5022 28.0072)
+	)
+	(tbtext "DATE:"
+		(name "")
+		(pos 24.752 26.507)
+		(font italic)
+	)
+	(tbtext "DATE:"
+		(name "")
+		(pos 24.752 23.507)
+		(font italic)
+	)
+	(tbtext "SIGNATURE:"
+		(name "")
+		(pos 56.752 26.507)
+		(font italic)
+	)
+	(tbtext "SIGNATURE:"
+		(name "")
+		(pos 56.752 23.507)
+		(font italic)
+	)
+	(tbtext "${COMMENT7}"
+		(name "")
+		(pos 17.752 26.507)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT8}"
+		(name "")
+		(pos 17.752 23.507)
+		(comment "Comment 2")
+	)
+	(line
+		(name "")
+		(start 110.0022 34.2572)
+		(end 141.0022 34.2572)
+		(linewidth 0.3)
+	)
+	(line
+		(name "")
+		(start 141.0022 34.2572)
+		(end 141.0022 2.1072)
+		(linewidth 0.3)
+	)
+	(line
+		(name "")
+		(start 110.0022 2.1072)
+		(end 110.0022 34.2572)
+	)
+	(tbtext "SHEET:"
+		(name "")
+		(pos 108.8522 20.4072)
+		(font bold)
+	)
+	(tbtext "SIZE:"
+		(name "")
+		(pos 108.7522 7.0072)
+		(font bold)
+	)
+	(tbtext "ISSUE DATE:"
+		(name "")
+		(pos 88.5022 7.0072)
+		(font bold)
+	)
+	(tbtext "ID:"
+		(name "")
+		(pos 24.0022 3.7572)
+		(font bold)
+	)
+	(line
+		(name "")
+		(start 74.5022 5.5072)
+		(end 74.5022 2.0072)
+	)
+	(tbtext "STATUS: ${COMMENT6}"
+		(name "")
+		(pos 72.252 3.757)
+		(font bold)
+	)
+	(tbtext "FILE:"
+		(name "")
+		(pos 108.752 17.757)
+		(font bold)
+	)
+	(tbtext "${FILENAME}"
+		(name "")
+		(pos 101.7502 17.8002)
+	)
+	(tbtext "${COMMENT5}"
+		(name "")
+		(pos 47.5002 6.8002)
+	)
+	(tbtext "FAB:"
+		(name "")
+		(pos 54.0022 7.0072)
+		(font bold)
+	)
+	(line
+		(name "")
+		(start 55.5022 8.5072)
+		(end 55.5022 5.5072)
+	)
+)
