@@ -1,0 +1,43 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "52dd98d3-cffc-4215-9e19-c21f1569bb9c")
+	(paper "A4")
+	(title_block
+		(date "2026-07-16")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "mnc_standard_temp.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WADE+0eAEblcyDgWjeUV84PpdEKUQK9BTlsAnBrV9rm8nHANmcww0sw4G0AaQBoAE7dQ2ad
+				SV12Non61uI+YZjnkkjuTtalcu+SYyp3CDRqWp0cQVosbfYnkwy3Tuqh7RlVmRxJhjur59Z42qu8
+				CwATaucTnbRiG2z05A3JhLkut6gzmUEGrtZqn76T5XjSOVUABASnkWrjETvjqBAchzkE803mUqns
+				1Jltk6N1QvHACr5sGN3Cg9x553VaK6WIqfnT+9NuLxx2jA22gKDnImitWTpvMnec9Rn3CSW677Vj
+				/XXK4XBotQXAJstP9ft+Kk1YxXyv8ubsS+19p5e10h1yfN9iNuVvb30E/aq9v6V32veahRMsYZGi
+				qVQu3r9uNzPpPgll8ZTeSR+BeITdF2L8ADsjSdyjG6zbn1/9/kTgSOiFWvWMvnMOgZeb1p9SOung
+				8BpgvsWSLj+us0n8agV/3echlRzP3nMRPHHBlQGB4XL3KrqGtmX3KeWwpJtsEa9xf/6meQIMwb/z
+				ZhuD3slxTueGNdmkXM3orFm13FY3q11csYSd1T6Bw47L3l4ole/rNMgCPxa/MfDE4YGYsSUyCp9g
+				ugrjPvf3J3errdv9mVn/f+0vwgaA6aAhTYeohCQpSNoMcESGxIjoAQweb4uTHUZADbDpLrB6ZcsE
+				VKNSAwfG5bUpwUokgzyCxZFxAv0hDoHPLnyl3QwY3mv5uEB3rHpNAGCcaWxgE8lJNEBJDF9u2CdB
+				PbXMHHMZR2TyIWNjmoX0CsMguYLk0qbz38cxbArMNBzl5WSpPI4hlqAfLM7myB1f68QM6TmD9zVw
+				dU5uMs8QG7Dz9R44DpEliUayokLjfZdhtM6FNb2SQdAh+5j7fE7GmNCdlmSROt9S0GXpsMwfVF3C
+				cnyxuiwlp80Ei6HuKuPeaGhGbHVAbrLOXsfoUDNlgWMHZBSRNMpsy809oKktVrtj/+DQsSUGIjdb
+				e0wsTzbc4kKwXjC8UM9rDOUFrr9oXZDHgExzALn5CrA5QOLo7gZZo/ZAUsqaAHiMJ8lluM8DokpB
+				00s/2I8HtRGlrhCAqvn6wBS2w+WBQTAEqCc1q+JF4oCjyOMfdC9ncIY6z94307G67YEsKHMamAmV
+				JyIk2KYtHO3MYQBTYGASCszAEn6J46y9T4qpOsZ05OQTlaJjgvLZVG4iqXP01NQeEkT0h+kf6ih6
+				d4AH7MYNzrH1GdmERVro+vf+JzfUcukkDjynmoQUAOqBdYCHgeY7HNLvJFoz9AIQuYaX3aRqhbQc
+				RkhGz+cIYw0l2vTsLR8r8YECa8hH0C0vjaCOgakC|
+			)
+			(checksum "3C3B517C6B04DD4BDFE21D98B1FADD6B")
+		)
+	)
+)

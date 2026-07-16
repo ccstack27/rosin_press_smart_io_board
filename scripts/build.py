@@ -50,8 +50,8 @@ DESIGN_DIRNAME = "01_design_files"                    # where the KiCad project 
 
 # BOM columns pulled from the schematic (KiCad field tokens are literal here;
 # no shell expansion happens because we pass argument lists, not shell strings).
-BOM_FIELDS = "Reference,Value,Footprint,${QUANTITY},MPN,Manufacturer"
-BOM_LABELS = "Designator,Value,Footprint,Qty,MPN,Manufacturer"
+BOM_FIELDS = "Reference,Value,Footprint,${QUANTITY},Part Number,Manufacturer"
+BOM_LABELS = "Designator,Value,Footprint,Qty,Part Number,Manufacturer"
 BOM_GROUP_BY = "Value,Footprint"
 
 # Phase ordering. Each phase does everything the phases before it do.
