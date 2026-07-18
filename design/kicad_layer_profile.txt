@@ -1,0 +1,14 @@
+User.1  --> User.FDNP (front do not place)
+User.2  --> User.BDNP (back do not place)
+User.3  --> User.FTesting (front testing)
+User.4  --> User.BTesting (back testing)
+User.5  --> User.DrillMap
+User.6  --> User.DesignCalc
+User.7  --> User.FAssemblyNotes
+User.8  --> User.BAssemblyNotes
+User.9  --> User.ManufacturerNotes
+User.10 --> User.PhysicalStackup
+User.11 --> User.ThermalDesign
+User.12 --> User.MechDrawing1
+User.13 --> User.MechDrawing2
+User.14 --> User.MechDrawing3

@@ -48,7 +48,7 @@ import csv
 import re
 import secrets
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 # Unicode-safe stdout on Windows terminals.
@@ -101,6 +101,7 @@ DEFAULT_CONFIG = {
         "paypal_link": "paypal.me/carlojhonc",
         "paypal_qr_path": "paypal_qr.jpeg",
         "thank_you_message": "I truly appreciate your support and value your trust in us.",
+        "payment_due_days": 30,
         "invoice_prefix": "CJC",
         "invoice_registry": {},
     },
@@ -1107,232 +1108,180 @@ def _persist_config(cfg: dict) -> None:
 
 
 def _render_invoice(model: dict, path: Path) -> None:
-    """Render an A5 slate/navy invoice PDF (reportlab Platypus). Ported from the
-    Billing_Generator reference, with both PayPal and Wise payment blocks."""
+    """Render a text/monospace letter-sized invoice PDF matching the timesheet styling."""
     try:
         import os
-
-        from reportlab.lib import colors
-        from reportlab.lib.pagesizes import A5
-        from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
-        from reportlab.platypus import (Image, Paragraph, SimpleDocTemplate,
-                                        Spacer, Table, TableStyle)
+        from reportlab.lib.pagesizes import letter
+        from reportlab.lib.units import inch
+        from reportlab.pdfgen import canvas
     except ImportError:
         die("PDF invoice needs reportlab. Install it: py -m pip install reportlab.")
 
-    margin = 28
-    doc = SimpleDocTemplate(str(path), pagesize=A5, leftMargin=margin,
-                            rightMargin=margin, topMargin=margin, bottomMargin=margin)
+    def hline(ch, widths):
+        return "+" + "+".join(ch * (w + 2) for w in widths) + "+"
 
-    styles = getSampleStyleSheet()
-    # Palette: Slate & Navy theme with Sky-blue accent.
-    primary_color = colors.HexColor("#1E293B")
-    navy_color = colors.HexColor("#1E3A8A")
-    accent_color = colors.HexColor("#0284C7")
-    text_dark = colors.HexColor("#334155")
-    text_light = colors.HexColor("#64748B")
-    bg_light = colors.HexColor("#F8FAFC")
-    bg_dark_box = colors.HexColor("#0F172A")
-    border_color = colors.HexColor("#E2E8F0")
+    def cell_line(cells, widths, alignments=None):
+        if alignments is None:
+            alignments = ["left"] * len(widths)
+        parts = []
+        for c, w, align in zip(cells, widths, alignments):
+            if align == "right":
+                parts.append(" " + c.rjust(w) + " ")
+            else:
+                parts.append(" " + c.ljust(w) + " ")
+        return "|" + "|".join(parts) + "|"
 
-    style_normal = ParagraphStyle('NormalCustom', parent=styles['Normal'],
-                                  fontName='Helvetica', fontSize=8, leading=10, textColor=text_dark)
+    def wrap_cell(c, w):
+        lines = []
+        for part in str(c).split("\n"):
+            lines.extend(_wrap_text(part, w))
+        return lines
 
-    story = []
-    col_w_header = [203, 160]
+    def ascii_table(headers, rows, widths, alignments=None):
+        out = [hline("-", widths), cell_line(headers, widths), hline("=", widths)]
+        for row in rows:
+            wrapped = [wrap_cell(c, w) for c, w in zip(row, widths)]
+            for i in range(max(len(x) for x in wrapped)):
+                row_cells = [w[i] if i < len(w) else "" for w in wrapped]
+                out.append(cell_line(row_cells, widths, alignments))
+        out.append(hline("-", widths))
+        return out
 
-    # SENDER (left) + INVOICE INFO (right)
-    sender_address_formatted = model["sender_address"].replace('\n', '<br/>')
-    sender_html = (
-        f"<font name='Helvetica-Bold' size=11 color='{primary_color.hexval()}'>{model['sender_name']}</font><br/>"
-        f"<font color='{text_light.hexval()}' size=7.5>{model['sender_title']}</font><br/>"
-        f"<font color='{text_dark.hexval()}' size=8>"
-        f"{sender_address_formatted}<br/>"
-        f"{model['sender_email']} | {model['sender_phone']}"
-        f"</font>"
-    )
-    p_sender = Paragraph(sender_html, style_normal)
-
-    p_right_info = Paragraph(
-        f"<div align='right'>"
-        f"<font size=20 color='{navy_color.hexval()}'><b>INVOICE</b></font><br/>"
-        f"<spacer length=6/>"
-        f"<font size=8 color='{text_dark.hexval()}'>"
-        f"<b>Invoice No:</b> {model['invoice_number']}<br/>"
-        f"<b>Date:</b> {model['invoice_date']}<br/>"
-        f"<b>Period:</b> {model['period_mdy']}"
-        f"</font></div>",
-        style_normal,
-    )
-
-    header_table = Table([[p_sender, p_right_info]], colWidths=col_w_header)
-    header_table.setStyle(TableStyle([
-        ('VALIGN', (0, 0), (-1, -1), 'TOP'),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 0),
-        ('TOPPADDING', (0, 0), (-1, -1), 0),
-        ('LEFTPADDING', (0, 0), (-1, -1), 0),
-        ('RIGHTPADDING', (0, 0), (-1, -1), 0),
-    ]))
-    story.append(header_table)
-    story.append(Spacer(1, 10))
-
-    # Accent separator bar.
-    sep_table = Table([[""]], colWidths=[363], rowHeights=[2])
-    sep_table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (0, 0), accent_color),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 0),
-        ('TOPPADDING', (0, 0), (-1, -1), 0),
-    ]))
-    story.append(sep_table)
-    story.append(Spacer(1, 12))
-
-    # BILL TO
-    client_address_formatted = (model["client_address"].replace('\n', '<br/>')
-                                if model["client_address"] else "No Address Provided")
-    billed_to_html = (
-        f"<font color='{text_light.hexval()}' size=7><b>INVOICE TO:</b></font><br/>"
-        f"<font size=9.5 color='{primary_color.hexval()}'><b>{model['client_name']}</b></font><br/>"
-        f"<font color='{text_dark.hexval()}' size=8>{client_address_formatted}</font>"
-    )
-    bill_table = Table([[Paragraph(billed_to_html, style_normal)]], colWidths=[363])
-    bill_table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (0, 0), bg_light),
-        ('BOX', (0, 0), (0, 0), 0.5, border_color),
-        ('TOPPADDING', (0, 0), (-1, -1), 8),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 8),
-        ('LEFTPADDING', (0, 0), (-1, -1), 10),
-        ('RIGHTPADDING', (0, 0), (-1, -1), 10),
-    ]))
-    story.append(bill_table)
-    story.append(Spacer(1, 14))
-
-    # ITEMS TABLE (one synthesized row)
-    col_w_items = [203, 50, 50, 60]
-    hours, rate, amount = model["hours"], model["rate"], model["amount"]
-    p_desc = Paragraph(
-        f"<b>{model['job_description']}</b><br/>"
-        f"<font size=7 color='{text_light.hexval()}'>"
-        f"{model['job_details_note']}{model['period_display']}."
-        f"</font>",
-        style_normal,
-    )
-    table_data = [
-        [Paragraph("<font color='white'><b>Description</b></font>", style_normal),
-         Paragraph("<font color='white'><b>Hours</b></font>", style_normal),
-         Paragraph("<font color='white'><b>Rate (USD)</b></font>", style_normal),
-         Paragraph("<font color='white'><b>Amount</b></font>", style_normal)],
-        [p_desc,
-         Paragraph(f"{hours:.2f} hrs", style_normal),
-         Paragraph(f"${rate:.2f}/hr", style_normal),
-         Paragraph(f"<b>${amount:,.2f}</b>", style_normal)],
-    ]
-    items_table = Table(table_data, colWidths=col_w_items)
-    items_table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), primary_color),
-        ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
-        ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
-        ('TOPPADDING', (0, 0), (-1, 0), 6),
-        ('BOTTOMPADDING', (0, 0), (-1, 0), 6),
-        ('LEFTPADDING', (0, 0), (-1, 0), 8),
-        ('RIGHTPADDING', (0, 0), (-1, 0), 8),
-        ('BACKGROUND', (0, 1), (-1, 1), colors.white),
-        ('VALIGN', (0, 1), (-1, 1), 'TOP'),
-        ('TOPPADDING', (0, 1), (-1, 1), 8),
-        ('BOTTOMPADDING', (0, 1), (-1, 1), 8),
-        ('LEFTPADDING', (0, 1), (-1, 1), 8),
-        ('RIGHTPADDING', (0, 1), (-1, 1), 8),
-        ('BOX', (0, 0), (-1, -1), 0.5, border_color),
-        ('INNERGRID', (0, 0), (-1, -1), 0.5, border_color),
-    ]))
-    story.append(items_table)
-    story.append(Spacer(1, 16))
-
-    # PAYMENT (both methods) + TOTAL DUE card
-    col_w_footer = [213, 150]
-
-    def _qr_image(path_str: str, label: str):
-        resolved = _resolve_asset(path_str)
-        if not os.path.exists(resolved):
-            warn(f"{label} QR not found at {resolved} - omitting it.")
-            return ""
+    c = canvas.Canvas(str(path), pagesize=letter)
+    W, H = letter
+    ml, mt, lh = 0.6 * inch, 0.6 * inch, 14
+    
+    # Title
+    c.setFont("Courier-Bold", 20)
+    c.drawCentredString(W / 2, H - mt, "INVOICE")
+    
+    # Sender details (left side)
+    y = H - mt - 0.45 * inch
+    c.setFont("Courier-Bold", 10)
+    c.drawString(ml, y, model["sender_name"])
+    y -= 12
+    c.setFont("Courier", 9)
+    c.drawString(ml, y, model["sender_title"])
+    y -= 12
+    for line in model["sender_address"].split("\n"):
+        c.drawString(ml, y, line.strip())
+        y -= 12
+    c.drawString(ml, y, f"{model['sender_email']} | {model['sender_phone']}")
+    
+    # Invoice details (right side)
+    rx = W - ml - 2.8 * inch
+    ry = H - mt - 0.45 * inch
+    c.setFont("Courier-Bold", 10)
+    c.drawString(rx, ry, "INVOICE INFO")
+    ry -= 12
+    c.setFont("Courier", 9)
+    c.drawString(rx, ry, f"Invoice No: {model['invoice_number']}")
+    ry -= 12
+    c.drawString(rx, ry, f"Date:       {model['invoice_date']}")
+    ry -= 12
+    c.drawString(rx, ry, f"Due Date:   {model['due_date']}")
+    ry -= 12
+    c.drawString(rx, ry, f"Period:     {model['period_mdy']}")
+    
+    # Move to the Billed To / Client section
+    y = min(y, ry) - 0.25 * inch
+    
+    # Horizontal line separator
+    c.setLineWidth(1)
+    c.setStrokeColorRGB(0.5, 0.5, 0.5)  # gray separator line
+    c.line(ml, y, W - ml, y)
+    y -= 0.2 * inch
+    
+    # Billed To
+    c.setFont("Courier-Bold", 10)
+    c.drawString(ml, y, "INVOICE TO:")
+    y -= 12
+    c.setFont("Courier-Bold", 10)
+    c.drawString(ml, y, model["client_name"])
+    y -= 12
+    c.setFont("Courier", 9)
+    if model["client_address"]:
+        for line in model["client_address"].split("\n"):
+            c.drawString(ml, y, line.strip())
+            y -= 12
+    else:
+        c.drawString(ml, y, "No Address Provided")
+        y -= 12
+        
+    y -= 0.15 * inch
+    
+    # Items Table
+    headers = ["Description", "Hours", "Rate", "Amount"]
+    widths = [48, 11, 11, 11]  # sum = 81 + 13 = 94 chars (fits in printable width)
+    alignments = ["left", "right", "right", "right"]
+    
+    desc_text = f"{model['job_description']}\n{model['job_details_note']}{model['period_display']}."
+    hours_str = f"{model['hours']:.2f} hrs"
+    rate_str = f"${model['rate']:.2f}/hr"
+    amount_str = f"${model['amount']:,.2f}"
+    
+    table_rows = [[desc_text, hours_str, rate_str, amount_str]]
+    
+    for i, line in enumerate(ascii_table(headers, table_rows, widths, alignments)):
+        c.setFont("Courier-Bold" if i == 1 else "Courier", 9)
+        c.drawString(ml, y, line)
+        y -= 11
+        
+    y -= 0.15 * inch
+    
+    # Due notice
+    due_notice_text = f"Note: Invoice is due {model['payment_due_days']} days starting from the day billing is received."
+    c.setFont("Courier-Oblique", 9)
+    c.drawString(ml, y, due_notice_text)
+    y -= 0.3 * inch
+    
+    # Payment details & Total Due
+    ty = y
+    c.setFont("Courier-Bold", 10)
+    c.drawString(ml, ty, "PAYMENT DETAILS")
+    c.drawString(rx, ty, "TOTAL DUE")
+    
+    ty -= 14
+    c.setFont("Courier", 9)
+    c.drawString(ml, ty, "PayPal: " + model["paypal_link"])
+    
+    c.setFont("Courier-Bold", 14)
+    total_val = f"{model['currency']} ${model['amount']:,.2f}"
+    c.drawString(rx, ty, total_val)
+    
+    ty -= 14
+    c.setFont("Courier", 9)
+    c.drawString(ml, ty, "Wise:   " + model["wise_link"])
+    
+    ty -= 14
+    c.setFont("Courier-Oblique", 8)
+    for line in _wrap_text(model["thank_you_message"], 40):
+        c.drawString(rx, ty, line)
+        ty -= 9
+    
+    ty -= 5
+    
+    # Draw QR Codes side-by-side if they exist
+    qr_size = 72
+    qr_y = ty - qr_size
+    
+    # Draw PayPal QR
+    paypal_resolved = _resolve_asset(model["paypal_qr_path"])
+    if os.path.exists(paypal_resolved):
         try:
-            img = Image(str(resolved), width=72, height=72)
-            img.hAlign = 'LEFT'
-            return img
-        except Exception as e:  # pragma: no cover - malformed image
-            warn(f"could not load {label} QR ({resolved}): {e} - omitting it.")
-            return ""
-
-    paypal_img = _qr_image(model["paypal_qr_path"], "PayPal")
-    wise_img = _qr_image(model["wise_qr_path"], "Wise")
-
-    p_pay_title = Paragraph(
-        f"<font size=8 color='{navy_color.hexval()}'><b>PAYMENT DETAILS</b></font><br/>"
-        f"<font size=7 color='{text_dark.hexval()}'>Pay via PayPal or Wise using the "
-        f"link or QR code below:</font>",
-        style_normal,
-    )
-    p_paypal = Paragraph(
-        f"<font size=7.5 color='{text_dark.hexval()}'><b>PayPal</b><br/>"
-        f"<font color='{accent_color.hexval()}'><b>{model['paypal_link']}</b></font></font>",
-        style_normal,
-    )
-    p_wise = Paragraph(
-        f"<font size=7.5 color='{text_dark.hexval()}'><b>Wise</b><br/>"
-        f"<font color='{accent_color.hexval()}'><b>{model['wise_link']}</b></font></font>",
-        style_normal,
-    )
-    pay_data = [
-        [p_pay_title, ""],
-        [p_paypal, paypal_img],
-        [p_wise, wise_img],
-    ]
-    payment_cell = Table(pay_data, colWidths=[136, 77])
-    payment_cell.setStyle(TableStyle([
-        ('SPAN', (0, 0), (1, 0)),
-        ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 4),
-        ('TOPPADDING', (0, 0), (-1, -1), 4),
-        ('LEFTPADDING', (0, 0), (-1, -1), 0),
-        ('RIGHTPADDING', (0, 0), (-1, -1), 0),
-    ]))
-
-    p_total_label = Paragraph(
-        "<div align='center'><font size=7.5 color='#94A3B8'><b>TOTAL DUE</b></font></div>",
-        style_normal,
-    )
-    p_total_val = Paragraph(
-        f"<div align='center'><font size=14 color='white'><b>{model['currency']} ${amount:,.2f}</b></font></div>",
-        style_normal,
-    )
-    total_box_table = Table([[p_total_label], [p_total_val]], colWidths=[150], rowHeights=[18, 22])
-    total_box_table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, -1), bg_dark_box),
-        ('ALIGN', (0, 0), (-1, -1), 'CENTER'),
-        ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
-        ('BOX', (0, 0), (-1, -1), 1, primary_color),
-        ('TOPPADDING', (0, 0), (-1, -1), 4),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 4),
-        ('LEFTPADDING', (0, 0), (-1, -1), 0),
-        ('RIGHTPADDING', (0, 0), (-1, -1), 0),
-    ]))
-    p_thank_you = Paragraph(
-        f"<spacer length=8/><div align='right'>"
-        f"<font size=7 color='{text_light.hexval()}'>{model['thank_you_message']}</font></div>",
-        style_normal,
-    )
-
-    footer_table = Table([[payment_cell, [total_box_table, p_thank_you]]], colWidths=col_w_footer)
-    footer_table.setStyle(TableStyle([
-        ('VALIGN', (0, 0), (-1, -1), 'TOP'),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 0),
-        ('TOPPADDING', (0, 0), (-1, -1), 0),
-        ('LEFTPADDING', (0, 0), (-1, -1), 0),
-        ('RIGHTPADDING', (0, 0), (-1, -1), 0),
-    ]))
-    story.append(footer_table)
-
-    doc.build(story)
+            c.drawImage(str(paypal_resolved), ml, qr_y, width=qr_size, height=qr_size)
+        except Exception as e:
+            warn(f"could not load PayPal QR: {e}")
+            
+    # Draw Wise QR
+    wise_resolved = _resolve_asset(model["wise_qr_path"])
+    if os.path.exists(wise_resolved):
+        try:
+            c.drawImage(str(wise_resolved), ml + 90, qr_y, width=qr_size, height=qr_size)
+        except Exception as e:
+            warn(f"could not load Wise QR: {e}")
+            
+    c.save()
 
 
 def cmd_bill(args: argparse.Namespace) -> None:
@@ -1369,6 +1318,10 @@ def cmd_bill(args: argparse.Namespace) -> None:
         except ValueError:
             return iso
 
+    due_days = int(billing.get("payment_due_days", 30))
+    due_dt = datetime.now() + timedelta(days=due_days)
+    due_date_str = due_dt.strftime("%B %d, %Y")
+
     model = {
         "sender_name": billing["sender_name"],
         "sender_title": billing["sender_title"],
@@ -1379,6 +1332,8 @@ def cmd_bill(args: argparse.Namespace) -> None:
         "client_address": billing.get("client_address", ""),
         "invoice_number": invoice_number,
         "invoice_date": datetime.now().strftime("%B %d, %Y"),
+        "payment_due_days": due_days,
+        "due_date": due_date_str,
         "period_display": f"{_disp(lo)} - {_disp(hi)}",
         "period_mdy": f"{_mdy(lo)} - {_mdy(hi)}",
         "job_description": billing["job_description"],

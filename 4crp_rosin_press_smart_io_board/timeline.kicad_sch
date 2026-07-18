@@ -1,0 +1,105 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "58db83a2-8995-4f59-add6-cabc8d9ac660")
+	(paper "A4")
+	(title_block
+		(date "2026-07-16")
+		(rev "${REV}")
+		(company "${COMPANY}")
+		(comment 1 "${DRAWN_BY}")
+		(comment 2 "${DESIGNED_BY}")
+		(comment 3 "${CHECKED_BY}")
+		(comment 4 "${APPROVED_BY}")
+		(comment 5 "${FAB_PRESET}")
+		(comment 6 "${STATUS}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 20.32 166.37)
+		(end 138.43 196.85)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5e87b293-ee95-443e-9b50-2cb675dedd80")
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 115.57)
+		(row_heights 3.81 20.32 3.81)
+		(uuid "bc038a62-69ce-4ddb-9dc5-f45cde4adfe0")
+		(cells
+			(table_cell "PROPRIETARY AND CONFIDENTIALITY NOTICE"
+				(exclude_from_sim no)
+				(at 21.59 167.64 0)
+				(size 115.57 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+				(uuid "f89a86c6-6567-4f5a-b540-9de08ef79674")
+			)
+			(table_cell "This document, including all schematic drawings, circuit designs, PCB layouts, bill of materials, and related technical specifications herein, contains confidential and proprietary information belonging to ${COMPANY}. This information is provided under a duty of confidence and solely for the authorized purpose of evaluating, testing, manufacturing, or maintaining the ${PROJ_TITLE}. By receiving or viewing this document, the recipient agrees: (1) to maintain this information in strict confidence; (2) not to copy, reproduce, modify, scan, digitize, transmit, or distribute this document, in whole or in part, without the express prior written consent of ${COMPANY}; and (3) not to use this information for any competitive purpose, or to reverse engineer, clone, or manufacture the assembly or parts shown herein. All rights under patent, copyright, trademark, and trade secret laws are reserved."
+				(exclude_from_sim no)
+				(at 21.59 171.45 0)
+				(size 115.57 20.32)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "fd0c7a2b-ce3c-472a-acdb-4cb2eba0cf22")
+			)
+			(table_cell "Copyright © 2026 ${COMPANY}. All Rights Reserved."
+				(exclude_from_sim no)
+				(at 21.59 191.77 0)
+				(size 115.57 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "0d4e04f2-0bed-44c1-a1ec-8349b9ae62a9")
+			)
+		)
+	)
+)

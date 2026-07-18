@@ -5,9 +5,746 @@
 	(uuid "52dd98d3-cffc-4215-9e19-c21f1569bb9c")
 	(paper "A4")
 	(title_block
+		(title "COVER PAGE")
 		(date "2026-07-16")
+		(rev "${REV}")
+		(company "${COMPANY}")
+		(comment 1 "${DRAWN_BY}")
+		(comment 2 "${DESIGNED_BY}")
+		(comment 3 "${CHECKED_BY}")
+		(comment 4 "${APPROVED_BY}")
+		(comment 5 "${FAB_PRESET}")
+		(comment 6 "${STATUS}")
 	)
 	(lib_symbols)
+	(rectangle
+		(start 20.32 166.37)
+		(end 138.43 196.85)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dea507ba-775a-4836-8dbc-97eaaca701ee")
+	)
+	(table
+		(column_count 2)
+		(border
+			(external no)
+			(header no)
+		)
+		(separators
+			(rows no)
+			(cols no)
+		)
+		(column_widths 148.59 104.14)
+		(row_heights 7.62 7.62)
+		(uuid "c98c16b1-ded0-4f71-95bb-7a85f7b07716")
+		(cells
+			(table_cell "${PROJ_TITLE}"
+				(exclude_from_sim no)
+				(at 21.59 21.59 0)
+				(size 148.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 5.08 5.08)
+						(thickness 1.016)
+						(bold yes)
+					)
+					(justify left)
+				)
+				(uuid "747000fd-e95b-461f-8e57-c3b8d66ba2af")
+			)
+			(table_cell "REV: ${REV}"
+				(exclude_from_sim no)
+				(at 170.18 21.59 0)
+				(size 104.14 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 5.08 5.08)
+						(thickness 1.016)
+						(bold yes)
+					)
+					(justify right top)
+				)
+				(uuid "ee159569-199d-41d8-ad86-8e033b4f1076")
+			)
+			(table_cell "PART NUMBER: ${PART_NUM}"
+				(exclude_from_sim no)
+				(at 21.59 29.21 0)
+				(size 148.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3175)
+						(italic yes)
+					)
+					(justify left)
+				)
+				(uuid "e6770c5c-297f-4860-bb07-e47e9aad1719")
+			)
+			(table_cell "ISSUE DATE: 7/17/2026"
+				(exclude_from_sim no)
+				(at 170.18 29.21 0)
+				(size 104.14 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify right)
+				)
+				(uuid "23879a5a-54df-4319-ad3e-14be970305fc")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 115.57)
+		(row_heights 3.81 20.32 3.81)
+		(uuid "d86c30f4-0bf5-42ab-b62f-82e059276eb4")
+		(cells
+			(table_cell "PROPRIETARY AND CONFIDENTIALITY NOTICE"
+				(exclude_from_sim no)
+				(at 21.59 167.64 0)
+				(size 115.57 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+				(uuid "f89a86c6-6567-4f5a-b540-9de08ef79674")
+			)
+			(table_cell "This document, including all schematic drawings, circuit designs, PCB layouts, bill of materials, and related technical specifications herein, contains confidential and proprietary information belonging to ${COMPANY}. This information is provided under a duty of confidence and solely for the authorized purpose of evaluating, testing, manufacturing, or maintaining the ${PROJ_TITLE}. By receiving or viewing this document, the recipient agrees: (1) to maintain this information in strict confidence; (2) not to copy, reproduce, modify, scan, digitize, transmit, or distribute this document, in whole or in part, without the express prior written consent of ${COMPANY}; and (3) not to use this information for any competitive purpose, or to reverse engineer, clone, or manufacture the assembly or parts shown herein. All rights under patent, copyright, trademark, and trade secret laws are reserved."
+				(exclude_from_sim no)
+				(at 21.59 171.45 0)
+				(size 115.57 20.32)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "fd0c7a2b-ce3c-472a-acdb-4cb2eba0cf22")
+			)
+			(table_cell "Copyright © 2026 ${COMPANY}. All Rights Reserved."
+				(exclude_from_sim no)
+				(at 21.59 191.77 0)
+				(size 115.57 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "0d4e04f2-0bed-44c1-a1ec-8349b9ae62a9")
+			)
+		)
+	)
+	(sheet
+		(at 233.68 100.33)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2cded5dc-178d-45cc-aa5b-128125093025")
+		(property "Sheetname" "System Block Diagram"
+			(at 233.68 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "system_block_diagram.kicad_sch"
+			(at 233.68 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 73.66)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6b1afbc8-7dff-4695-a6b3-70e441c7e63c")
+		(property "Sheetname" "Design Rationale"
+			(at 233.68 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "design_rationale.kicad_sch"
+			(at 233.68 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 118.11)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6f27c49b-bc95-4c46-8a29-af5d8a4bb2e7")
+		(property "Sheetname" "DFT and SWD"
+			(at 233.68 117.3984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dft_and_swd.kicad_sch"
+			(at 233.68 122.5046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 55.88)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8eaf1774-cbef-4182-9ed2-3a91c27709f8")
+		(property "Sheetname" "Revision History"
+			(at 233.68 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "revision_history.kicad_sch"
+			(at 233.68 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 46.99)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b2e5fc64-e74a-40bc-85b9-5f8ac455ced7")
+		(property "Sheetname" "Table of Contents"
+			(at 233.68 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "table_of_contents.kicad_sch"
+			(at 233.68 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 82.55)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b33493a1-fefb-437d-8e69-8ec8fd0bc419")
+		(property "Sheetname" "Trade-off Analysis"
+			(at 233.68 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "trade_off_analysis.kicad_sch"
+			(at 233.68 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 127)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ca409428-5a33-4f87-a100-ab8bb1f7e81e")
+		(property "Sheetname" "Firmware Dev Notes"
+			(at 233.68 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "firmware_dev_notes.kicad_sch"
+			(at 233.68 131.3946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 144.78)
+		(size 36.83 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cdaae520-a569-40b1-8c12-9ad2360219c2")
+		(property "Sheetname" "Root Circuit Schematic"
+			(at 233.68 144.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "root_circuit_schematics.kicad_sch"
+			(at 233.68 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 135.89)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d609be99-b5b1-4eb2-bb15-3f7dd2add801")
+		(property "Sheetname" "Renders"
+			(at 233.68 135.1784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "renders.kicad_sch"
+			(at 233.68 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 64.77)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e0a0b8e8-004e-4b76-aed0-ef5d39113937")
+		(property "Sheetname" "Project Design"
+			(at 233.68 64.0584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "project_design.kicad_sch"
+			(at 233.68 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 109.22)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f04eb4c5-d17d-45c9-b59f-acd888660e49")
+		(property "Sheetname" "Power Analysis"
+			(at 233.68 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_analysis.kicad_sch"
+			(at 233.68 113.6146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233.68 91.44)
+		(size 36.83 3.81)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe5b245f-aed3-43be-9064-2aaf42ddbe1d")
+		(property "Sheetname" "Timeline"
+			(at 233.68 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "timeline.kicad_sch"
+			(at 233.68 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c"
+					(page "7")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
