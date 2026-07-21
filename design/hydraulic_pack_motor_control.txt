@@ -1,0 +1,102 @@
+================================================================================
+HYDRAULIC PACK MOTOR CONTROL SYSTEM SPECIFICATION & OPERATION DESIGN
+================================================================================
+
+1. SYSTEM OVERVIEW
+------------------
+This document details the functional operation, control logic, signal flow, and 
+electrical rating specifications for the hydraulic pack motor control on the 
+Rosin Press Smart IO Board. 
+
+The system utilizes a DC motor driver to control the speed and direction of a 
+brushed DC motor embedded in a HAWE micro hydraulic power pack. The direction 
+of flow is controlled dynamically by reversing the motor's rotation.
+
+2. INPUT DEVICES & SIGNAL FLOW
+------------------------------
+The system accepts inputs from two operator interfaces:
+- HMI (Human-Machine Interface): Provides system state control (Enable/Disable, 
+  operating parameters, status monitoring, and safety overrides) over serial or 
+  digital communication lines to the MCU.
+- Joystick (Grayhill 68B-105-4): A rugged 1-axis Hall-effect joystick used for 
+  manual, proportional control of the press cylinder.
+  * Input Power (VDD): 5.0 V DC (from MCU board)
+  * Output Type: Ratiometric analog voltage
+  * Center Voltage (Neutral): 2.5 V
+  * Full Range: 0.5 V to 4.5 V
+
+3. MCU SIGNAL PROCESSING & OUTPUT LOGIC
+----------------------------------------
+The MCU acts as the central coordinator. It reads the joystick analog output 
+(0.5 V to 4.5 V) and HMI status commands, performs signal conditioning, and 
+generates a 0 V to 5 V analog control signal to command the DC motor driver.
+
+MCU Output Control Signal Logic:
+- Neutral / Stop Command: 2.5 V
+  * The motor driver remains idle, and the motor is stopped.
+  * A deadband of +/- 0.1 V (2.4 V to 2.6 V) should be implemented in firmware 
+    to prevent motor drift when the joystick is in the center position.
+- Forward Motor Movement (Above 2.5 V to 5.0 V):
+  * As the MCU output voltage increases from 2.5 V to 5.0 V, the motor rotates 
+    in the forward direction (anti-clockwise, directing hydraulic flow to Port A).
+  * Speed is proportionally scaled from 0% (at 2.5 V) to 100% (at 5.0 V).
+- Reverse Motor Movement (Below 2.5 V down to 0.0 V):
+  * As the MCU output voltage decreases from 2.5 V to 0.0 V, the motor rotates 
+    in the backward direction (clockwise, directing hydraulic flow to Port B).
+  * Speed is proportionally scaled from 0% (at 2.5 V) to 100% (at 0.0 V).
+
+4. MOTOR DRIVER RATINGS & REFERENCE SPECIFICATIONS
+--------------------------------------------------
+To design a robust, high-reliability controller, the ratings are based on both 
+the previous prototype implementation and the actual requirements of the HAWE 
+hydraulic motor.
+
+Reference Component (Previous Prototype Design):
+- Model: Pololu Jrk G2 24v13 (Part Number #3147 / DigiKey #2183-3147-ND)
+- Operating Voltage: 6.5 V to 40 V (Max recommended operating: 34 V)
+- Nominal System Voltage: 24 V DC
+- Continuous Current (No heatsink): 13 A
+- Peak Current: Not rated for long-term transients above nominal limit without shutdown.
+
+HAWE Hydraulic Pack Characteristics:
+- Model: HAWE HR080-R103-D45BK4W-160/160-1/8
+- Motor Configuration: Type D4 (24 V DC brushed motor, IP40/BK4W terminal connection)
+- Operating Pressure: Up to 160 bar (dual relief valve limits set to 160/160 bar)
+- Duty Cycle: Intermittent operation (S3 duty, typical run time ~2 minutes)
+- Nominal Power: 190 W to 300 W depending on peak load.
+  * At 190 W: ~7.9 A nominal current
+  * At 300 W: ~12.5 A nominal current
+- Startup Transient Current: Up to 80 A (stall/startup under pressure load)
+
+Proposed Smart IO Board Motor Driver Specifications:
+Because the HAWE pump operates at high pressures (up to 160 bar) where current 
+draw is near the upper limit of the Pololu 24v13, and the startup transient is 
+80 A, a driver with a higher rating is required for safety margin, reliability, 
+and thermal management.
+
+- Input Operating Voltage: 18 V to 36 V DC (suitable for 24 V nominal supply)
+- Continuous Output Current: >= 20 A (recommended: 21 A to 25 A continuous)
+- Peak Output Current (Short-term): >= 40 A to 80 A (to support startup motor stall 
+  currents under pressure without triggering overcurrent shutdown)
+- Control Interface: Bidirectional analog voltage input (0 V to 5 V, 2.5 V center)
+- Thermal Design: Copper pours on PCB for heatsinking and optional external heatsink/fan
+- Recommended Alternative Driver IC / Modules:
+  * Pololu Jrk G2 24v21 (Part #3148): 21 A continuous, 34 V max recommended operating voltage, 
+    direct drop-in upgrade with same signal interfaces.
+  * Discrete H-Bridge Controller: Design utilizing discrete H-bridge MOSFETs (e.g., 
+    N-channel MOSFETs rated at >= 40V, RDS(on) <= 3mOhm, with a dedicated gate driver) 
+    capable of delivering 25A continuous and 80A peak.
+
+5. SAFETY & FAULT HANDLING
+--------------------------
+- Integrated Over-Temperature: The HAWE motor contains an internal thermal switch 
+  (opens at 140 °C). The MCU must monitor this circuit (connected to an input pull-up) 
+  and disable the motor driver if the switch opens.
+- Overcurrent Protection: The motor driver or board design must include an overcurrent 
+  limit (trip threshold around 30A to 40A for steady-state, with blanking time for 
+  startup transients).
+- HMI Emergency Stop: HMI stop command or joystick signal loss (e.g., analog voltage 
+  dropping to 0V/floating due to broken wire) should immediately bring the motor 
+  driver control signal to 2.5V (stop) or shut down the driver enable pin.
+- Firmware Deadband: A deadband of 2.4 V to 2.6 V around the 2.5 V center neutral voltage 
+  prevents motor jitter or slow drift when joystick is untouched.

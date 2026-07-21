@@ -1,0 +1,51 @@
+================================================================================
+ANALOG INPUT: 4-20mA CURRENT LOOP RECEIVER CIRCUIT DESIGN
+================================================================================
+
+1. CIRCUIT OVERVIEW
+-------------------
+This document outlines the proposed receiver circuit design for the 4-20mA 
+analog input channels (used for pressure and temperature transmitters) on the 
+Rosin Press Smart IO Board. The circuit converts the loop current into a 
+proportional voltage while protecting the microcontroller (MCU) analog-to-digital 
+converter (ADC) inputs from overvoltage, transients, and miswiring.
+
+2. CIRCUIT SCHEMATIC SCHEME
+---------------------------
+      [ 24V Loop Power ] 
+             │
+      [ 4-20mA Sensor ]
+             │
+      Input Terminal (IN+) ────[ PTC Fuse ]───┬───────────[ R_filter ]─── To ADC Pin
+                                              │                │
+                                       [ Shunt Resistor ]  [ C_filter ]
+                                              │                │
+      Input Terminal (IN-) ───────────────────┴────────────────┴───────── AGND
+
+3. KEY COMPONENT SPECIFICATIONS & SELECTION
+-------------------------------------------
+- PTC Resettable Fuse (F1):
+  * Value: ~50mA to 100mA holding current.
+  * Purpose: Prevents destruction of the shunt resistor in case of direct short 
+    circuits to the +24V loop power supply.
+
+- Current Shunt Resistor (R_shunt):
+  * For 3.3V MCU ADCs (Recommended): 100 Ohm, 0.1% accuracy, Low Tempco (e.g., 25 ppm/°C).
+    - Voltage Range: 4mA -> 0.4V, 20mA -> 2.0V
+    - Power dissipation: Max 20mA^2 * 100 Ohm = 0.04W (well within a standard 0.125W or 0.25W resistor).
+  * For 5V MCU ADCs: 250 Ohm, 0.1% accuracy, Low Tempco.
+    - Voltage Range: 4mA -> 1.0V, 20mA -> 5.0V
+    - Power dissipation: Max 20mA^2 * 250 Ohm = 0.1W.
+
+- Low-Pass RC Filter (R_filter, C_filter):
+  * R_filter: 1k Ohm, 1% metal film.
+  * C_filter: 100nF ceramic capacitor.
+  * Purpose: Attenuates high-frequency noise. Cutoff frequency:
+    fc = 1 / (2 * pi * R * C) = 1.59 kHz.
+
+- Protection Diodes:
+  * TVS Diode: Transient Voltage Suppressor (e.g., SMAJ24A or SMAJ30A) across the 
+    input terminals to suppress high-voltage ESD and inductive switching spikes.
+  * Zener / Clamping Diode: A Zener diode (e.g., 3.3V or 5.1V depending on MCU I/O 
+    voltage) or dual Schottky clamping diodes connected to VCC and GND, placed 
+    before the ADC pin to clamp any overvoltage conditions.

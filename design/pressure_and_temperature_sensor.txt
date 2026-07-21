@@ -1,0 +1,35 @@
+================================================================================
+PRESSURE & TEMPERATURE SENSOR INTERFACE SPECIFICATIONS
+================================================================================
+
+1. OVERVIEW
+-----------
+This document outlines the interfacing design for the pressure and temperature 
+sensors connected to the Rosin Press Smart IO Board. Both sensors utilize a 
+standardized 4-20 mA current loop analog signal for robust, noise-immune data 
+transmission.
+
+2. PRESSURE TRANSMITTER
+-----------------------
+- Part Number: LPPT25-20-3000H (AutomationDirect AchieVe series)
+- Measurement Range: 0 to 3000 psig
+- Supply Voltage: 9 to 32 VDC (powered from the 24 VDC system rail)
+- Interface Type: 2-wire current loop (4-20 mA output)
+- Connection: M12 4-pin quick-disconnect
+- Transfer Function:
+  * 4 mA = 0 psig
+  * 20 mA = 3000 psig
+  * Pressure (psig) = (I_mA - 4) * 187.5
+
+3. TEMPERATURE TRANSMITTER (PT100 RTD)
+--------------------------------------
+- Sensor Element: 3-wire PT100 RTD (Platinum resistance temperature detector)
+- Interface Type: Transmitted via a 4-20 mA temperature transmitter/conditioner module.
+  * The 3-wire connection to the transmitter compensates for lead-wire resistance.
+  * The transmitter module outputs a 2-wire 4-20 mA loop signal to the board.
+- Supply Voltage: Powered from the 24 VDC system rail.
+- Transfer Function:
+  * 4 mA = T_min (e.g., 0 °C)
+  * 20 mA = T_max (e.g., 200 °C)
+  * Temperature (°C) = T_min + (I_mA - 4) * ((T_max - T_min) / 16)
+

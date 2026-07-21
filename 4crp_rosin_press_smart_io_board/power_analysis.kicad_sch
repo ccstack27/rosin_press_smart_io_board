@@ -31,6 +31,41 @@
 	(table
 		(column_count 1)
 		(border
+			(external no)
+			(header no)
+		)
+		(separators
+			(rows no)
+			(cols no)
+		)
+		(column_widths 125.73)
+		(row_heights 15.24)
+		(uuid "ca9b3b9f-5feb-4b8c-b7d2-06a65e38a9cf")
+		(cells
+			(table_cell "POWER ANALYSIS"
+				(exclude_from_sim no)
+				(at 20.32 19.05 0)
+				(size 125.73 15.24)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 5.08 5.08)
+						(thickness 1.016)
+						(bold yes)
+					)
+					(justify left)
+				)
+				(uuid "747000fd-e95b-461f-8e57-c3b8d66ba2af")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
 			(external yes)
 			(header no)
 			(stroke

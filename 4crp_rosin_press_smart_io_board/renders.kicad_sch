@@ -17,6 +17,18 @@
 	)
 	(lib_symbols)
 	(rectangle
+		(start 20.32 33.02)
+		(end 276.86 158.75)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0be195aa-2d96-4277-a0f3-83cfe7003d40")
+	)
+	(rectangle
 		(start 20.32 166.37)
 		(end 138.43 196.85)
 		(stroke
@@ -27,6 +39,61 @@
 			(type none)
 		)
 		(uuid "3daa6685-0464-4c7e-97c4-ef5501e09f29")
+	)
+	(polyline
+		(pts
+			(xy 190.5 95.25) (xy 276.86 95.25)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "51870c0e-c518-4fa5-bc97-775b922b5182")
+	)
+	(polyline
+		(pts
+			(xy 190.5 33.02) (xy 190.5 158.75)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "cdd9a718-8c58-4c50-a761-4391cbf398e8")
+	)
+	(table
+		(column_count 1)
+		(border
+			(external no)
+			(header no)
+		)
+		(separators
+			(rows no)
+			(cols no)
+		)
+		(column_widths 125.73)
+		(row_heights 15.24)
+		(uuid "55ec24e1-aaa2-4dd9-a2a3-7da384647005")
+		(cells
+			(table_cell "RENDERS"
+				(exclude_from_sim no)
+				(at 20.32 17.78 0)
+				(size 125.73 15.24)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 5.08 5.08)
+						(thickness 1.016)
+						(bold yes)
+					)
+					(justify left)
+				)
+				(uuid "747000fd-e95b-461f-8e57-c3b8d66ba2af")
+			)
+		)
 	)
 	(table
 		(column_count 1)
