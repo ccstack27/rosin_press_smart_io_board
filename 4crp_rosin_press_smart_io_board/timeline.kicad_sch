@@ -29,7 +29,7 @@
 		(uuid "5e87b293-ee95-443e-9b50-2cb675dedd80")
 	)
 	(table
-		(column_count 3)
+		(column_count 2)
 		(border
 			(external no)
 			(header no)
@@ -38,14 +38,14 @@
 			(rows no)
 			(cols no)
 		)
-		(column_widths 125.73 7.62 119.38)
-		(row_heights 15.24 124.46)
-		(uuid "4e68c2f9-4184-41ce-8ec0-bb83c253c069")
+		(column_widths 148.59 104.14)
+		(row_heights 7.62)
+		(uuid "4d0e8f29-8d63-4f32-aba5-c25e838c178b")
 		(cells
 			(table_cell "TIMELINE"
 				(exclude_from_sim no)
-				(at 20.32 20.32 0)
-				(size 125.73 15.24)
+				(at 20.32 19.05 0)
+				(size 148.59 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -63,27 +63,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 146.05 20.32 0)
-				(size 7.62 15.24)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 5.08 5.08)
-						(thickness 1.016)
-						(bold yes)
-					)
-					(justify left)
-				)
-				(uuid "732e1f50-dce0-4546-9634-631c148af91f")
-			)
-			(table_cell ""
-				(exclude_from_sim no)
-				(at 153.67 20.32 0)
-				(size 119.38 15.24)
+				(at 168.91 19.05 0)
+				(size 104.14 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -99,10 +80,34 @@
 				)
 				(uuid "ee159569-199d-41d8-ad86-8e033b4f1076")
 			)
-			(table_cell "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\n\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. "
+		)
+	)
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0.762)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 69.85 118.11 63.5)
+		(row_heights 6.35 10.16 10.16 10.16 10.16 10.16)
+		(uuid "8b5a3b7b-56aa-4a50-b5c4-33fd95381595")
+		(cells
+			(table_cell "MILESTONE"
 				(exclude_from_sim no)
-				(at 20.32 35.56 0)
-				(size 125.73 124.46)
+				(at 20.32 33.02 0)
+				(size 69.85 6.35)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -111,17 +116,15 @@
 				(effects
 					(font
 						(size 2.54 2.54)
-						(thickness 0.508)
-						(bold yes)
+						(thickness 0.4763)
 					)
-					(justify left top)
 				)
-				(uuid "c3216ed6-bd95-42e3-8579-b4e49ac8d27d")
+				(uuid "2db6b904-f89f-4d77-b75d-708def3db43f")
 			)
-			(table_cell ""
+			(table_cell "DELIVERABLE DESCRIPTION"
 				(exclude_from_sim no)
-				(at 146.05 35.56 0)
-				(size 7.62 124.46)
+				(at 90.17 33.02 0)
+				(size 118.11 6.35)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -132,14 +135,13 @@
 						(size 2.54 2.54)
 						(thickness 0.635)
 					)
-					(justify left top)
 				)
-				(uuid "16d94c33-2fe7-4a15-872e-af430e700222")
+				(uuid "e5d3603e-144f-4ab9-907d-18b6b52d28ad")
 			)
-			(table_cell "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+			(table_cell "ESTIMATED DELIVERY DATE"
 				(exclude_from_sim no)
-				(at 153.67 35.56 0)
-				(size 119.38 124.46)
+				(at 208.28 33.02 0)
+				(size 63.5 6.35)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -148,12 +150,265 @@
 				(effects
 					(font
 						(size 2.54 2.54)
-						(thickness 0.508)
-						(bold yes)
+						(thickness 0.635)
 					)
-					(justify left top)
 				)
-				(uuid "746e01ac-da3d-4737-85b5-a87542f2209c")
+				(uuid "15a36758-f930-4cc6-8393-25ac354b8b78")
+			)
+			(table_cell "Milestone 1 - DRAFT"
+				(exclude_from_sim no)
+				(at 20.32 39.37 0)
+				(size 69.85 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "d91fd6c6-7a57-4d23-8a41-655b92d679b3")
+			)
+			(table_cell "Schematics, Netlist, and BOM (without ERC/DRC verification)."
+				(exclude_from_sim no)
+				(at 90.17 39.37 0)
+				(size 118.11 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "ff4680f9-ad3b-4548-88a4-80cc4fce8945")
+			)
+			(table_cell "July 24, 2026 (GMT+8)"
+				(exclude_from_sim no)
+				(at 208.28 39.37 0)
+				(size 63.5 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "1fb68d03-798a-4cc8-8ed7-86d171df673b")
+			)
+			(table_cell "Milestone 2 - PRELIMINARY"
+				(exclude_from_sim no)
+				(at 20.32 49.53 0)
+				(size 69.85 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "30bbf438-1525-4cfc-a183-e1878c8d9daf")
+			)
+			(table_cell "Preliminary PCB and Schematic documents (without ERC/DRC), plus initial firmware drivers & BSP."
+				(exclude_from_sim no)
+				(at 90.17 49.53 0)
+				(size 118.11 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "c3fa3c9d-add7-46d5-98f2-09d88d7795f7")
+			)
+			(table_cell "August 14, 2026 (GMT+8)"
+				(exclude_from_sim no)
+				(at 208.28 49.53 0)
+				(size 63.5 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "9e68ed7f-c271-447c-a048-5960cac8d4d0")
+			)
+			(table_cell "Milestone 3 - CHECKED"
+				(exclude_from_sim no)
+				(at 20.32 59.69 0)
+				(size 69.85 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "10574920-d45a-4947-a5b6-c99691c2ca4a")
+			)
+			(table_cell "PCB and Schematic documents with full ERC and DRC checks complete, plus core firmware application logic."
+				(exclude_from_sim no)
+				(at 90.17 59.69 0)
+				(size 118.11 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "a7cc3470-bbf2-4d4e-9e42-2d3f508c2188")
+			)
+			(table_cell "August 21, 2026 (GMT+8)"
+				(exclude_from_sim no)
+				(at 208.28 59.69 0)
+				(size 63.5 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "13a3e26b-7d7c-44c1-afd2-a6d86b76ad15")
+			)
+			(table_cell "Milestone 4 - RELEASED"
+				(exclude_from_sim no)
+				(at 20.32 69.85 0)
+				(size 69.85 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "75b09830-c96d-4321-b9ca-ab563400c433")
+			)
+			(table_cell "Production-ready PCB and Schematic release packages, plus integrated firmware release candidate."
+				(exclude_from_sim no)
+				(at 90.17 69.85 0)
+				(size 118.11 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "1fa9c291-4e98-48d1-8ec2-71121f1cb167")
+			)
+			(table_cell "August 28, 2026 (GMT+8)"
+				(exclude_from_sim no)
+				(at 208.28 69.85 0)
+				(size 63.5 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "96222191-7623-4990-98dc-5f2e5525111f")
+			)
+			(table_cell "Milestone 5 - TESTED"
+				(exclude_from_sim no)
+				(at 20.32 80.01 0)
+				(size 69.85 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "b759927b-45c0-4a32-826c-7a0b989d7204")
+			)
+			(table_cell "Physical board testing validation report, plus handover of final firmware source code and binaries."
+				(exclude_from_sim no)
+				(at 90.17 80.01 0)
+				(size 118.11 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "6f0adc85-5b53-4627-ba2d-7b1b832e31c4")
+			)
+			(table_cell "September 25, 2026 (GMT+8)\n"
+				(exclude_from_sim no)
+				(at 208.28 80.01 0)
+				(size 63.5 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left)
+				)
+				(uuid "3f3944e6-c11d-4b05-a8e8-2698ab77f879")
 			)
 		)
 	)

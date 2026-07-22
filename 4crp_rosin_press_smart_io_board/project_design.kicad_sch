@@ -30,23 +30,23 @@
 	)
 	(text "https://www.pololu.com/product-info-merged/3147"
 		(exclude_from_sim no)
-		(at 178.816 164.338 0)
+		(at 62.7376 215.1798 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "1a80221d-35e8-432b-8d9d-013395b04318")
+		(uuid "6b0f43a8-e28b-4642-98a6-a426a208de08")
 	)
 	(text "https://grayhill.com/wp-content/uploads/media/68b-datasheet.pdf"
 		(exclude_from_sim no)
-		(at 186.436 162.052 0)
+		(at 63.5 223.774 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "30fe26db-a0b8-41c5-91c4-63c4b5af73dc")
+		(uuid "86ba1e4b-a07c-4b6b-b691-9a9424e11146")
 	)
 	(table
 		(column_count 1)
@@ -132,14 +132,14 @@
 			(rows no)
 			(cols no)
 		)
-		(column_widths 125.73 7.62 119.38)
-		(row_heights 15.24 124.46)
+		(column_widths 122.682 5.334 128.016)
+		(row_heights 15.24 123.952)
 		(uuid "d88c2d93-7de0-4651-829d-ec11a42be062")
 		(cells
 			(table_cell "PROJECT DESIGN"
 				(exclude_from_sim no)
 				(at 20.32 19.05 0)
-				(size 125.73 15.24)
+				(size 122.682 15.24)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -157,8 +157,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 146.05 19.05 0)
-				(size 7.62 15.24)
+				(at 143.002 19.05 0)
+				(size 5.334 15.24)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -176,8 +176,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 153.67 19.05 0)
-				(size 119.38 15.24)
+				(at 148.336 19.05 0)
+				(size 128.016 15.24)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -193,10 +193,10 @@
 				)
 				(uuid "ee159569-199d-41d8-ad86-8e033b4f1076")
 			)
-			(table_cell "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\n\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. "
+			(table_cell "System Overview\n\nThe Smart IO Board is a custom-designed printed circuit board engineered to act as the centralized controller for the Rosin Press. The design completely replaces the machine's previous off-the-shelf programmable logic controller architecture. Mounted inside a custom mounting enclosure, the board consolidates low-voltage system logic and interfaces directly with external components, such as heaters, sensors, and power units, using quick-disconnect terminal blocks to ensure modularity and ease of maintenance.\n\n\nCentral Processing and Communications\n\nAt the core of the design is an industrial-grade microcontroller board that manages all control logic, sensor data processing, automated extraction sequences, and safety interlocks. The board interfaces with the machine operator via a touchscreen human-machine interface. The interface connects directly to the controller board and communicates over serial and network lines to control automated functions, such as pressure gain timing, auto-retract sequences, and temperature adjustments.\n\n\nThermal Control and Solid-State Relay Interface\n\nThe board operates exclusively on low-voltage logic and signal levels. To switch the heating zones safely, the board outputs low-voltage logic control signals to command external, panel-mounted solid-state relays. All high-voltage mains delivery remains off-board to eliminate voltage hazards, simplify thermal dissipation, and comply with safety regulations. Temperature monitoring from each zone is done via temperature sensors routed to external transmitters that convert the readings to noise-immune current loop signals sent back to the board.\n\n\nAnalog Front-End and Sensor Interface\n\nTo replace the programmable logic controller's bulky analog input modules, the board is designed with custom current loop receiver channels. These channels read inputs from the pressure transmitter and the external temperature transmitters. Each receiver channel includes protection and conditioning circuitry, featuring resettable fuses to protect the shunt resistors from overcurrent, low-pass filters to attenuate high-frequency noise, and transient voltage suppression and clamping diodes to protect the microcontroller analog-to-digital converter inputs from overvoltage spikes.\n\n\nMotion Control\n\nThe board directly integrates a high current motor driver circuit to control the brushed motor of the mini hydraulic power pack. The driver accepts an analog speed control signal from the microcontroller, which implements a firmware deadband around the neutral position to prevent motor drift or jitter. This bridges the operator speed inputs read from a Hall effect joystick paddle with automated speed and pressure controls, allowing the system to handle motor startup and stall currents under heavy hydraulic loads.\n\n\nSafety and System Boundaries\n\nTo maintain regulatory compliance and safety, all high-energy mains delivery and critical safety circuits remain strictly off-board. These external components include the power entry module, circuit breaker, main power supply, emergency stop pushbutton, solid-state relays, and the hydraulic power pack. The emergency stop pushbutton functions as a physical hardware disconnect that interrupts the entire power supply by cutting power directly from the mains. For logic-level protection, the motor's internal thermal switch is monitored by the microcontroller to trigger an immediate shutdown of the motor driver if an overheat condition occurs."
 				(exclude_from_sim no)
 				(at 20.32 34.29 0)
-				(size 125.73 124.46)
+				(size 122.682 123.952)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -204,8 +204,9 @@
 				)
 				(effects
 					(font
-						(size 2.54 2.54)
-						(thickness 0.3175)
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
 					)
 					(justify left top)
 				)
@@ -213,8 +214,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 146.05 34.29 0)
-				(size 7.62 124.46)
+				(at 143.002 34.29 0)
+				(size 5.334 123.952)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -222,17 +223,17 @@
 				)
 				(effects
 					(font
-						(size 2.54 2.54)
+						(size 1.27 1.27)
 						(thickness 0.635)
 					)
 					(justify left top)
 				)
 				(uuid "16d94c33-2fe7-4a15-872e-af430e700222")
 			)
-			(table_cell "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+			(table_cell ""
 				(exclude_from_sim no)
-				(at 153.67 34.29 0)
-				(size 119.38 124.46)
+				(at 148.336 34.29 0)
+				(size 128.016 123.952)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -240,7 +241,7 @@
 				)
 				(effects
 					(font
-						(size 2.54 2.54)
+						(size 1.778 1.778)
 						(thickness 0.3175)
 					)
 					(justify left top)

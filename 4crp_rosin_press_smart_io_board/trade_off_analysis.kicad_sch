@@ -29,6 +29,167 @@
 		(uuid "be6caa44-d20d-4cd4-a28a-79f7037665de")
 	)
 	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header no)
+			(stroke
+				(width 0.762)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 64.77 191.77)
+		(row_heights 25.4 22.86 25.4 24.13)
+		(uuid "10b48ee0-189c-4db4-b314-c5814845dfb5")
+		(cells
+			(table_cell "1. Central Controller: Custom MCU vs. Off-The-Shelf PLC"
+				(exclude_from_sim no)
+				(at 20.32 33.02 0)
+				(size 64.77 25.4)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.4763)
+					)
+				)
+				(uuid "2db6b904-f89f-4d77-b75d-708def3db43f")
+			)
+			(table_cell "The Decision: The design replaces the previous AutomationDirect CLICK PLUS PLC architecture with a custom industrial-grade ESP32-S3 microcontroller board integrated directly onto the Smart IO Board.\n\nPros: This approach drastically reduces cabinet clutter, eliminates bulky DIN-rail I/O modules, and allows for a fully custom, centralized control unit that communicates directly with the Weintek touchscreen HMI. It also avoids the cost of purchasing individual PLC expansion modules for analog inputs and relay outputs.\n\nCons & Mitigation: Replacing the PLC shifts the liability of the control logic from a proven, certified industrial PLC to custom firmware. To mitigate this risk, the firmware must be rigorously tested to match the previous system's safety and timing features. Furthermore, critical hardware safety nets (such as the mains Emergency Stop pushbutton) remain strictly external to the board as physical hardware disconnects."
+				(exclude_from_sim no)
+				(at 85.09 33.02 0)
+				(size 191.77 25.4)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left)
+				)
+				(uuid "e5d3603e-144f-4ab9-907d-18b6b52d28ad")
+			)
+			(table_cell "2. 120VAC Heater Switching: Internal PCB Relays vs. External Solid-State Relays (SSRs)"
+				(exclude_from_sim no)
+				(at 20.32 58.42 0)
+				(size 64.77 22.86)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+				(uuid "d91fd6c6-7a57-4d23-8a41-655b92d679b3")
+			)
+			(table_cell "The Decision: The Smart IO Board rejects on-board 120VAC switching and internal relays, opting exclusively to output low-voltage DC logic control signals (relay outputs) to command external, panel-mounted 30A solid-state relays (SSRs, Sensata-Crydom DR2224D30U).\n\nPros: Using external panel-mounted SSRs keeps all high-voltage AC mains components off-board. This eliminates safety-critical creepage and clearance hazards, trace heating, and thermal management concerns on the PCB. It ensures compliance with electrical safety guidelines and improves system serviceability.\n\nCons & Mitigation: Mounting the SSRs externally inside the enclosure increases cabinet assembly complexity and requires additional wiring. To mitigate this, standard quick-disconnect terminal blocks are utilized for modular SSR control wiring, and the physical safety disconnect functions as a hardwired E-stop that cuts AC mains directly."
+				(exclude_from_sim no)
+				(at 85.09 58.42 0)
+				(size 191.77 22.86)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "ff4680f9-ad3b-4548-88a4-80cc4fce8945")
+			)
+			(table_cell "3. Motor Control: Integrated High-Current Driver vs. External Module"
+				(exclude_from_sim no)
+				(at 20.32 81.28 0)
+				(size 64.77 25.4)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "30bbf438-1525-4cfc-a183-e1878c8d9daf")
+			)
+			(table_cell "The Decision: The board directly integrates a high-current DC motor driver circuit (using a Pololu Jrk G2 24v21 module or a discrete MOSFET H-bridge design) capable of handling a continuous output current of ≥ 20 A and short-term peak currents of up to 80 A80 A.\n\nPros: This simplifies the wiring harness and creates a unified motion control system for the 24VDC HAWE mini hydraulic power pack. Integrating the driver directly onto the PCB allows the microcontroller to directly read joystick inputs and manage speed/direction without external module packages.\n\nCons & Mitigation: The HAWE pump operations can draw up to 80A peak startup current under heavy 160-bar load, which can cause severe voltage transients and noise on the analog sensor loops. To mitigate this, a higher-power driver (such as the Jrk G2 24v21 or discrete MOSFETs) is selected to provide a safety margin over the prototype, and the PCB layout employs thick copper pours for heatsinking, separate ground planes, and robust transient suppression."
+				(exclude_from_sim no)
+				(at 85.09 81.28 0)
+				(size 191.77 25.4)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "c3fa3c9d-add7-46d5-98f2-09d88d7795f7")
+			)
+			(table_cell "4. 120V Routing and Quick Disconnects"
+				(exclude_from_sim no)
+				(at 20.32 106.68 0)
+				(size 64.77 24.13)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "10574920-d45a-4947-a5b6-c99691c2ca4a")
+			)
+			(table_cell "The Decision: 120VAC routing on the PCB is completely rejected. Only low-voltage control signals (3-32VDC relay outputs) and sensor loops connect to the PCB, while the 120VAC heater power supply lines are routed strictly off-board to terminal blocks and external SSRs.\n\nPros: Rejects 120VAC on the PCB, satisfying the strict safety rules that prohibit mains voltage on the control board. It prevents high-voltage noise from coupling into the sensitive 24VDC and 4-20mA analog sensor circuits.\n\nCons & Mitigation: To still achieve the requirement of having the heaters easily removable, heavy-duty quick-disconnect plugs are mounted externally on the enclosure walls. These connect to the off-board solid-state relays, while the low-voltage temperature sensors connect directly to the Smart IO Board through dedicated low-voltage connectors."
+				(exclude_from_sim no)
+				(at 85.09 106.68 0)
+				(size 191.77 24.13)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "a7cc3470-bbf2-4d4e-9e42-2d3f508c2188")
+			)
+		)
+	)
+	(table
 		(column_count 1)
 		(border
 			(external yes)
@@ -103,7 +264,7 @@
 		)
 	)
 	(table
-		(column_count 3)
+		(column_count 2)
 		(border
 			(external no)
 			(header no)
@@ -112,14 +273,14 @@
 			(rows no)
 			(cols no)
 		)
-		(column_widths 125.73 7.62 119.38)
-		(row_heights 15.24 124.46)
-		(uuid "8ee1a919-16d0-4460-b5e5-31a1055f2e5f")
+		(column_widths 148.59 104.14)
+		(row_heights 7.62)
+		(uuid "d9782691-9569-4d19-94bb-adc76d936ab5")
 		(cells
 			(table_cell "TRADE-OFF ANALYSIS"
 				(exclude_from_sim no)
 				(at 20.32 19.05 0)
-				(size 125.73 15.24)
+				(size 148.59 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -137,27 +298,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 146.05 19.05 0)
-				(size 7.62 15.24)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 5.08 5.08)
-						(thickness 1.016)
-						(bold yes)
-					)
-					(justify left)
-				)
-				(uuid "732e1f50-dce0-4546-9634-631c148af91f")
-			)
-			(table_cell ""
-				(exclude_from_sim no)
-				(at 153.67 19.05 0)
-				(size 119.38 15.24)
+				(at 168.91 19.05 0)
+				(size 104.14 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -172,62 +314,6 @@
 					(justify right top)
 				)
 				(uuid "ee159569-199d-41d8-ad86-8e033b4f1076")
-			)
-			(table_cell "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\n\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. "
-				(exclude_from_sim no)
-				(at 20.32 34.29 0)
-				(size 125.73 124.46)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 2.54 2.54)
-						(thickness 0.508)
-						(bold yes)
-					)
-					(justify left top)
-				)
-				(uuid "c3216ed6-bd95-42e3-8579-b4e49ac8d27d")
-			)
-			(table_cell ""
-				(exclude_from_sim no)
-				(at 146.05 34.29 0)
-				(size 7.62 124.46)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 2.54 2.54)
-						(thickness 0.635)
-					)
-					(justify left top)
-				)
-				(uuid "16d94c33-2fe7-4a15-872e-af430e700222")
-			)
-			(table_cell "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-				(exclude_from_sim no)
-				(at 153.67 34.29 0)
-				(size 119.38 124.46)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 2.54 2.54)
-						(thickness 0.508)
-						(bold yes)
-					)
-					(justify left top)
-				)
-				(uuid "746e01ac-da3d-4737-85b5-a87542f2209c")
 			)
 		)
 	)
