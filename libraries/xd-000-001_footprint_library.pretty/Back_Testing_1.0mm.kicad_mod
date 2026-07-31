@@ -1,0 +1,102 @@
+(footprint "Back_Testing_1.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.45 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "94c31b40-5f5d-4c46-955d-49c4189647ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TP 1.0 mm"
+		(at 0 1.65 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "589522a8-074c-4f79-a6d6-2fa20ccb6e60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df6de1d1-8d09-4b83-a224-0fa586ab4c8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc0e1225-92b5-4003-856f-1ebd50a85188")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.5 0)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "User.4")
+		(uuid "8e0643c2-74e8-4317-946f-482b71e77565")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fc67f260-581d-4cd4-b196-5543aa7ab5e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1 0.5 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "a160650a-3adb-4b6e-a100-4633e9c3b9bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1 1)
+		(layers "B.Cu" "B.Mask")
+		(solder_mask_margin 0.2)
+		(uuid "bc9e3fa9-b9e6-4b27-bfe5-b1f57c81a8f6")
+	)
+	(embedded_fonts no)
+)

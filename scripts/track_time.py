@@ -1230,7 +1230,7 @@ def _render_invoice(model: dict, path: Path) -> None:
     y -= 0.15 * inch
     
     # Due notice
-    due_notice_text = f"Note: Invoice is due {model['payment_due_days']} days starting from the day billing is received."
+    due_notice_text = f"Note: Invoice is due {model['payment_due_days']} business days starting from the day billing is received."
     c.setFont("Courier-Oblique", 9)
     c.drawString(ml, y, due_notice_text)
     y -= 0.3 * inch
@@ -1319,7 +1319,12 @@ def cmd_bill(args: argparse.Namespace) -> None:
             return iso
 
     due_days = int(billing.get("payment_due_days", 30))
-    due_dt = datetime.now() + timedelta(days=due_days)
+    due_dt = datetime.now()
+    temp_days = due_days
+    while temp_days > 0:
+        due_dt += timedelta(days=1)
+        if due_dt.weekday() < 5:  # Monday through Friday
+            temp_days -= 1
     due_date_str = due_dt.strftime("%B %d, %Y")
 
     model = {

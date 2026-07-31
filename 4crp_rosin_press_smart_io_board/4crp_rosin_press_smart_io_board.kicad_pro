@@ -561,7 +561,7 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -597,7 +597,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -609,6 +609,342 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DPN",
+          "name": "DPN",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DISTRIBUTOR",
+          "name": "DISTRIBUTOR",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LATEST_REVISION_NOTE",
+          "name": "LATEST_REVISION_NOTE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part Number",
+          "name": "LCSC Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LIBRARY_PATH",
+          "name": "LIBRARY_PATH",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LIBRARY_REF",
+          "name": "LIBRARY_REF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Comment",
+          "name": "Comment",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER_LINK",
+          "name": "MANUFACTURER_LINK",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CONFIGURATION",
+          "name": "CONFIGURATION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CONNECTOR",
+          "name": "CONNECTOR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CURRENT_RATING",
+          "name": "CURRENT_RATING",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description_1",
+          "name": "Description_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "NO_OF_POSITIONS",
+          "name": "NO_OF_POSITIONS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ORIENTATION",
+          "name": "ORIENTATION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DESIGNATOR",
+          "name": "DESIGNATOR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PART_DESCRIPTION",
+          "name": "PART_DESCRIPTION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PART_NUMBER",
+          "name": "PART_NUMBER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LATEST_REV_DATE",
+          "name": "LATEST_REV_DATE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PITCH",
+          "name": "PITCH",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JLCPCB PART #",
+          "name": "JLCPCB PART #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PUBLISHED",
+          "name": "PUBLISHED",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PUBLISHER",
+          "name": "PUBLISHER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FINISH_CONTACT",
+          "name": "FINISH_CONTACT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RESISTANCE",
+          "name": "RESISTANCE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ROHS_COMPLIANT",
+          "name": "ROHS_COMPLIANT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SERIES",
+          "name": "SERIES",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SIGNAL_INTEGRITY",
+          "name": "SIGNAL_INTEGRITY",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FOOTPRINTPATH",
+          "name": "FOOTPRINTPATH",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_PN",
+          "name": "SNAPEDA_PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SPICE_MODEL",
+          "name": "SPICE_MODEL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FOOTPRINTREFERENCE",
+          "name": "FOOTPRINTREFERENCE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TE_PART_NUMBER",
+          "name": "TE_PART_NUMBER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "TYPE",
+          "name": "TYPE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE_DC",
+          "name": "VOLTAGE_DC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOLTAGE_RATING_AC",
+          "name": "VOLTAGE_RATING_AC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "APPLICATION",
+          "name": "APPLICATION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "GENDER",
+          "name": "GENDER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CASE",
+          "name": "CASE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OPTION",
+          "name": "OPTION",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part Number",
+          "name": "Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
           "show": false
         }
       ],
@@ -660,7 +996,7 @@
         "uuid": "52dd98d3-cffc-4215-9e19-c21f1569bb9c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-9,R1-65,R108-109,T1-2,#PWR1-57,#PWR63-64,BT1,D1-12,D17-18,D20-22,L1,C1-59,C61-62,C65,C68-76,P1-4,FL1-4,TP1-23,U1-16,U19-23,J1-6,J11-12,Y1-2,Q1-5,SW1-2,M1,F1-2,RV1,JP1-3",
     "variants": []
   },
   "sheets": [
@@ -715,6 +1051,50 @@
     [
       "cdaae520-a569-40b1-8c12-9ad2360219c2",
       "Root Circuit Schematic"
+    ],
+    [
+      "cb561777-351c-465d-9b35-0c3fdc019ec5",
+      "Buck Converter and LDO"
+    ],
+    [
+      "4cbe0b6a-2355-4ed7-a7ed-7cddacf30167",
+      "Ethernet"
+    ],
+    [
+      "c68ff47d-8459-4519-b365-a9f81538877f",
+      "Microcontroller"
+    ],
+    [
+      "bd1f00a3-e04c-4476-aca8-6d0f80207ed6",
+      "DC Motor Driver"
+    ],
+    [
+      "82239ab8-77b9-474b-83e9-e1efaf5e29a5",
+      "Pressure Sensor Circuit"
+    ],
+    [
+      "f7ad7b7c-9d1e-4a2b-b066-5d905b470960",
+      "RTD Sensor Circuit 1"
+    ],
+    [
+      "8c6b9952-94e0-4b34-a00c-a995c97e6c60",
+      "RTD Sensor Circuit 2"
+    ],
+    [
+      "7f98ba6f-7556-46da-9330-28944762e21d",
+      "RTD Sensor Circuit 3"
+    ],
+    [
+      "8b631c10-d47d-465b-a68a-666afd9ed82a",
+      "SSR Switch Circuit 1"
+    ],
+    [
+      "0799d4cb-bf1f-4e78-abfd-efcb23b6f434",
+      "SSR Switch Circuit 2"
+    ],
+    [
+      "633bec9d-2104-4d6d-856c-732e03d7983c",
+      "SSR Switch Circuit 3"
     ]
   ],
   "text_variables": {

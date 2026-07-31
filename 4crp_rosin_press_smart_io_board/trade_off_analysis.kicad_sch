@@ -62,7 +62,8 @@
 				(effects
 					(font
 						(size 1.27 1.27)
-						(thickness 0.4763)
+						(thickness 0.254)
+						(bold yes)
 					)
 				)
 				(uuid "2db6b904-f89f-4d77-b75d-708def3db43f")
@@ -79,8 +80,7 @@
 				(effects
 					(font
 						(size 1.27 1.27)
-						(thickness 0.254)
-						(bold yes)
+						(thickness 0.1588)
 					)
 					(justify left)
 				)
@@ -98,8 +98,7 @@
 				(effects
 					(font
 						(size 1.27 1.27)
-						(thickness 0.254)
-						(bold yes)
+						(thickness 0.1588)
 					)
 				)
 				(uuid "d91fd6c6-7a57-4d23-8a41-655b92d679b3")

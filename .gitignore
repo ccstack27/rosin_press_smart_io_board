@@ -18,6 +18,7 @@ build/
 *.kicad_pcb-bak
 *.kicad_sch-bak
 _autosave-*
+_restore_backup_*/
 fp-info-cache
 *.lck
 *.000
