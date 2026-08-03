@@ -205,7 +205,7 @@
 					(type outline)
 				)
 			)
-			(pin output line
+			(pin passive line
 				(at 0 -5.08 90)
 				(length 2.54)
 				(name ""
@@ -241,7 +241,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 0 5.08 270)
 				(length 2.54)
 				(name ""

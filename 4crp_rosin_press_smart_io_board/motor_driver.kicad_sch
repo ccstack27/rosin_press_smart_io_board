@@ -3936,6 +3936,39 @@
 				)
 			)
 		)
+		(property "DPN" "311-10.0LRDKR-ND"
+			(at 243.84 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 243.84 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710RL"
+			(at 243.84 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ddd1f09-d868-42d6-8300-e2ec75811df5")
 		)
@@ -4377,6 +4410,39 @@
 		)
 		(property "Description" "Resistor"
 			(at 189.23 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "311-10.0LRDKR-ND"
+			(at 189.23 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 189.23 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710RL"
+			(at 189.23 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +5535,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX5R5BB105"
+		(property "MPN" "UMK107BJ105KA-T"
 			(at 163.83 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5480,7 +5546,7 @@
 				)
 			)
 		)
-		(property "DPN" "311-1438-6-ND"
+		(property "DPN" "587-2400-6-ND"
 			(at 163.83 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5491,7 +5557,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "YAGEO"
+		(property "MANUFACTURER" "Taiyo Yuden"
 			(at 163.83 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5584,6 +5650,39 @@
 		)
 		(property "Description" "Resistor"
 			(at 189.23 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "311-10.0LRDKR-ND"
+			(at 189.23 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 189.23 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710RL"
+			(at 189.23 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6071,6 +6170,39 @@
 		)
 		(property "SNAPEDA_PN" ""
 			(at 76.2 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "13-RC0603FR-0733RLDKR-ND"
+			(at 76.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 76.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0733RL"
+			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,6 +6815,39 @@
 				)
 			)
 		)
+		(property "DPN" "541-10.0KLDKR-ND"
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Vishay Dale"
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW040210K0FKED"
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e841b66-6906-437a-8b32-00447ebf6662")
 		)
@@ -6775,7 +6940,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KP5NNNC"
+		(property "MPN" "CC0603ZRY5V9BB104"
 			(at 83.82 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -6786,7 +6951,7 @@
 				)
 			)
 		)
-		(property "DPN" "1276-1002-6-ND"
+		(property "DPN" "311-1343-6-ND"
 			(at 83.82 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -6797,7 +6962,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Samsung Electro-Mechanics"
+		(property "MANUFACTURER" "YAGEO"
 			(at 83.82 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -6911,7 +7076,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX5R5BB105"
+		(property "MPN" "UMK107BJ105KA-T"
 			(at 158.75 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -6922,7 +7087,7 @@
 				)
 			)
 		)
-		(property "DPN" "311-1438-6-ND"
+		(property "DPN" "587-2400-6-ND"
 			(at 158.75 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -6933,7 +7098,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "YAGEO"
+		(property "MANUFACTURER" "Taiyo Yuden"
 			(at 158.75 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -7047,7 +7212,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KP5NNNC"
+		(property "MPN" "CC0603ZRY5V9BB104"
 			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7058,7 +7223,7 @@
 				)
 			)
 		)
-		(property "DPN" "1276-1002-6-ND"
+		(property "DPN" "311-1343-6-ND"
 			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7069,7 +7234,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Samsung Electro-Mechanics"
+		(property "MANUFACTURER" "YAGEO"
 			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7482,6 +7647,39 @@
 				)
 			)
 		)
+		(property "DPN" "311-10.0LRDKR-ND"
+			(at 243.84 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 243.84 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710RL"
+			(at 243.84 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9415e9be-7c40-4d27-ad3d-ccdcce698dbc")
 		)
@@ -7652,7 +7850,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "UMK107BJ105KA-T"
 			(at 135.89 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7663,7 +7861,7 @@
 				)
 			)
 		)
-		(property "DPN" ""
+		(property "DPN" "587-2400-6-ND"
 			(at 135.89 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7674,7 +7872,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "Taiyo Yuden"
 			(at 135.89 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8182,6 +8380,39 @@
 				)
 			)
 		)
+		(property "DPN" "541-10.0KLDKR-ND"
+			(at 147.32 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Vishay Dale"
+			(at 147.32 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW040210K0FKED"
+			(at 147.32 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbd8a5d6-4e7e-4208-b518-f2cc39d9a216")
 		)
@@ -8253,6 +8484,39 @@
 		)
 		(property "Description" "DC Motor"
 			(at 214.63 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "A113320-ND"
+			(at 214.63 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "TE CONNECTIVITY"
+			(at 214.63 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "282837-2"
+			(at 214.63 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

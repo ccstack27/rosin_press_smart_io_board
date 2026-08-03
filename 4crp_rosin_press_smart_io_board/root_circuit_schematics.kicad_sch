@@ -2033,7 +2033,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDO" output
+		(pin "SDO" tri_state
 			(at 106.68 119.38 0)
 			(uuid "d5de11b6-b301-458d-8463-9b758965e18d")
 			(effects
@@ -2251,7 +2251,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDO" output
+		(pin "SDO" tri_state
 			(at 106.68 99.06 0)
 			(uuid "57266c65-6607-4565-b002-ef43769a5d1b")
 			(effects
@@ -2774,7 +2774,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDO" output
+		(pin "SDO" tri_state
 			(at 106.68 78.74 0)
 			(uuid "ca198fea-d934-45fc-b7bf-3c0273ccd10f")
 			(effects

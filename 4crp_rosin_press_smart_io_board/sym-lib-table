@@ -12,4 +12,6 @@
 	(lib (name "terminal_p2_282837_2") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/terminal_p2_282837_2.kicad_sym") (options "") (descr ""))
 	(lib (name "terminal_p3_282837_3") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/terminal_p3_282837_3.kicad_sym") (options "") (descr ""))
 	(lib (name "terminal_p4_282837_4") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/terminal_p4_282837_4.kicad_sym") (options "") (descr ""))
+	(lib (name "temp_sensor_rtd_max31865") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/temp_sensor_rtd_max31865.kicad_sym") (options "") (descr ""))
+	(lib (name "diode_1N5819HW-7-F.kicad_mod") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/diode_1N5819HW-7-F.kicad_mod.kicad_sym") (options "") (descr ""))
 )
