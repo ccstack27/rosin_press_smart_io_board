@@ -745,6 +745,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 116.84) (xy 166.37 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f7e192-329a-48d1-949b-80675dcd98a3")
+	)
+	(wire
+		(pts
 			(xy 120.65 90.17) (xy 130.81 90.17)
 		)
 		(stroke
@@ -802,6 +812,16 @@
 			(type default)
 		)
 		(uuid "61d7258a-b637-4329-a232-c2c19bb57007")
+	)
+	(wire
+		(pts
+			(xy 168.91 119.38) (xy 168.91 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62042de5-685c-4e80-8427-898a49943d88")
 	)
 	(wire
 		(pts
@@ -905,6 +925,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 104.14) (xy 163.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91fed80c-4d7c-4620-91be-5683429236ce")
+	)
+	(wire
+		(pts
 			(xy 106.68 96.52) (xy 115.57 96.52)
 		)
 		(stroke
@@ -932,6 +962,26 @@
 			(type default)
 		)
 		(uuid "a7acee96-24df-4d50-9640-eb7e8b4e9180")
+	)
+	(wire
+		(pts
+			(xy 166.37 106.68) (xy 163.83 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abf093d9-2d34-49e9-93cf-541587570f53")
+	)
+	(wire
+		(pts
+			(xy 163.83 119.38) (xy 168.91 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac559f76-d5ff-42e6-b088-3a3bd2128d69")
 	)
 	(wire
 		(pts
@@ -1092,6 +1142,16 @@
 			(type default)
 		)
 		(uuid "fb242e17-e30f-47ca-90e9-5cae659c41d4")
+	)
+	(wire
+		(pts
+			(xy 163.83 116.84) (xy 166.37 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "febb3bbf-51c2-4c20-a1d5-23a19cccc5d3")
 	)
 	(table
 		(column_count 1)
@@ -2377,7 +2437,7 @@
 	)
 	(sheet
 		(at 130.81 68.58)
-		(size 33.02 39.37)
+		(size 33.02 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2402,7 +2462,7 @@
 			)
 		)
 		(property "Sheetfile" "esp32s3.kicad_sch"
-			(at 130.81 108.966 0)
+			(at 130.302 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2642,6 +2702,26 @@
 				(justify right)
 			)
 		)
+		(pin "IO15" input
+			(at 163.83 106.68 0)
+			(uuid "76fa8a42-5630-44e8-94d5-6bd94ac7ca5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IO16" input
+			(at 163.83 104.14 0)
+			(uuid "bc695dbf-a41c-49a1-bc2b-2b2400d319af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2"
@@ -2651,7 +2731,7 @@
 		)
 	)
 	(sheet
-		(at 130.81 49.53)
+		(at 130.81 53.34)
 		(size 33.02 7.112)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2667,7 +2747,7 @@
 		)
 		(uuid "cb561777-351c-465d-9b35-0c3fdc019ec5")
 		(property "Sheetname" "Buck Converter and LDO"
-			(at 130.81 48.8184 0)
+			(at 130.81 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2678,7 +2758,7 @@
 			)
 		)
 		(property "Sheetfile" "buck_converter_ldo.kicad_sch"
-			(at 130.81 57.2266 0)
+			(at 130.81 61.0366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2692,6 +2772,71 @@
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2"
 					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 114.935)
+		(size 33.02 6.985)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e155c490-0e83-4632-a86e-c7a0101fd579")
+		(property "Sheetname" "Joystick Receiving Circuit"
+			(at 134.62 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "joystick_receiving_circuit.kicad_sch"
+			(at 128.27 122.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Output1" output
+			(at 163.83 116.84 0)
+			(uuid "480e7acd-f704-41f0-bb6b-311f9a4dfd16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Output2" output
+			(at 163.83 119.38 0)
+			(uuid "66d59c36-b70e-4700-843e-763fb615bcd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2"
+					(page "25")
 				)
 			)
 		)

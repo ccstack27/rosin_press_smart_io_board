@@ -190,7 +190,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin passive line
 				(at -13.97 -8.89 0)
 				(length 5.08)
 				(name "NC"

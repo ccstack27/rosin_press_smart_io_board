@@ -31,8 +31,12 @@ This document specifies the pin assignment and signal direction/type from the pe
 *   **nSLEEP (Sleep)** (GPIO47 / Pin 24): **Output**
 *   **PH (Phase/Direction)** (GPIO48 / Pin 25): **Output**
 *   **SNSOUT (Sense Comparator)** (GPIO41 / Pin 34): **Input**
+## 6. Joystick Interface Pins
+*   **JOY_IN1 (Joystick Output 1)** (GPIO15 / Pin 8): **Input** (Analog input to ADC)
+*   **JOY_IN2 (Joystick Output 2)** (GPIO16 / Pin 9): **Input** (Analog input to ADC)
 
-## 6. SSR Switch Outputs
+## 7. SSR Switch Outputs
 *   **SSR_SIG1 (Chamber Heater)** (GPIO38 / Pin 31): **Output**
 *   **SSR_SIG2 (Piston Heater)** (GPIO39 / Pin 32): **Output**
 *   **SSR_SIG3 (Filter Brace Heater)** (GPIO40 / Pin 33): **Output**
+

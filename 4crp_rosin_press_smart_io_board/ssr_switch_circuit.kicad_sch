@@ -3012,7 +3012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8583f4a-1ba1-4ece-a255-82d05e8f6ca9")
-		(property "Reference" "D6"
+		(property "Reference" "D7"
 			(at 132.08 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3243,15 +3243,15 @@
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/0799d4cb-bf1f-4e78-abfd-efcb23b6f434"
-					(reference "D14")
+					(reference "D9")
 					(unit 1)
 				)
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/633bec9d-2104-4d6d-856c-732e03d7983c"
-					(reference "D15")
+					(reference "D11")
 					(unit 1)
 				)
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/8b631c10-d47d-465b-a68a-666afd9ed82a"
-					(reference "D6")
+					(reference "D7")
 					(unit 1)
 				)
 			)

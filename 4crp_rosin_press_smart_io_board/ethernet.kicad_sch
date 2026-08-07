@@ -9636,7 +9636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44eb8272-8f5a-40bb-8a0c-893b75b72458")
-		(property "Reference" "#FLG09"
+		(property "Reference" "#FLG05"
 			(at 193.675 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9697,7 +9697,7 @@
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/4cbe0b6a-2355-4ed7-a7ed-7cddacf30167"
-					(reference "#FLG09")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -14486,7 +14486,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KP5NNNC"
+		(property "MPN" "GCM155R71H104KE02J"
 			(at 82.55 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -14497,7 +14497,7 @@
 				)
 			)
 		)
-		(property "DPN" "1276-1002-6-ND"
+		(property "DPN" "490-14514-6-ND"
 			(at 82.55 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -14508,7 +14508,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Samsung Electro-Mechanics"
+		(property "MANUFACTURER" "Murata Electronics"
 			(at 82.55 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -14622,7 +14622,7 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1E475K125AB"
+		(property "MPN" "C2012X7R1V475K125AE"
 			(at 123.19 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -14633,7 +14633,7 @@
 				)
 			)
 		)
-		(property "DPN" "445-4116-6-ND"
+		(property "DPN" "445-172489-6-ND"
 			(at 123.19 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -14714,7 +14714,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+		(property "Footprint" "xd-000-001_footprint_library:Front_Testing_1.5mm"
 			(at 236.22 68.58 0)
 			(hide yes)
 			(show_name no)
