@@ -4690,7 +4690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 214.122 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -4723,7 +4723,7 @@
 				)
 			)
 		)
-		(property "DPN" "273-PCS1206FR0010ETDKR-ND"
+		(property "DPN" "CSNL2512FT1L00DKR-ND"
 			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4734,7 +4734,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Ohmite"
+		(property "MANUFACTURER" "Stackpole Electronics Inc"
 			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4745,7 +4745,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCS1206FR0010ET"
+		(property "MPN" "CSNL2512FT1L00"
 			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)

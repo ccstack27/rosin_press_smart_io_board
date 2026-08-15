@@ -1774,10 +1774,10 @@
 		(uuid "134bc3ec-5fd2-4b94-b5b9-f2e2b9f2eb59")
 	)
 	(junction
-		(at 110.49 85.09)
+		(at 115.57 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2a196af2-fd5c-4aa6-824c-25796d15d32b")
+		(uuid "1d4298c5-0775-491c-a2a5-20a7f4095112")
 	)
 	(junction
 		(at 166.37 101.6)
@@ -1792,12 +1792,6 @@
 		(uuid "3519c0be-9b82-4399-a375-de616581818f")
 	)
 	(junction
-		(at 130.81 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3bdf9c29-e93a-4b36-987b-5dcba135c84e")
-	)
-	(junction
 		(at 194.31 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1808,12 +1802,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d30756d-a4f5-42b6-a14e-937e324a3955")
-	)
-	(junction
-		(at 130.81 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d77fbc7-d86e-4ebd-be45-8002e8b4a67a")
 	)
 	(junction
 		(at 147.32 85.09)
@@ -1846,10 +1834,28 @@
 		(uuid "9b18aa4d-4d86-4ca1-8b6c-547842e44214")
 	)
 	(junction
+		(at 110.49 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2759a7e-ff05-48af-b2a9-44515f7e7cf8")
+	)
+	(junction
 		(at 209.55 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "af543f00-c3c6-45a3-9df0-5099414a53d1")
+	)
+	(junction
+		(at 130.81 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c10e47a3-fdae-4626-87d8-7b76985bf3c1")
+	)
+	(junction
+		(at 130.81 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c157b2c9-6745-4d0d-be31-4f352999cc52")
 	)
 	(junction
 		(at 181.61 66.04)
@@ -1864,16 +1870,10 @@
 		(uuid "cef0733b-a8aa-412b-9861-efc97ae57596")
 	)
 	(junction
-		(at 125.73 101.6)
+		(at 110.49 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d5f9e908-4959-4579-9d3e-58ec727d6410")
-	)
-	(junction
-		(at 125.73 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e656fa6a-ad32-46d5-84a8-48e1826dcb05")
+		(uuid "e93c3f27-019e-4aa7-a11c-dac74e757b43")
 	)
 	(junction
 		(at 147.32 92.71)
@@ -1913,7 +1913,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 82.55) (xy 113.03 82.55)
+			(xy 110.49 82.55) (xy 115.57 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1923,7 +1923,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 85.09) (xy 115.57 85.09)
+			(xy 110.49 85.09) (xy 119.38 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2000,6 +2000,16 @@
 			(type default)
 		)
 		(uuid "2df81997-c0dc-4efc-ac5d-d2776aff8900")
+	)
+	(wire
+		(pts
+			(xy 110.49 101.6) (xy 115.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "323fdbe7-4484-4795-98a6-8ee3a39482eb")
 	)
 	(wire
 		(pts
@@ -2133,26 +2143,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 85.09) (xy 125.73 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b6f09fc-ee3b-48f6-b156-0ab11d726655")
-	)
-	(wire
-		(pts
-			(xy 125.73 101.6) (xy 130.81 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b9d1b66-c016-40d9-8d4f-5c215ad34c93")
-	)
-	(wire
-		(pts
 			(xy 185.42 101.6) (xy 181.61 101.6)
 		)
 		(stroke
@@ -2163,13 +2153,13 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 101.6) (xy 125.73 101.6)
+			(xy 110.49 91.44) (xy 110.49 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8a5739e0-7281-40cc-b03b-e763eaedc4a0")
+		(uuid "7e9ca152-7b1d-4ef4-a15b-86a9f466603b")
 	)
 	(wire
 		(pts
@@ -2180,16 +2170,6 @@
 			(type default)
 		)
 		(uuid "8af9ff2f-eb46-4fae-885e-55afd7fcbb62")
-	)
-	(wire
-		(pts
-			(xy 125.73 99.06) (xy 125.73 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d4819aa-837f-4350-a286-f2950e988814")
 	)
 	(wire
 		(pts
@@ -2313,6 +2293,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 101.6) (xy 130.81 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde48d00-8c49-4c9a-85e1-43e16b3b9e12")
+	)
+	(wire
+		(pts
 			(xy 130.81 92.71) (xy 130.81 101.6)
 		)
 		(stroke
@@ -2333,7 +2323,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 85.09) (xy 130.81 85.09)
+			(xy 127 85.09) (xy 130.81 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2353,7 +2343,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 82.55) (xy 113.03 101.6)
+			(xy 115.57 82.55) (xy 115.57 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2430,16 +2420,6 @@
 			(type default)
 		)
 		(uuid "fa5c0ac6-27ad-4c62-9a1b-9305f99f82a9")
-	)
-	(wire
-		(pts
-			(xy 125.73 88.9) (xy 125.73 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc8becd9-8a76-4d19-b14a-425e69ca9c9d")
 	)
 	(table
 		(column_count 1)
@@ -2859,7 +2839,7 @@
 	)
 	(symbol
 		(lib_id "SMCJ26A:SMCJ26A")
-		(at 125.73 93.98 90)
+		(at 110.49 96.52 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2870,7 +2850,7 @@
 		(dnp no)
 		(uuid "225a05b4-3050-48c2-83bf-29f438067268")
 		(property "Reference" "D6"
-			(at 123.19 92.7099 90)
+			(at 107.95 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2881,7 +2861,7 @@
 			)
 		)
 		(property "Value" "SMCJ26A"
-			(at 123.19 95.2499 90)
+			(at 107.95 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2892,7 +2872,7 @@
 			)
 		)
 		(property "Footprint" "xd-000-001_footprint_library:DIOM7959X262N"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2904,7 +2884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2915,7 +2895,7 @@
 			)
 		)
 		(property "Description" "1500W Surface Mount Transient Voltage Suppressor | Littelfuse SMCJ26A"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,7 +2907,7 @@
 			)
 		)
 		(property "MF" "Littelfuse Inc."
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2939,7 +2919,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.62mm"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2951,7 +2931,7 @@
 			)
 		)
 		(property "Package" "DO-214 Littelfuse Inc."
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,7 +2943,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2975,7 +2955,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/SMCJ26A/Littelfuse/view-part/?ref=eda"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2987,7 +2967,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2999,7 +2979,7 @@
 			)
 		)
 		(property "PARTREV" "11/20/15"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +2991,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/SMCJ26A/Littelfuse/view-part/?ref=snap"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3023,7 +3003,7 @@
 			)
 		)
 		(property "MP" "SMCJ26A"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3035,7 +3015,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3047,7 +3027,7 @@
 			)
 		)
 		(property "MANUFACTURER" "LittelFuse"
-			(at 125.73 93.98 0)
+			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3059,7 +3039,7 @@
 			)
 		)
 		(property "DPN" "SMCJ26ALFDKR-ND"
-			(at 125.73 93.98 90)
+			(at 110.49 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,7 +3050,7 @@
 			)
 		)
 		(property "MPN" "SMCJ26A"
-			(at 125.73 93.98 90)
+			(at 110.49 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3081,7 +3061,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 125.73 93.98 90)
+			(at 110.49 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +5089,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 119.38 85.09 90)
+		(at 123.19 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5120,7 +5100,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4758f85-084f-4c28-8452-c87e6b12b683")
 		(property "Reference" "F1"
-			(at 119.38 78.74 90)
+			(at 123.19 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5130,7 +5110,7 @@
 			)
 		)
 		(property "Value" "Polyfuse"
-			(at 119.38 81.28 90)
+			(at 123.19 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5140,7 +5120,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 124.46 83.82 0)
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 85.09 0)
+			(at 123.19 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5163,7 +5143,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 119.38 85.09 0)
+			(at 123.19 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5174,7 +5154,7 @@
 			)
 		)
 		(property "DPN" "18-1206L010/30WRDKR-ND"
-			(at 119.38 85.09 90)
+			(at 123.19 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5185,7 +5165,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Littelfuse Inc."
-			(at 119.38 85.09 90)
+			(at 123.19 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,7 +5176,7 @@
 			)
 		)
 		(property "MPN" "1206L010/30WR"
-			(at 119.38 85.09 90)
+			(at 123.19 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

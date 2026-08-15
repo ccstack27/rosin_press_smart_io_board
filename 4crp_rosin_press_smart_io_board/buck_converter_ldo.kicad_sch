@@ -1147,184 +1147,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LMR33630ARNXR:LMR33630ARNXR"
 			(pin_names
 				(offset 1.016)
@@ -3500,12 +3322,6 @@
 		(uuid "f1468477-8bd7-405f-8ea9-36c3bde673b1")
 	)
 	(junction
-		(at 43.18 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0352e79b-c35b-4df1-b3e2-fe37b6bd6345")
-	)
-	(junction
 		(at 186.69 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3554,10 +3370,10 @@
 		(uuid "31667c9a-b950-40e2-b426-53224dbc1303")
 	)
 	(junction
-		(at 57.15 90.17)
+		(at 156.21 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3584e5b3-c958-478d-a255-7cba944a98cf")
+		(uuid "31d8f4e0-ce43-4ea9-a105-499cec02e84f")
 	)
 	(junction
 		(at 124.46 90.17)
@@ -3596,22 +3412,16 @@
 		(uuid "66769b8b-5dd3-4542-9d18-2435adcbd9a9")
 	)
 	(junction
-		(at 43.18 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e4f67dd-3d17-478f-99cb-9f31841f1671")
-	)
-	(junction
 		(at 199.39 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75f52ff5-67ce-40b1-9d96-ef674e1f882f")
 	)
 	(junction
-		(at 57.15 80.01)
+		(at 57.15 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "770b6962-0a30-46e4-bbab-9da76c9b99a4")
+		(uuid "79adf9b4-ed5b-4d21-a865-81eca5925142")
 	)
 	(junction
 		(at 189.23 105.41)
@@ -3624,6 +3434,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fb34bd5-2fa5-42f6-a76b-fa9a446ed835")
+	)
+	(junction
+		(at 171.45 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7fe0ac3b-b590-4b6b-bb72-57bcd0391c37")
 	)
 	(junction
 		(at 120.65 90.17)
@@ -3642,18 +3458,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95841185-809d-49f7-955f-585c146b426c")
-	)
-	(junction
-		(at 156.21 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d9fdca2-6ab5-4692-8862-f6eaa10ed58e")
-	)
-	(junction
-		(at 143.51 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4364e55-c921-4a60-a29d-72d2dcef56f4")
 	)
 	(junction
 		(at 128.27 104.14)
@@ -3698,16 +3502,16 @@
 		(uuid "c5f9df12-df96-4e18-b3be-8fcc896cac5d")
 	)
 	(junction
+		(at 43.18 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c75d95ca-000d-4d53-804f-f6af6eaf7981")
+	)
+	(junction
 		(at 232.41 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc555933-e4ec-4d1b-a59b-d55c48da93de")
-	)
-	(junction
-		(at 171.45 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3f04e5b-99e6-421c-851a-f05741d0679b")
 	)
 	(junction
 		(at 66.04 90.17)
@@ -3738,6 +3542,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2029d0d-3310-4397-8268-891eadc7b99c")
+	)
+	(junction
+		(at 143.51 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f350aff9-9709-4577-8771-90e3e7a4980c")
 	)
 	(junction
 		(at 124.46 104.14)
@@ -3895,16 +3705,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 80.01) (xy 43.18 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1510d77a-0110-420e-954c-ff8c2a7c5102")
-	)
-	(wire
-		(pts
 			(xy 157.48 116.84) (xy 157.48 114.3)
 		)
 		(stroke
@@ -3915,7 +3715,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 68.58) (xy 57.15 80.01)
+			(xy 57.15 76.2) (xy 57.15 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4085,17 +3885,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 80.01) (xy 57.15 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46b99856-6543-4f4c-9bd2-77ce4e786cb6")
-	)
-	(wire
-		(pts
-			(xy 156.21 82.55) (xy 158.75 82.55)
+			(xy 143.51 82.55) (xy 156.21 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4185,16 +3975,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 82.55) (xy 156.21 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bf188d0-f1dd-4d51-a436-6be2927fa1d4")
-	)
-	(wire
-		(pts
 			(xy 247.65 87.63) (xy 247.65 91.44)
 		)
 		(stroke
@@ -4252,16 +4032,6 @@
 			(type default)
 		)
 		(uuid "652e2247-fb88-4542-b800-b8a6ca960c03")
-	)
-	(wire
-		(pts
-			(xy 55.88 80.01) (xy 57.15 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "667932de-724f-441e-b864-678920d41846")
 	)
 	(wire
 		(pts
@@ -4365,13 +4135,23 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 67.31) (xy 43.18 80.01)
+			(xy 43.18 76.2) (xy 43.18 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "76e59f45-012f-4585-bd2e-3e5039d855d7")
+	)
+	(wire
+		(pts
+			(xy 158.75 82.55) (xy 156.21 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7901e2b5-95cf-41e4-a719-d7ca90c4edeb")
 	)
 	(wire
 		(pts
@@ -4542,16 +4322,6 @@
 			(type default)
 		)
 		(uuid "ad6b8767-d33a-4de7-9bff-93b7a35760f3")
-	)
-	(wire
-		(pts
-			(xy 43.18 80.01) (xy 43.18 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0f0d2f6-2b56-44df-9d57-f408da8ddee6")
 	)
 	(wire
 		(pts
@@ -5855,6 +5625,119 @@
 		)
 	)
 	(symbol
+		(lib_id "LMR33630ARNXR:LMR33630ARNXR")
+		(at 157.48 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b032138-54f8-496e-bdc0-73fc08ff9b5f")
+		(property "Reference" "U17"
+			(at 148.082 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LMR33630ARNXR"
+			(at 148.082 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "xd-000-001_footprint_library:LMR36015FSCQRNXTQ1"
+			(at 154.94 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SIMPLE SWITCHER® 3.8V to 36V, 3A Synchronous Buck Converter With Ultra-Low EMI"
+			(at 154.178 67.564 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "10"
+			(uuid "411c5598-e640-4d99-971f-f92597b6ecb3")
+		)
+		(pin "5"
+			(uuid "68c43e86-d805-414d-9460-246e0a2cb74a")
+		)
+		(pin "4"
+			(uuid "8b99ef60-abb2-4e76-a43f-e1eaa780460e")
+		)
+		(pin "11"
+			(uuid "babc05ef-c241-4fce-9127-8ad99b5cd24b")
+		)
+		(pin "7"
+			(uuid "1fcfd1a6-7afd-4dc2-adad-8311655fd09d")
+		)
+		(pin "1"
+			(uuid "fd045444-36f6-4ded-addc-ceeb661226f6")
+		)
+		(pin "12"
+			(uuid "e0ae4437-1574-49cb-9d30-d22cd6506a32")
+		)
+		(pin "3"
+			(uuid "a720f5c1-3d3e-453a-978c-f816ef868c1e")
+		)
+		(pin "9"
+			(uuid "d1a5c915-528d-4df5-a2f0-717dd25fb7df")
+		)
+		(pin "8"
+			(uuid "38279741-920c-44fd-ac2f-c4e6531249c7")
+		)
+		(pin "2"
+			(uuid "60808f48-f392-42f4-9b92-84ab9d25b824")
+		)
+		(pin "6"
+			(uuid "131224d9-e676-498c-bd31-41a5de660a92")
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/cb561777-351c-465d-9b35-0c3fdc019ec5"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 128.27 96.52 0)
 		(unit 1)
@@ -6819,7 +6702,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 57.15 68.58 0)
+		(at 57.15 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6830,7 +6713,7 @@
 		(fields_autoplaced yes)
 		(uuid "60f9a84d-b516-408b-9ce2-dd29f6ba416e")
 		(property "Reference" "#FLG02"
-			(at 57.15 66.675 0)
+			(at 57.15 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +6724,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 57.15 63.5 0)
+			(at 57.15 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6851,7 +6734,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 68.58 0)
+			(at 57.15 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6862,7 +6745,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 68.58 0)
+			(at 57.15 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +6756,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 57.15 68.58 0)
+			(at 57.15 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8287,85 +8170,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 50.8 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3d060a8-17ef-4b7b-ac97-202750ae0b57")
-		(property "Reference" "JP10"
-			(at 46.736 76.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 48.514 68.072 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 50.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 50.8 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d13efd39-0b20-4487-8a12-8b059ccd11da")
-		)
-		(pin "1"
-			(uuid "1855f3f1-ba89-4113-ac75-62f2de6a4718")
-		)
-		(instances
-			(project "4crp_rosin_press_smart_io_board"
-				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/cb561777-351c-465d-9b35-0c3fdc019ec5"
-					(reference "JP10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Polyfuse")
 		(at 49.53 90.17 90)
 		(unit 1)
@@ -8881,174 +8685,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LMR33630ARNXR:LMR33630ARNXR")
-		(at 157.48 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d74a51db-35ed-4573-ac95-2eaa24f23045")
-		(property "Reference" "U1"
-			(at 156.718 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LMR33630ARNXR"
-			(at 150.622 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LMR33630ARNXR:LMR36015FSCQRNXTQ1"
-			(at 154.94 69.596 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SIMPLE SWITCHER® 3.8V to 36V, 3A Synchronous Buck Converter With Ultra-Low EMI"
-			(at 154.178 67.564 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DISTRIBUTOR" ""
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LMR33630ARNXR"
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DPN" "296-49764-6-ND"
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Texas Instruments"
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description_1" ""
-			(at 157.48 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "6d411268-ebb1-494b-bc48-7f194968bb6b")
-		)
-		(pin "3"
-			(uuid "ee346c9a-4e4d-4cdf-ae69-90dbc8478f10")
-		)
-		(pin "8"
-			(uuid "ff20ae7c-c11f-4349-801c-b8aaad0e6934")
-		)
-		(pin "10"
-			(uuid "71f40a54-01b8-43fb-b257-4b497bc81025")
-		)
-		(pin "1"
-			(uuid "68b9503e-df9f-4477-adb3-89c29874ce51")
-		)
-		(pin "2"
-			(uuid "ad9b4b20-209f-4000-8563-1355895c2127")
-		)
-		(pin "4"
-			(uuid "e2cdfb4d-eb91-41e3-8940-c8ca60fc5d35")
-		)
-		(pin "5"
-			(uuid "a382bff5-b720-4324-b56a-851110697824")
-		)
-		(pin "7"
-			(uuid "3194510a-e230-495d-8513-a14009eb30a3")
-		)
-		(pin "9"
-			(uuid "bf784d42-8377-4ca8-8cc1-b05eee4aba05")
-		)
-		(pin "11"
-			(uuid "3616813d-1f8f-4251-9a75-8a252db182bc")
-		)
-		(pin "12"
-			(uuid "c4aeb0d6-9bd9-49f7-b2f9-f9fe3b3653e2")
-		)
-		(instances
-			(project "4crp_rosin_press_smart_io_board"
-				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/cb561777-351c-465d-9b35-0c3fdc019ec5"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "BLM18PG121SN1D:BLM18PG121SN1D")
 		(at 104.14 90.17 0)
 		(unit 1)
@@ -9363,7 +8999,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 43.18 67.31 0)
+		(at 43.18 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9374,7 +9010,7 @@
 		(fields_autoplaced yes)
 		(uuid "e99b2a98-87aa-4fc7-8901-ee9c29a9d1ce")
 		(property "Reference" "#PWR058"
-			(at 43.18 71.12 0)
+			(at 43.18 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9385,7 +9021,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 43.18 62.23 0)
+			(at 43.18 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9395,7 +9031,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 67.31 0)
+			(at 43.18 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9406,7 +9042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 67.31 0)
+			(at 43.18 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9053,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 43.18 67.31 0)
+			(at 43.18 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
