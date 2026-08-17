@@ -287,7 +287,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|1993900|965200|0c3fc991-09d3-4502-840d-ded51174866d|2c673f6b-daf1-45a3-b9c3-ec11fd410a45|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -1201,7 +1206,7 @@
     "PART_NUM": "XD-000-001",
     "PROJ_TITLE": "4CRP ROSIN PRESS SMART IO BOARD",
     "REV": "A",
-    "STATUS": "DRAFT"
+    "STATUS": "CHECKED"
   },
   "tuning_profiles": {
     "meta": {
