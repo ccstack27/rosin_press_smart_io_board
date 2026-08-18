@@ -37,3 +37,6 @@ __pycache__/
 
 # Keep shared project settings + text variables:
 #   *.kicad_pro is intentionally NOT ignored.
+
+# --- Render exports (large binaries, kept local) ------------------------------
+images/

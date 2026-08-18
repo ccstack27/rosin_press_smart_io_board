@@ -132,7 +132,7 @@
 			(rows no)
 			(cols no)
 		)
-		(column_widths 106.68 99.06 65.786)
+		(column_widths 106.68 104.14 65.786)
 		(row_heights 15.24 123.952)
 		(uuid "d88c2d93-7de0-4651-829d-ec11a42be062")
 		(cells
@@ -158,7 +158,7 @@
 			(table_cell ""
 				(exclude_from_sim no)
 				(at 127 19.05 0)
-				(size 99.06 15.24)
+				(size 104.14 15.24)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -176,7 +176,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 226.06 19.05 0)
+				(at 231.14 19.05 0)
 				(size 65.786 15.24)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -212,10 +212,10 @@
 				)
 				(uuid "c3216ed6-bd95-42e3-8579-b4e49ac8d27d")
 			)
-			(table_cell "Differential Impedance Calculation Summary\nTo ensure high-speed signal integrity across the PCB interface, an edge-coupled microstrip impedance analysis was performed based on standard 1 oz copper thickness and FR-4 dielectric parameters.\n\nParameters & Specifications:\n\nTrace Configuration: Edge-Coupled Microstrip (Outer Layer)\nTrace Copper Thickness (t): 0.035 mm (1 oz Cu)\nDielectric Height (h): 0.100 mm\nDielectric Constant (ER): 4.4 (FR-4)\nTrace Width (w): 0.1247 mm\nTrace Spacing (s): 0.200 mm\n\nKey Results:\n\nDifferential Impedance (Zd): ~100.00 ohms\n\nConclusion:\nThe trace width and spacing parameters have been evaluated to achieve a target differential impedance of 100 ohms, matching standard high-speed differential pair requirements (such as USB or Ethernet differential routing). Final stackup adjustments and solder mask influences will be coordinated directly with the PCB fabricator prior to production."
+			(table_cell "Differential Impedance Calculation\n\nTo ensure high-speed signal integrity across the PCB interface, an edge-coupled microstrip impedance analysis was performed based on standard 1 oz copper thickness and FR-4 dielectric parameters.\n\nParameters & Specifications:\n\nTrace Configuration: Edge-Coupled Microstrip (Outer Layer)\nTrace Copper Thickness (t): 0.035 mm (1 oz Cu)\nDielectric Height (h): 0.100 mm\nDielectric Constant (ER): 4.4 (FR-4)\nTrace Width (w): 0.1247 mm\nTrace Spacing (s): 0.200 mm\n\nKey Results:\n\nDifferential Impedance (Zd): ~100.00 ohms\n\nConclusion:\nThe trace width and spacing parameters have been evaluated to achieve a target differential impedance of 100 ohms, matching standard high-speed differential pair requirements (such as USB or Ethernet differential routing). Final stackup adjustments and solder mask influences will be coordinated directly with the PCB fabricator prior to production."
 				(exclude_from_sim no)
 				(at 127 34.29 0)
-				(size 99.06 123.952)
+				(size 104.14 123.952)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -233,7 +233,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 226.06 34.29 0)
+				(at 231.14 34.29 0)
 				(size 65.786 123.952)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)

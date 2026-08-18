@@ -132,7 +132,7 @@
 		)
 		(uuid "0f6db8d9-e475-42f9-a2c9-d964e2e54543")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 192.913 120.3484 0)
 		(size 18.034 6.1436)
@@ -232,7 +232,7 @@
 		)
 		(uuid "2a25a1ed-6d33-495c-b1bb-fb39f122ad27")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 112.776 141.1764 0)
 		(size 18.034 6.1436)
@@ -292,7 +292,7 @@
 		)
 		(uuid "3f7f6ae3-e284-4b00-89ab-6af544af5d49")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 67.056 141.1764 0)
 		(size 18.034 6.1436)
@@ -452,7 +452,7 @@
 		)
 		(uuid "8befef5e-2e28-4ff2-aa95-7bc67f264433")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 211.582 96.139 0)
 		(size 18.034 6.1436)
@@ -572,7 +572,7 @@
 		)
 		(uuid "b026ce0c-c39c-4769-94a7-8c58d6b462e8")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 211.582 110.363 0)
 		(size 18.034 6.1436)
@@ -652,7 +652,7 @@
 		)
 		(uuid "be0e9328-54ab-42ef-85f0-fad05441ef8a")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 211.582 103.251 0)
 		(size 18.034 6.1436)
@@ -692,7 +692,7 @@
 		)
 		(uuid "dabc81ad-2f8d-4433-983b-f77184911234")
 	)
-	(text_box "ANALOG I/O"
+	(text_box "ADC"
 		(exclude_from_sim no)
 		(at 89.916 141.1764 0)
 		(size 18.034 6.1436)
@@ -7418,6 +7418,52 @@
 					)
 				)
 				(uuid "0d4e04f2-0bed-44c1-a1ec-8349b9ae62a9")
+			)
+		)
+	)
+	(sheet
+		(at 236.22 149.86)
+		(size 35.56 6.35)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55aa2fb0-0e06-46c7-a2e8-b5da9faae911")
+		(property "Sheetname" "Block Diagram Code"
+			(at 236.22 149.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "block_diagram_code.kicad_sch"
+			(at 236.22 156.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/2cded5dc-178d-45cc-aa5b-128125093025"
+					(page "26")
+				)
 			)
 		)
 	)

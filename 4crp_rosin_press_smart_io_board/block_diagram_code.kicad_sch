@@ -1,0 +1,116 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "915e18e2-11ec-42a9-bee7-972bc3e8064f")
+	(paper "A4" portrait)
+	(title_block
+		(date "2026-07-16")
+		(rev "${REV}")
+		(company "${COMPANY}")
+		(comment 1 "${DRAWN_BY}")
+		(comment 2 "${DESIGNED_BY}")
+		(comment 3 "${CHECKED_BY}")
+		(comment 4 "${APPROVED_BY}")
+		(comment 5 "${FAB_PRESET}")
+		(comment 6 "${STATUS}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 59.69 220.98)
+		(end 194.31 250.19)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a784e712-e2c7-4ff4-b87e-8729e2cb9ab0")
+	)
+	(text "---\nconfig:\n  layout: fixed\n---\nflowchart TB\n    n1[\"Power Entry Module\"] --> n2[\"Emergency Stop Push Button\"]\n    n2 --> n3[\"Circuit Breaker PN: 5730-FAZ-D15/1-NA-L-SP-ND\"]\n    n3 --> n9[\"Terminal Block VAC PN: 277-3329-ND\"]\n    n4[\"SSR 3PN: DR2224D30U\"] --> n7[\"Silicone Heater Filter Brace\"]\n    n6[\"SSR 1 PN: DR2224D30U\"] --> n8[\"Silicone Heater Piston\"]\n    n9 --> n4 & n5[\"SSR 2 PN: DR2224D30U\"] & n6 & n11[\"AC to DC 24V PN: 1866-3522-ND\"]\n    n5 --> n10[\"Silicone Heater Chamber\"]\n    n12[\"Relay Output 1\"] -- \"3-32V\" --> n6\n    n13[\"Relay Output 2\"] -- \"3-32V\" --> n5\n    n14[\"Relay Output 3\"] -- \"3-32V\" --> n4\n    n15[\"4CRP Rosin Press Controller\"] --> n17[\"Relay Output 2\"] & n19[\"Relay Output 3\"] & n16[\"Relay Output 1\"]\n    n15 -- </br> --> n27[\"DC Motor Driver\"]\n    n11 --> n23[\"24VDC Board Input\"]\n    n29[\"Joystick Paddle PN: GH7881-ND\"] -- \"0.5V - 4.5V\" --> n15\n    n30[\"HMI PN: MT8072iP\"] -- ETH --> n15\n    n27 --> n28[\"Mini Hydraulic Power Pack PN: HR080-R103-D45BK4W-160/160-1/8\"]\n    n8 -- Heat --> n31[\"PT100 3-Wire Temp Sensor\"]\n    n20[\"ADC\"] <--> n31\n    n10 -- Heat --> n32[\"PT100 3-Wire Temp Sensor\"]\n    n7 -- Heat --> n33[\"PT100 3-Wire Temp Sensor\"]\n    n21[\"ADC\"] <--> n32\n    n22[\"ADC\"] <--> n33\n    n34[\"24VDC Board Input\"] --> n15\n    n24[\"ADC\"] --> n15\n    n25[\"ADC\"] --> n15\n    n26[\"ADC\"] --> n15\n    n37[\"ADC\"] --> n15\n    n36[\"Pressure Sensor PN: LPPT25-20-3000H\"] <-- \"4-20mA\" --> n37\n\n    n1@{ shape: rect}\n    n13@{ shape: rect}\n    n14@{ shape: rect}\n    n15@{ shape: rect}\n    n17@{ shape: rect}\n    n19@{ shape: rect}\n    n16@{ shape: rect}\n    n27@{ shape: rect}\n    n29@{ shape: rect}\n    n30@{ shape: rect}\n    n28@{ shape: rect}\n    n31@{ shape: rect}\n    n20@{ shape: rect}\n    n32@{ shape: rect}\n    n33@{ shape: rect}\n    n21@{ shape: rect}\n    n22@{ shape: rect}\n    n34@{ shape: rect}\n    n24@{ shape: rect}\n    n25@{ shape: rect}\n    n26@{ shape: rect}\n    n37@{ shape: rect}\n    n36@{ shape: rect}\n    style n1 color:#000000,fill:transparent,stroke:#000000\n    style n2 color:#000000,stroke:#000000\n    style n3 color:#000000,stroke:#000000\n    style n9 stroke:#000000\n    style n15 color:#000000,fill:transparent,stroke:#000000\n    linkStyle 0 stroke:#2962FF,fill:none\n    linkStyle 1 stroke:#2962FF,fill:none\n    linkStyle 2 stroke:#2962FF,fill:none\n    linkStyle 3 stroke:#2962FF,fill:none\n    linkStyle 4 stroke:#2962FF,fill:none\n    linkStyle 5 stroke:#2962FF,fill:none\n    linkStyle 6 stroke:#2962FF,fill:none\n    linkStyle 7 stroke:#2962FF,fill:none\n    linkStyle 8 stroke:#2962FF,fill:none\n    linkStyle 9 stroke:#2962FF,fill:none\n    linkStyle 17 stroke:#D50000,fill:none\n    linkStyle 27 stroke:#D50000,fill:none"
+		(exclude_from_sim no)
+		(at 28.194 109.474 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81a38d1b-16f6-4e16-965c-0b789316a5af")
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols no)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 132.08)
+		(row_heights 3.81 19.05 3.81)
+		(uuid "b95df762-30f7-4759-9aae-213ed98e36ab")
+		(cells
+			(table_cell "PROPRIETARY AND CONFIDENTIALITY NOTICE"
+				(exclude_from_sim no)
+				(at 60.96 222.25 0)
+				(size 132.08 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+				(uuid "f89a86c6-6567-4f5a-b540-9de08ef79674")
+			)
+			(table_cell "This document, including all schematic drawings, circuit designs, PCB layouts, bill of materials, and related technical specifications herein, contains confidential and proprietary information belonging to ${COMPANY}. This information is provided under a duty of confidence and solely for the authorized purpose of evaluating, testing, manufacturing, or maintaining the ${PROJ_TITLE}. By receiving or viewing this document, the recipient agrees: (1) to maintain this information in strict confidence; (2) not to copy, reproduce, modify, scan, digitize, transmit, or distribute this document, in whole or in part, without the express prior written consent of ${COMPANY}; and (3) not to use this information for any competitive purpose, or to reverse engineer, clone, or manufacture the assembly or parts shown herein. All rights under patent, copyright, trademark, and trade secret laws are reserved."
+				(exclude_from_sim no)
+				(at 60.96 226.06 0)
+				(size 132.08 19.05)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "fd0c7a2b-ce3c-472a-acdb-4cb2eba0cf22")
+			)
+			(table_cell "Copyright © 2026 ${COMPANY}. All Rights Reserved."
+				(exclude_from_sim no)
+				(at 60.96 245.11 0)
+				(size 132.08 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "0d4e04f2-0bed-44c1-a1ec-8349b9ae62a9")
+			)
+		)
+	)
+)
