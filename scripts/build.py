@@ -62,6 +62,10 @@ GATED_PHASES = {"checked", "released"}   # ERC/DRC violations fail the build her
 # on PATH. Matches any installed KiCad (10.0, 9.0, ...) so you don't hardcode one.
 WINDOWS_KICAD_ROOT = r"C:\Program Files\KiCad"
 
+# Never searched when falling back to a one-level scan for the .kicad_pro:
+# build outputs, vendor presets, private data, libraries, this script dir.
+NOISE_DIRNAMES = {"build", "preset", "client_private", "libraries", "fab", "scripts"}
+
 
 # --------------------------------------------------------------------------- #
 # Helpers
@@ -88,21 +92,41 @@ def find_kicad_cli(override: str | None) -> str:
     sys.exit("ERROR: kicad-cli not found. Install KiCad or set KICAD_CLI.")
 
 
-def find_project(explicit: str | None) -> Path:
-    """Return the .kicad_pro path (explicit, or the single one in 01_design_files/).
+def _is_noise_dir(d: Path) -> bool:
+    """True for directories that never hold the main design."""
+    return (d.name in NOISE_DIRNAMES
+            or d.name.startswith(".")
+            or d.name.startswith("_restore_backup_")
+            or d.name.endswith("-backups"))
 
-    The glob is top-level only (non-recursive), so preset project files under
-    01_design_files/manufacturer_presets/ are never picked up by mistake.
+
+def find_project(explicit: str | None) -> Path:
+    """Return the .kicad_pro path: explicit > DESIGN_DIRNAME/ > repo root > one level down.
+
+    Every glob is top-level only (non-recursive), so preset project files and the
+    nested _restore_backup_*/ copies are never picked up by mistake.
     """
     if explicit:
         return Path(explicit).resolve()
-    design_dir = REPO_ROOT / DESIGN_DIRNAME
-    search_dir = design_dir if design_dir.is_dir() else REPO_ROOT
-    matches = sorted(search_dir.glob("*.kicad_pro"))
+
+    matches: list[Path] = []
+    for search_dir in (REPO_ROOT / DESIGN_DIRNAME, REPO_ROOT):
+        if search_dir.is_dir():
+            matches = sorted(search_dir.glob("*.kicad_pro"))
+            if matches:
+                break
+
+    # Fallback: the design lives in a codename-named subdirectory of the repo.
     if not matches:
-        sys.exit(f"ERROR: no .kicad_pro found in {search_dir}. Use --project.")
+        matches = sorted(f
+                         for d in sorted(REPO_ROOT.iterdir())
+                         if d.is_dir() and not _is_noise_dir(d)
+                         for f in d.glob("*.kicad_pro"))
+
+    if not matches:
+        sys.exit(f"ERROR: no .kicad_pro found under {REPO_ROOT}. Use --project.")
     if len(matches) > 1:
-        sys.exit(f"ERROR: multiple .kicad_pro files in {search_dir}: {matches}. Use --project.")
+        sys.exit(f"ERROR: multiple .kicad_pro files found: {matches}. Use --project.")
     return matches[0]
 
 
