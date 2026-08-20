@@ -2078,7 +2078,7 @@
 			)
 		)
 		(separators
-			(rows yes)
+			(rows no)
 			(cols yes)
 			(stroke
 				(width 0)
@@ -2102,7 +2102,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "d33b8ba5-6350-4dfc-a7da-7bb82f6ae88d")
 			)
@@ -2119,7 +2119,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "49d9ca5a-a64c-44ac-bc74-d27a0ab73523")
 			)
@@ -2136,7 +2136,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "91d0355b-d439-4940-b0ab-efe920584f58")
 			)
@@ -2153,7 +2153,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "4651b323-0e48-42d9-82fe-21abae1d59b9")
 			)

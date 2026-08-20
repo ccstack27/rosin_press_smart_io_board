@@ -79,6 +79,16 @@
 		)
 		(uuid "6969830f-a078-4a57-8fce-cd826bfe431e")
 	)
+	(text "0.15W"
+		(exclude_from_sim no)
+		(at 165.608 108.204 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "80ba05a7-f8a4-4083-ae24-db71c431f218")
+	)
 	(text "0.48W\nat 24VDC"
 		(exclude_from_sim no)
 		(at 133.35 90.932 0)
@@ -90,6 +100,16 @@
 		)
 		(uuid "84ecfdb4-a29d-489b-b2ed-00e5e15617d1")
 	)
+	(text "0.15W"
+		(exclude_from_sim no)
+		(at 165.608 115.824 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "869cdafc-76b9-4d5d-a238-a552997e618a")
+	)
 	(text "30W"
 		(exclude_from_sim no)
 		(at 95.9854 70.612 0)
@@ -99,6 +119,16 @@
 			)
 		)
 		(uuid "9ed71d98-9b79-45ff-bcc4-0a62ec5dcec1")
+	)
+	(text "1.15W"
+		(exclude_from_sim no)
+		(at 160.782 126.238 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a43b771d-00e2-49f3-b1fd-37304e3158f3")
 	)
 	(text "Approx \n150W to 190W\nat 24VDC"
 		(exclude_from_sim no)
@@ -110,6 +140,46 @@
 			(justify left)
 		)
 		(uuid "bc54453a-17a5-409c-8d4b-4d92f428db8f")
+	)
+	(text "0.1W"
+		(exclude_from_sim no)
+		(at 227.584 82.804 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c4d986b5-84e9-46fc-b2be-bc87a41ff7a4")
+	)
+	(text "0.27W"
+		(exclude_from_sim no)
+		(at 165.862 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d24dd293-5ac9-4aa8-bb39-7c8c2e3e3c44")
+	)
+	(text "0.57W"
+		(exclude_from_sim no)
+		(at 165.862 79.502 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dc979510-2e8f-4df7-8da3-c3a2158e7d72")
+	)
+	(text "0.15W"
+		(exclude_from_sim no)
+		(at 165.608 100.584 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ddff64c0-e549-4bc7-b89c-d1b77e2e00b1")
 	)
 	(text "125W"
 		(exclude_from_sim no)

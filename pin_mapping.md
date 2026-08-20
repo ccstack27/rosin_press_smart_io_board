@@ -40,3 +40,19 @@ This document specifies the pin assignment and signal direction/type from the pe
 *   **SSR_SIG2 (Piston Heater)** (GPIO39 / Pin 32): **Output**
 *   **SSR_SIG3 (Filter Brace Heater)** (GPIO40 / Pin 33): **Output**
 
+## 8. Status Indicator LEDs
+Both LEDs are driven low-side: the anode sits on +3V3 through a 330R series resistor and the GPIO sinks the current, so a **logic LOW lights the LED**.
+*   **STAT_LED1 (D15)** (GPIO42 / Pin 35): **Output** (Active-low)
+*   **STAT_LED2 (D16)** (GPIO45 / Pin 26): **Output** (Active-low)
+
+## 9. Spare GPIO Header (J7 - Do Not Populate)
+Six uncommitted GPIOs are routed to the J7 expansion header behind D17, an eight-line ESD array. J7 is laid out as a footprint only and is marked DNP in the current revision; the pins are unassigned in firmware and free for future use.
+*   **SPARE1** (GPIO17 / Pin 10): **Unassigned** (J7 pin 1)
+*   **SPARE2** (GPIO18 / Pin 11): **Unassigned** (J7 pin 2)
+*   **SPARE3** (GPIO19 / Pin 13): **Unassigned** (J7 pin 3)
+*   **SPARE4** (GPIO20 / Pin 14): **Unassigned** (J7 pin 4)
+*   **SPARE5** (GPIO37 / Pin 30): **Unassigned** (J7 pin 5)
+*   **SPARE6** (GPIO46 / Pin 16): **Unassigned** (J7 pin 6)
+
+Note that GPIO19 and GPIO20 are the ESP32-S3's native USB D- and D+ pins, and GPIO46 is a strapping pin sampled at reset. Both constraints apply if these spares are ever populated.
+

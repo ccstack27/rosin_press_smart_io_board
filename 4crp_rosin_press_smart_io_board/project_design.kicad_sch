@@ -28,26 +28,6 @@
 		)
 		(uuid "8177b9ea-7e3e-412c-80e3-ecfe0f29b21d")
 	)
-	(text "https://www.pololu.com/product-info-merged/3147"
-		(exclude_from_sim no)
-		(at 62.7376 215.1798 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6b0f43a8-e28b-4642-98a6-a426a208de08")
-	)
-	(text "https://grayhill.com/wp-content/uploads/media/68b-datasheet.pdf"
-		(exclude_from_sim no)
-		(at 63.5 223.774 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "86ba1e4b-a07c-4b6b-b691-9a9424e11146")
-	)
 	(table
 		(column_count 1)
 		(border
@@ -132,14 +112,14 @@
 			(rows no)
 			(cols no)
 		)
-		(column_widths 106.68 104.14 65.786)
-		(row_heights 15.24 123.952)
+		(column_widths 125.73 5.08 118.11)
+		(row_heights 13.97 105.41)
 		(uuid "d88c2d93-7de0-4651-829d-ec11a42be062")
 		(cells
 			(table_cell "PROJECT DESIGN"
 				(exclude_from_sim no)
-				(at 20.32 19.05 0)
-				(size 106.68 15.24)
+				(at 20.32 17.78 0)
+				(size 125.73 13.97)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -157,8 +137,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 127 19.05 0)
-				(size 104.14 15.24)
+				(at 146.05 17.78 0)
+				(size 5.08 13.97)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -176,8 +156,8 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 231.14 19.05 0)
-				(size 65.786 15.24)
+				(at 151.13 17.78 0)
+				(size 118.11 13.97)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -193,10 +173,10 @@
 				)
 				(uuid "ee159569-199d-41d8-ad86-8e033b4f1076")
 			)
-			(table_cell "System Overview\n\nThe Smart IO Board is a custom-designed printed circuit board engineered to act as the centralized controller for the Rosin Press. The design completely replaces the machine's previous off-the-shelf programmable logic controller architecture. Mounted inside a custom mounting enclosure, the board consolidates low-voltage system logic and interfaces directly with external components, such as heaters, sensors, and power units, using quick-disconnect terminal blocks to ensure modularity and ease of maintenance.\n\n\nCentral Processing and Communications\n\nAt the core of the design is an industrial-grade microcontroller board that manages all control logic, sensor data processing, automated extraction sequences, and safety interlocks. The board interfaces with the machine operator via a touchscreen human-machine interface. The interface connects directly to the controller board and communicates over serial and network lines to control automated functions, such as pressure gain timing, auto-retract sequences, and temperature adjustments.\n\n\nThermal Control and Solid-State Relay Interface\n\nThe board operates exclusively on low-voltage logic and signal levels. To switch the heating zones safely, the board outputs low-voltage logic control signals to command external, panel-mounted solid-state relays. All high-voltage mains delivery remains off-board to eliminate voltage hazards, simplify thermal dissipation, and comply with safety regulations. Temperature monitoring from each zone is done via temperature sensors routed to external transmitters that convert the readings to noise-immune current loop signals sent back to the board.\n\n\nAnalog Front-End and Sensor Interface\n\nTo replace the programmable logic controller's bulky analog input modules, the board is designed with custom current loop receiver channels. These channels read inputs from the pressure transmitter and the external temperature transmitters. Each receiver channel includes protection and conditioning circuitry, featuring resettable fuses to protect the shunt resistors from overcurrent, low-pass filters to attenuate high-frequency noise, and transient voltage suppression and clamping diodes to protect the microcontroller analog-to-digital converter inputs from overvoltage spikes.\n\n\nMotion Control\n\nThe board directly integrates a high current motor driver circuit to control the brushed motor of the mini hydraulic power pack. The driver accepts an analog speed control signal from the microcontroller, which implements a firmware deadband around the neutral position to prevent motor drift or jitter. This bridges the operator speed inputs read from a Hall effect joystick paddle with automated speed and pressure controls, allowing the system to handle motor startup and stall currents under heavy hydraulic loads.\n\n\nSafety and System Boundaries\n\nTo maintain regulatory compliance and safety, all high-energy mains delivery and critical safety circuits remain strictly off-board. These external components include the power entry module, circuit breaker, main power supply, emergency stop pushbutton, solid-state relays, and the hydraulic power pack. The emergency stop pushbutton functions as a physical hardware disconnect that interrupts the entire power supply by cutting power directly from the mains. For logic-level protection, the motor's internal thermal switch is monitored by the microcontroller to trigger an immediate shutdown of the motor driver if an overheat condition occurs."
+			(table_cell "System Overview\n\nThe Smart IO Board is a custom-designed printed circuit board that acts as the centralized controller for the 4CRP Rosin Press, completely replacing the machine's previous off-the-shelf programmable logic controller architecture. It is a single 112 mm x 74 mm four-layer FR-4 assembly mounted inside a custom enclosure. Every field interface terminates on TE Connectivity 282837 series quick-disconnect terminal blocks to ensure modularity and ease of maintenance, and all high-voltage mains delivery remains strictly off-board. The board accepts a single 24 VDC input, derives its own 5 V and 3.3 V rails, and implements seven functional blocks: microcontroller and programming interface, Ethernet, three-channel RTD temperature acquisition, a 4-20 mA pressure loop receiver, an operator paddle input, three solid-state relay driver outputs, and a discrete H-bridge motor drive.\n\n\nPower Architecture\n\nThe 24 VDC input enters on a 2-position terminal through a resettable polyfuse, a bidirectional TVS (SMCJ26A, 26 V standoff), and a series Schottky diode for reverse-polarity blocking, followed by a pi filter built around a ferrite bead. An LMR33630 synchronous buck converter generates the +5.00 V primary rail at up to 3 A, set by a 100 K / 24.9 K feedback divider against the 1.0 V internal reference, and a TLV75733 LDO derives +3.3 V from it. An LM66100 ideal-diode controller ORs USB-C VBUS onto the 5 V rail while blocking reverse current, so the board can be bench-powered and programmed over USB with the main supply absent, and cannot back-feed a host when it is present. The 24 V feed to the pressure loop and the 5 V feed to the joystick paddle are each individually fused.\n\nThe power analysis records the per-block budget at 24 VDC: the on-board logic blocks are each sub-watt, the intermediate loads are 10.08 W and 20 W to 30 W, and the hydraulic motor and chamber heater dominate at approximately 150 W to 190 W and 125 W respectively.\n\n\nCentral Processing and Communications\n\nControl logic, sensor processing, extraction sequencing and safety interlocks run on an ESP32-S3-WROOM-1U module, the external-antenna variant, from the 3.3 V rail. A CP2102N USB-to-UART bridge on a USB-C port provides programming and console access; a transistor pair translates DTR and RTS into the reset and boot sequence so no manual strapping is required, and pushbuttons retain manual control. A USBLC6-2SC6 clamps ESD on the USB lines, and an eight-line ESD array protects six uncommitted GPIOs routed to a do-not-populate expansion header.\n\nThe operator touchscreen HMI connects over the board's Ethernet port, handled by a WIZnet W5500 hardwired TCP/IP controller with a 25 MHz crystal and an integrated-magnetics RJ45 jack, so the HMI commands pressure gain timing, auto-retract sequences and temperature adjustments over a standard network link. Peripheral buses are shared: one SPI bus serves the W5500 and all three temperature converters, and one I2C bus serves the pressure monitor, with each peripheral retaining its own chip select and interrupt or data-ready line. Complete GPIO assignments, with signal direction and module pin numbers, are documented separately in the project pin mapping.\n\n\nTemperature Acquisition\n\nEach of the three heater zones (chamber, piston, filter brace) has its own MAX31865 resistance-to-digital converter with a 400 ohm reference resistor, the standard 4 x R0 value for a 100 ohm platinum element. The PT100 sensors land directly on dedicated three-wire terminals, eliminating the external temperature transmitters and current loops the previous architecture required. Per-channel solder jumpers sit in the data-ready return and both sense legs, so a channel can be reconfigured without cutting traces."
 				(exclude_from_sim no)
-				(at 20.32 34.29 0)
-				(size 106.68 123.952)
+				(at 20.32 31.75 0)
+				(size 125.73 105.41)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -212,10 +192,10 @@
 				)
 				(uuid "c3216ed6-bd95-42e3-8579-b4e49ac8d27d")
 			)
-			(table_cell "Differential Impedance Calculation\n\nTo ensure high-speed signal integrity across the PCB interface, an edge-coupled microstrip impedance analysis was performed based on standard 1 oz copper thickness and FR-4 dielectric parameters.\n\nParameters & Specifications:\n\nTrace Configuration: Edge-Coupled Microstrip (Outer Layer)\nTrace Copper Thickness (t): 0.035 mm (1 oz Cu)\nDielectric Height (h): 0.100 mm\nDielectric Constant (ER): 4.4 (FR-4)\nTrace Width (w): 0.1247 mm\nTrace Spacing (s): 0.200 mm\n\nKey Results:\n\nDifferential Impedance (Zd): ~100.00 ohms\n\nConclusion:\nThe trace width and spacing parameters have been evaluated to achieve a target differential impedance of 100 ohms, matching standard high-speed differential pair requirements (such as USB or Ethernet differential routing). Final stackup adjustments and solder mask influences will be coordinated directly with the PCB fabricator prior to production."
+			(table_cell ""
 				(exclude_from_sim no)
-				(at 127 34.29 0)
-				(size 104.14 123.952)
+				(at 146.05 31.75 0)
+				(size 5.08 105.41)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -231,10 +211,10 @@
 				)
 				(uuid "16d94c33-2fe7-4a15-872e-af430e700222")
 			)
-			(table_cell ""
+			(table_cell "Pressure and Operator Input\n\nPressure is read by an INA219 current-shunt monitor acting as a 4-20 mA loop receiver. The loop return is protected by a TVS and a polyfuse and develops across a 15 ohm sense resistor, chosen so the full 4-20 mA span maps to 60-300 mV. This fits the converter's +/-320 mV input range at unity gain with no attenuation, preserving full measurement resolution. Series input resistors and a differential filter attenuate high-frequency noise.\n\nThe Grayhill 68B Hall-effect paddle is conditioned by a 10 K / 10 K divider that scales its 0-5 V ratiometric output to the 3.3 V ADC range, a low-pass filter rolling off near 320 Hz, and a BAT54S dual Schottky clamp that protects the ADC input from overvoltage spikes. A second  but left do-not-populate.\n\n                                                                                                                   Heater Switching and Motion Control\n                                                                                                                   Three identical low-side 2N7002 drivers commd 30 A solid-state relays, each with a gatepull-down that holds the output off while the microcontroller is in reset, a TVS on the field terminal, and a local LED confirming the zone is being commanded. No mains voltage is present anywhere on the board.\n\nThe hydraulic power pack motor is driven by a DRV8701E gate driver commanding a discrete H-bridge of four Infineon IAUC100N04S6L025 MOSFETs, so the switching dy of the controller. The microcontroller sets direction on a phase line and controls speed by pulse-width modulating the enable input, with a firmware deadband around neutral to prevent drift or jitter. A 1 mOhm shunt and a 1.65 V reference divider set the driver's internal chopping current limit to 80 A, matching the at 160 bar. Fault and current-limit outputsare monitored by firmware, and the analog current-sense output returns to the ADC.\n\n\nPCB Implementation\n\nThe board is 112 mm x 74 mm on 1.6 mm FR-4 with four 35 um copper layers: signal, ground plane, power plane, signal.\nNet classes are 0.20 mm default track, 0.40 1247 mm on a 0.20 mm gap for the Ethernetdifferential pairs, targeting 100 ohm differential over the 0.1 mm outer dielectric. A ground fill spans all four layers, and the H-bridge outputs are poured on the power layer rather than routed as tracks, so the motor current is\ncarried in plane copper. Four isolated mountd 22 test points covering every rail andcritical node support assembly and bring-up.\n\n\nSafety and Verification                                                                                               \nAll high-energy mains delivery and critical safety circuits remain strictly off-board: the power entry module, circuit breaker, main power supply, emergency stop pushbutton, solid-state relays, and hydraulic power pack. The emergency stop functions as a physical hardware disconnect that cuts power directly from the mains. On the board, the motor driver's current limit, fault reporting and sleep control form the logic-level protection layer, and the input rail is protected by a polyfuse, a TVS and reverse-p\n\nThe current revision (REV A, status CHECKED, part number 4CRP-PCB001) clears the automated gate with 0 ERC violations, 0 DRC violations, 0 unconnected items and 0"
 				(exclude_from_sim no)
-				(at 231.14 34.29 0)
-				(size 65.786 123.952)
+				(at 151.13 31.75 0)
+				(size 118.11 105.41)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -242,7 +222,7 @@
 				)
 				(effects
 					(font
-						(size 1.778 1.778)
+						(size 1.27 1.27)
 						(thickness 0.3175)
 					)
 					(justify left top)

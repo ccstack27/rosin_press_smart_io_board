@@ -152,7 +152,7 @@
 		)
 		(uuid "1655f66d-4ba6-448d-9987-8c7e910ffb42")
 	)
-	(text_box "SILICON HEATER PISTON"
+	(text_box "SILICON HEATER CHAMBER"
 		(exclude_from_sim no)
 		(at 94.488 115.6494 0)
 		(size 8.89 8.0376)
@@ -312,10 +312,10 @@
 		)
 		(uuid "481e8bc1-769f-4eaa-b183-f9c15b7587a6")
 	)
-	(text_box "SILICON HEATER PISTON"
+	(text_box "SILICON HEATER FILTER BRACE"
 		(exclude_from_sim no)
 		(at 117.348 115.6494 0)
-		(size 8.89 8.0376)
+		(size 8.89 8.8106)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width -0.0001)
@@ -2104,7 +2104,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 123.698) (xy 121.92 126.619)
+			(xy 121.92 124.46) (xy 121.92 126.619)
 		)
 		(stroke
 			(width 0)

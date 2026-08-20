@@ -3204,16 +3204,6 @@
 		)
 		(uuid "2c859216-166f-43cd-93dd-216125e48fc5")
 	)
-	(text "B140HW-7"
-		(exclude_from_sim no)
-		(at 80.264 78.994 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "498709f0-f816-4a45-b017-892f9b638c38")
-	)
 	(text "Current - Output 300mA"
 		(exclude_from_sim no)
 		(at 219.964 67.564 0)

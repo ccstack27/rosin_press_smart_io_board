@@ -15608,7 +15608,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TP_USB_DN"
+		(property "Value" "TP_GND"
 			(at 113.5379 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
