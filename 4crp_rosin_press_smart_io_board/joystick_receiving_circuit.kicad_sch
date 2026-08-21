@@ -3126,7 +3126,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "58fcaf9d-bb0d-4fa9-aec5-1191a997021b")
-		(property "Reference" "TP27"
+		(property "Reference" "TP6"
 			(at 194.31 66.548 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3209,7 +3209,7 @@
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/e155c490-0e83-4632-a86e-c7a0101fd579"
-					(reference "TP27")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
