@@ -2330,6 +2330,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 162.56 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4521fde-a842-4735-92f5-57e892de0c1b")
 		)
@@ -2517,6 +2528,17 @@
 			)
 		)
 		(property "MPN" "282837-2"
+			(at 135.89 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 135.89 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2855,6 +2877,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 152.4 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "423d6d73-4e30-4c28-8493-16df649fce32")
 		)
@@ -2967,6 +3000,17 @@
 			)
 		)
 		(property "MPN" "CRCW06033K30FKEA"
+			(at 152.4 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 152.4 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3224,6 +3268,17 @@
 			)
 		)
 		(property "Description_1" ""
+			(at 134.62 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 134.62 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -3761,6 +3816,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 156.21 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd4372c0-bd7b-4b64-a0f1-658f2bae9c11")
 		)
@@ -3877,6 +3943,17 @@
 			)
 		)
 		(property "MPN" "2N7002"
+			(at 149.86 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 149.86 96.52 0)
 			(hide yes)
 			(show_name no)

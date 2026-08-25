@@ -3998,6 +3998,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f55cae7-4368-4e2f-ba8a-9f4bfff0df95")
 		)
@@ -4101,6 +4112,17 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710RL"
+			(at 243.84 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 243.84 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -4426,6 +4448,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 44.45 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1696aa09-32fb-4010-9c2c-e3f354ca838b")
 		)
@@ -4526,6 +4559,17 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710RL"
+			(at 189.23 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 189.23 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -4641,6 +4685,17 @@
 			)
 		)
 		(property "MPN" "CSNL2512FT1L00"
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5249,6 +5304,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 67.31 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a087bb23-bd12-48db-87e7-b139ab32bd92")
 		)
@@ -5477,6 +5543,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 142.24 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 142.24 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6160,6 +6237,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 67.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f59eae4f-b0e2-4845-9de0-9e2130309f0a")
 		)
@@ -6264,6 +6352,17 @@
 		)
 		(property "MPN" "IAUC100N04S6L025ATMA1"
 			(at 199.39 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 199.39 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6417,6 +6516,17 @@
 			)
 		)
 		(property "MPN" "3314J-1-103E"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6632,6 +6742,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 163.83 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2cac47fa-b946-4a38-a3b0-4aeeafdaf341")
 		)
@@ -6735,6 +6856,17 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710RL"
+			(at 189.23 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 189.23 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -7265,6 +7397,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 76.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46050338-79ba-4b7f-9221-35f09727396a")
 		)
@@ -7369,6 +7512,17 @@
 			)
 		)
 		(property "MPN" "IAUC100N04S6L025ATMA1"
+			(at 233.68 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 233.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7901,6 +8055,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e841b66-6906-437a-8b32-00447ebf6662")
 		)
@@ -8027,6 +8192,17 @@
 			)
 		)
 		(property "Description_1" ""
+			(at 83.82 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 83.82 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -8173,6 +8349,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 158.75 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ffba5db0-fad6-469e-b5f1-0622ba385400")
 		)
@@ -8246,6 +8433,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 50.8 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 50.8 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8382,6 +8580,17 @@
 			)
 		)
 		(property "Description_1" ""
+			(at 142.24 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -8583,6 +8792,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "aa038af4-935a-4c85-b64d-ea56cdf34831")
 		)
@@ -8691,6 +8911,17 @@
 		)
 		(property "MPN" "IAUC100N04S6L025ATMA1"
 			(at 233.68 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 233.68 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,6 +9070,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 137.16 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b7535e8c-cad5-44e1-a303-0bca5c1048ef")
 		)
@@ -8952,6 +9194,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 243.84 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9415e9be-7c40-4d27-ad3d-ccdcce698dbc")
 		)
@@ -8978,7 +9231,7 @@
 		(in_pos_files no)
 		(dnp yes)
 		(uuid "e31b04a2-44c5-4701-8492-83b2512ca1a3")
-		(property "Reference" "TP21"
+		(property "Reference" "TP18"
 			(at 225.298 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9033,13 +9286,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 227.33 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9bc0cdf0-23f7-43be-9c4f-04193a3504f4")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6"
-					(reference "TP21")
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -9234,6 +9498,17 @@
 			)
 		)
 		(property "Description_1" ""
+			(at 135.89 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 135.89 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -9763,6 +10038,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 147.32 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbd8a5d6-4e7e-4208-b518-f2cc39d9a216")
 		)
@@ -9866,6 +10152,17 @@
 			)
 		)
 		(property "MPN" "282837-2"
+			(at 214.63 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 214.63 83.82 90)
 			(hide yes)
 			(show_name no)

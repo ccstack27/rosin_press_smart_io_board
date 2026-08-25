@@ -1533,7 +1533,7 @@
 	)
 	(text "https://grayhill.com/wp-content/uploads/media/68b-datasheet.pdf"
 		(exclude_from_sim no)
-		(at 192.532 157.226 0)
+		(at 180.848 159.512 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2170,7 +2170,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "c1fd6f60-2f0a-47c5-9da5-10abae56da8c")
 			)
@@ -2187,7 +2187,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "9b11edd3-7a8e-474b-bf45-8c27232e7966")
 			)
@@ -2204,7 +2204,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "09e2a49d-5036-44a3-b097-44e82704fb7f")
 			)
@@ -2221,7 +2221,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "208e7fdd-6ac2-44b8-ade7-b99d36477ec8")
 			)
@@ -2238,7 +2238,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "6b8a010b-9f51-4d2d-8ed8-eef7b6fe88cc")
 			)
@@ -2255,7 +2255,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "a854a41a-1e28-4c59-8cd9-2c3369aecd71")
 			)
@@ -2272,7 +2272,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "fbdb8cc8-bbfe-4913-86b1-503a7190e767")
 			)
@@ -2289,7 +2289,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "d52f2729-69aa-496a-a1dd-5d91abba6aa9")
 			)
@@ -2306,7 +2306,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "37c32ba5-49c7-414a-a9e5-91997f095e90")
 			)
@@ -2323,7 +2323,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "6e15ffc4-4078-471e-9a7f-e8209fc317f9")
 			)
@@ -2340,7 +2340,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "63bf8e9d-7efe-4868-b644-a5cf0b2fca69")
 			)
@@ -2483,6 +2483,17 @@
 			)
 		)
 		(property "MPN" "282837-4"
+			(at 121.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3100,6 +3111,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 157.48 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d2f6b43-b0b5-418e-a641-d8c097c9f3af")
 		)
@@ -3194,6 +3216,17 @@
 		)
 		(property "JLCPCB PART #" ""
 			(at 193.04 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 193.04 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3307,6 +3340,17 @@
 			)
 		)
 		(property "MPN" "BAT54S"
+			(at 200.66 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 200.66 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -3843,6 +3887,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 193.04 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3384c5bb-6eae-452d-ac3d-9c1cc37ff3d8")
 		)
@@ -4366,6 +4421,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b441569-324c-446e-82f0-43818221f3ab")
 		)
@@ -4581,6 +4647,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 147.32 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3937f3ad-fd39-4015-a1b8-1425d1eb3a3d")
 		)
@@ -4717,6 +4794,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 184.15 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6fa1d606-7e68-4bec-b7a2-05de2e6f6d4a")
 		)
@@ -4821,6 +4909,17 @@
 			)
 		)
 		(property "MPN" "1206L010/30WR"
+			(at 138.43 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 138.43 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -5354,6 +5453,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 193.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12abb98f-5319-4327-bd1d-a19eecf82fcb")
 		)
@@ -5459,7 +5569,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "eeec16e3-c5eb-4e19-9948-3417c3b0e5a7")
-		(property "Reference" "TP26"
+		(property "Reference" "TP7"
 			(at 158.75 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5536,13 +5646,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 157.48 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84cb18b5-cc06-4cc4-b798-d61d68ec7cd4")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/e155c490-0e83-4632-a86e-c7a0101fd579"
-					(reference "TP26")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -5687,6 +5808,17 @@
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
 			(at 165.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 165.1 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

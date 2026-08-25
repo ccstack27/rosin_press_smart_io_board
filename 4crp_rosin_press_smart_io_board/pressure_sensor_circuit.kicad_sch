@@ -2849,7 +2849,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "00d695a6-2df5-402c-b58c-aa983687ebc0")
-		(property "Reference" "TP23"
+		(property "Reference" "TP20"
 			(at 149.86 96.0119 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2904,13 +2904,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 147.32 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41087f82-5a06-4ed5-b7a9-bc24ef7bbf65")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/82239ab8-77b9-474b-83e9-e1efaf5e29a5"
-					(reference "TP23")
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -3150,6 +3161,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 110.49 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A"
 			(uuid "e76351e4-bb16-417b-8406-14a8f827894e")
 		)
@@ -3177,7 +3199,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "34829228-fec8-4c8e-81bd-985589f807e8")
-		(property "Reference" "TP22"
+		(property "Reference" "TP19"
 			(at 149.86 76.7079 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3232,13 +3254,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 147.32 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92af0c7d-80f0-4e9b-8c3a-e90efacd030a")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/82239ab8-77b9-474b-83e9-e1efaf5e29a5"
-					(reference "TP22")
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -3369,6 +3402,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 100.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "88f45ca2-3622-4385-b899-8c3744602735")
 		)
@@ -3402,7 +3446,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "43b83a5a-d41f-4241-803b-f861a17038d9")
-		(property "Reference" "TP25"
+		(property "Reference" "TP22"
 			(at 212.09 72.8979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3457,13 +3501,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 209.55 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "005c4a32-0c72-493a-94f8-2cb6fa7ecaac")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/82239ab8-77b9-474b-83e9-e1efaf5e29a5"
-					(reference "TP25")
+					(reference "TP22")
 					(unit 1)
 				)
 			)
@@ -4042,6 +4097,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 194.31 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4804ce0f-1f01-447b-b2e6-683fd8ac3193")
 		)
@@ -4145,6 +4211,17 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710RL"
+			(at 139.7 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 139.7 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -4282,6 +4359,17 @@
 		)
 		(property "Description_1" ""
 			(at 147.32 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 147.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4474,6 +4562,17 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT15R0"
+			(at 130.81 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5072,6 +5171,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 196.85 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4e6c0f6-2c8b-4436-b9fe-845ab57da4e5")
 		)
@@ -5176,6 +5286,17 @@
 			)
 		)
 		(property "MPN" "1206L010/30WR"
+			(at 123.19 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 123.19 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5322,6 +5443,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 185.42 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "21ee89f5-a691-4488-91e1-358952cbb824")
 		)
@@ -5458,6 +5590,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 189.23 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d6bc650-6c69-410b-bc03-8f39da24c173")
 		)
@@ -5573,6 +5716,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 166.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "2621becf-38bc-4416-a60f-f2ab5fd90e0a")
 		)
@@ -5618,7 +5772,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "fbffd852-c3b2-4cde-a7fb-3bfd861b4f66")
-		(property "Reference" "TP24"
+		(property "Reference" "TP21"
 			(at 208.28 67.8179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5673,13 +5827,24 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8280423-589b-4f7d-8309-dbadd6309794")
 		)
 		(instances
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/82239ab8-77b9-474b-83e9-e1efaf5e29a5"
-					(reference "TP24")
+					(reference "TP21")
 					(unit 1)
 				)
 			)
@@ -5773,6 +5938,17 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710RL"
+			(at 139.7 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 139.7 85.09 90)
 			(hide yes)
 			(show_name no)
