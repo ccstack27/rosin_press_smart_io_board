@@ -16,4 +16,6 @@
 	(lib (name "diode_1N5819HW-7-F.kicad_mod") (type "KiCad") (uri "${KIPRJMOD}/../libraries/xd-000-001_symbol_library/diode_1N5819HW-7-F.kicad_mod.kicad_sym") (options "") (descr ""))
 	(lib (name "TVS_DESD3V3E1BL_7B") (type "KiCad") (uri "${KIPRJMOD}/../libraries/xd-000-001_symbol_library/TVS_DESD3V3E1BL_7B.kicad_sym") (options "") (descr ""))
 	(lib (name "USB4120-03-C_REVA6") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/USB4120-03-C_REVA6.kicad_sym") (options "") (descr ""))
+	(lib (name "V890-1AX1-A1") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/V890-1AX1-A1.kicad_sym") (options "") (descr ""))
+	(lib (name "ETH_SI_46001_F") (type "KiCad") (uri "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_symbol_library/ETH_SI_46001_F.kicad_sym") (options "") (descr ""))
 )
