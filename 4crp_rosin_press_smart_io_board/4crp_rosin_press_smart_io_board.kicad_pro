@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.2,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -547,14 +547,14 @@
       {
         "clearance": 0.15,
         "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.1247,
+        "diff_pair_width": 0.127,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "ETH_DIFF",
+        "name": "100 ohms",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1247,
+        "track_width": 0.127,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -582,19 +582,19 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "ETH_DIFF",
+        "netclass": "100 ohms",
         "pattern": "*TX*"
       },
       {
-        "netclass": "ETH_DIFF",
+        "netclass": "100 ohms",
         "pattern": "*RX*"
       },
       {
-        "netclass": "ETH_DIFF",
+        "netclass": "100 ohms",
         "pattern": "*TD*"
       },
       {
-        "netclass": "ETH_DIFF",
+        "netclass": "100 ohms",
         "pattern": "*RD*"
       },
       {
