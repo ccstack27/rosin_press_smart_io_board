@@ -35,7 +35,8 @@ This document specifies the pin assignment and signal direction/type from the pe
 *   **JOY_IN1 (Joystick Output 1)** (GPIO15 / Pin 8): **Input** (Analog input to ADC)
 *   **JOY_IN2 (Joystick Output 2)** (GPIO16 / Pin 9): **Input** (Analog input to ADC)
 
-## 7. SSR Switch Outputs
+## 7. Heater Switch Outputs
+Formerly "SSR Switch Outputs". The heaters changed from 120VAC switched by external Crydom DR2224D30U SSRs to 24VDC switched on-board by three low-side MOSFET channels rated 10A each (see `notes/heater_switch_circuit.md`). GPIO assignments are unchanged, and the `SSR_SIG` net names are retained so the schematic, netlist and HMI register map stay consistent.
 *   **SSR_SIG1 (Chamber Heater)** (GPIO38 / Pin 31): **Output**
 *   **SSR_SIG2 (Piston Heater)** (GPIO39 / Pin 32): **Output**
 *   **SSR_SIG3 (Filter Brace Heater)** (GPIO40 / Pin 33): **Output**

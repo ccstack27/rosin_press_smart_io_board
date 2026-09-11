@@ -20,8 +20,8 @@ layout on its own. Neither side needs to know anything else about the other.
 | Word order | Big-endian, MSW first |
 
 Derived from the screen functions supplied by Jan on 2026-09-04, cross-checked
-against the board's actual I/O: three PT100 channels via MAX31865, three SSR
-heater outputs (SSR_SIG1–3), one 4–20 mA pressure transmitter (AchieVe
+against the board's actual I/O: three PT100 channels via MAX31865, three on-board
+heater switch outputs (SSR_SIG1–3), one 4–20 mA pressure transmitter (AchieVe
 0–3000 psig), and the DRV8701 hydraulic pump driver. Jan confirmed the HMI
 addresses are free to change, so the map is laid out in clean blocks with room
 to grow rather than inherited from the legacy CLICK C2-03CPU.
@@ -105,9 +105,9 @@ Read only bit. FC02 read. Board writes; the HMI cannot.
 
 | Address | Status bit | Meaning when set |
 | :--- | :--- | :--- |
-| `1x0001` | Chamber SSR on | Zone 1 output currently energised. |
-| `1x0002` | Piston SSR on | Zone 2 output currently energised. |
-| `1x0003` | Filter brace SSR on | Zone 3 output currently energised. |
+| `1x0001` | Chamber heater on | Zone 1 output currently energised. |
+| `1x0002` | Piston heater on | Zone 2 output currently energised. |
+| `1x0003` | Filter brace heater on | Zone 3 output currently energised. |
 | `1x0004` | Chamber RTD fault | Open or shorted PT100; `3x0001` is invalid. |
 | `1x0005` | Piston RTD fault | As above for `3x0002`. |
 | `1x0006` | Filter brace RTD fault | As above for `3x0003`. |

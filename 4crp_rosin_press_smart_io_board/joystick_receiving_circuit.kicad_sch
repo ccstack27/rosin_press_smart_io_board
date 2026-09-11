@@ -1665,7 +1665,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 69.85) (xy 144.78 76.2)
+			(xy 148.59 69.85) (xy 148.59 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1785,7 +1785,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 76.2) (xy 132.08 76.2)
+			(xy 135.89 76.2) (xy 132.08 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1895,7 +1895,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 76.2) (xy 142.24 76.2)
+			(xy 148.59 76.2) (xy 143.51 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2527,7 +2527,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 144.78 69.85 0)
+		(at 148.59 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2538,7 +2538,7 @@
 		(fields_autoplaced yes)
 		(uuid "440e5746-5aec-4f55-9086-554c6827f44f")
 		(property "Reference" "#PWR054"
-			(at 144.78 73.66 0)
+			(at 148.59 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,7 +2549,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 144.78 64.77 0)
+			(at 148.59 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2559,7 +2559,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 69.85 0)
+			(at 148.59 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2570,7 +2570,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 69.85 0)
+			(at 148.59 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2581,7 +2581,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 144.78 69.85 0)
+			(at 148.59 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4822,7 +4822,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 138.43 76.2 90)
+		(at 139.7 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4833,7 +4833,7 @@
 		(fields_autoplaced yes)
 		(uuid "97185fc6-6fd4-47d0-9884-29cbed5dbd06")
 		(property "Reference" "F2"
-			(at 138.43 69.85 90)
+			(at 139.7 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4843,7 +4843,7 @@
 			)
 		)
 		(property "Value" "Polyfuse"
-			(at 138.43 72.39 90)
+			(at 139.7 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4853,7 +4853,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 143.51 74.93 0)
+			(at 144.78 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4865,7 +4865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 76.2 0)
+			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4876,7 +4876,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 138.43 76.2 0)
+			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4887,7 +4887,7 @@
 			)
 		)
 		(property "DPN" "18-1206L010/30WRDKR-ND"
-			(at 138.43 76.2 90)
+			(at 139.7 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4898,7 +4898,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Littelfuse Inc."
-			(at 138.43 76.2 90)
+			(at 139.7 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4909,7 +4909,7 @@
 			)
 		)
 		(property "MPN" "1206L010/30WR"
-			(at 138.43 76.2 90)
+			(at 139.7 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4920,7 +4920,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 138.43 76.2 90)
+			(at 139.7 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

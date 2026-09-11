@@ -24,12 +24,23 @@ strictly external to the Smart IO Board.
 2. Thermal Extraction System
 ----------------------------
 The extraction process relies on three custom-manufactured silicone heating
-zones: the Chamber (125W), the Piston (20W), and the Filter Brace (30W).
-These heaters operate at 120VAC and draw a collective maximum of 175W. The
-exact temperature of each zone is monitored by installed PT100 3-wire RTD
+zones: the Chamber, the Piston, and the Filter Brace.
+
+Originally these were 120VAC pads (Chamber 125W, Piston 20W, Filter Brace
+30W; 175W collectively) switched by three external Crydom DR2224D30U
+solid-state relays mounted in the cabinet. As of 2026-09-08 the zones are
+changing to 24VDC elements drawing from the same MEAN WELL 480W supply that
+feeds the logic and hydraulics, and the switching moves onto the Smart IO
+Board: three low-side MOSFET channels rated 10A each replace the external
+SSRs entirely. The final 24VDC wattage of each pad is still pending from the
+heater manufacturer. See heater_switch_circuit.md.
+
+The exact temperature of each zone is monitored by installed PT100 3-wire RTD
 sensors, which plug directly into the Smart IO Board. The board processes
-these temperature readings and commands solid-state relays (SSRs) to
-accurately switch the 120VAC power to the heaters.
+these temperature readings and switches the 24VDC power to each zone
+directly. Because the three zones share whatever supply headroom remains
+after the hydraulic motor and the logic rails, firmware staggers zone
+activation rather than energising all three at once.
 
 3. Hydraulic Motion and Pressure Control
 ----------------------------------------
