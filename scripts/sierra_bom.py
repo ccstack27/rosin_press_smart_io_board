@@ -122,18 +122,18 @@ def main():
         cell.font = font_bold
 
     # Write BOM items (starting at Row 8)
-    # KiCad columns: "Designator", "Value", "Footprint", "Qty", "Part Number", "Manufacturer"
+    # KiCad columns: "Designator", "Value", "Footprint", "Qty", "MPN", "Manufacturer", "DPN", "Distributor"
     for item_idx, row in enumerate(bom_data, start=1):
         r_idx = item_idx + 7
         
         # Map values
         item_no = float(item_idx)
         qty = float(row.get("Qty", 1)) if row.get("Qty") else 1.0
-        mpn = row.get("Part Number", "")
+        mpn = row.get("MPN", "")
         dni = ""  # Left empty (DNP items excluded by default)
         designators = row.get("Designator", "")
-        vendor = ""  # Optional, default empty
-        vendor_pn = ""  # Optional, default empty
+        vendor = row.get("Distributor", "")
+        vendor_pn = row.get("DPN", "")
         val = row.get("Value", "")
         
         # If value is numeric, convert it to float if possible for nicer Excel representation

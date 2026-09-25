@@ -24,6 +24,9 @@ Optional Dependencies:
     - openpyxl (required by scripts/sierra_bom.py to generate Sierra Circuits Excel BOMs. 
       If openpyxl is not installed, the build script will skip the formatting step).
       Install: py -m pip install openpyxl
+    - pypdf (merges the color and black-and-white fab PDF exports into one file.
+      If pypdf is not installed, the fab PDF is left as numbered part files).
+      Install: py -m pip install pypdf
 """
 
 from __future__ import annotations
@@ -50,9 +53,32 @@ DESIGN_DIRNAME = "01_design_files"                    # where the KiCad project 
 
 # BOM columns pulled from the schematic (KiCad field tokens are literal here;
 # no shell expansion happens because we pass argument lists, not shell strings).
-BOM_FIELDS = "Reference,Value,Footprint,${QUANTITY},Part Number,Manufacturer"
-BOM_LABELS = "Designator,Value,Footprint,Qty,Part Number,Manufacturer"
+BOM_FIELDS = "Reference,Value,Footprint,${QUANTITY},MPN,MANUFACTURER,DPN,DISTRIBUTOR"
+BOM_LABELS = "Designator,Value,Footprint,Qty,MPN,Manufacturer,DPN,Distributor"
 BOM_GROUP_BY = "Value,Footprint"
+
+# Fabrication PDF pages, in print order: (layer, colored). A layer is named by its
+# canonical name (F.Cu, User.9) or its board alias (GND, User.ManufacturerNotes).
+# Colored pages use the PCB Editor color theme; the rest print black and white.
+FAB_PDF_PAGES = [
+    ("F.Cu", True),
+    ("GND", True),
+    ("PWR", True),
+    ("B.Cu", True),
+    ("F.Silkscreen", False),
+    ("F.Fab", False),
+    ("User.FDNP", False),
+    ("User.FTesting", False),
+    ("User.DrillMap", False),
+    ("User.DesignCalc", False),
+    ("User.ManufacturerNotes", False),
+    ("User.PhysicalStackup", False),
+    ("User.MechDrawing1", False),
+    ("User.MechDrawing2", False),
+    ("User.MechDrawing3", False),
+]
+# Board-view pages also carry the outline; the documentation pages draw their own.
+FAB_PDF_OUTLINE_LAYERS = {"F.Cu", "In1.Cu", "In2.Cu", "B.Cu", "F.SilkS", "F.Fab"}
 
 # Phase ordering. Each phase does everything the phases before it do.
 PHASES = ["draft", "preliminary", "checked", "released"]
@@ -165,7 +191,8 @@ def gen_schematic(cli: str, sch: Path, build: Path, proj: str) -> None:
     out = build / "schematic" / f"{proj}-schematic.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
     print("[schematic] hierarchical PDF")
-    run(cli, ["sch", "export", "pdf", "--output", str(out), str(sch)])
+    # White paper regardless of the color theme's background.
+    run(cli, ["sch", "export", "pdf", "--no-background-color", "--output", str(out), str(sch)])
 
 
 def gen_netlist(cli: str, sch: Path, build: Path, proj: str) -> None:
@@ -175,7 +202,7 @@ def gen_netlist(cli: str, sch: Path, build: Path, proj: str) -> None:
     run(cli, ["sch", "export", "netlist", "--output", str(out), str(sch)])
 
 
-def gen_bom(cli: str, sch: Path, build: Path, proj: str, rev: str) -> None:
+def gen_bom(cli: str, sch: Path, build: Path, proj: str, rev: str, company: str) -> None:
     out = build / "bom" / f"{proj}-bom.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     print("[bom] export")
@@ -194,6 +221,8 @@ def gen_bom(cli: str, sch: Path, build: Path, proj: str, rev: str) -> None:
     sierra_bom_script = Path(__file__).resolve().parent / "sierra_bom.py"
     if sierra_bom_script.exists():
         cmd = [sys.executable, str(sierra_bom_script), "--input", str(out), "--rev", rev]
+        if company:
+            cmd += ["--company", company]
         res = subprocess.run(cmd, capture_output=True, text=True)
         if res.returncode == 0:
             print("  $ formatting to Sierra Circuits Excel format successful")
@@ -244,15 +273,15 @@ def gen_pos(cli: str, pcb: Path, build: Path, proj: str) -> None:
     ])
 
 
-def get_user_layers(pcb_path: Path) -> list[str]:
+def get_layer_names(pcb_path: Path) -> dict[str, str]:
     """
-    Parse the .kicad_pcb file to extract layer names.
-    Returns canonical layer names that contain "User" (case-insensitive) in either
-    their canonical name or their user-defined alias/display name.
+    Parse the .kicad_pcb layer table. Returns a map from every name a layer is
+    known by - its canonical name (F.SilkS, User.9) and its alias (F.Silkscreen,
+    User.ManufacturerNotes) - to the canonical name kicad-cli expects.
     """
-    user_layers: list[str] = []
+    names: dict[str, str] = {}
     if not pcb_path.exists():
-        return user_layers
+        return names
     import re
     try:
         content = pcb_path.read_text(encoding="utf-8")
@@ -261,39 +290,83 @@ def get_user_layers(pcb_path: Path) -> list[str]:
 
     layers_match = re.search(r'\(\s*layers\s*\n(.*?)\n\s*\)', content, re.DOTALL)
     if not layers_match:
-        return user_layers
+        return names
 
-    layers_block = layers_match.group(1)
     pattern = re.compile(r'\(\s*\d+\s*"([^"]+)"\s*([a-zA-Z0-9_\.-]+)(?:\s*"([^"]+)")?\s*\)')
-    for line in layers_block.splitlines():
+    for line in layers_match.group(1).splitlines():
         m = pattern.search(line)
         if m:
-            canonical = m.group(1)
-            alias = m.group(3) or ""
-            if "user" in canonical.lower() or "user" in alias.lower():
-                user_layers.append(canonical)
-    return user_layers
+            canonical, alias = m.group(1), m.group(3)
+            names[canonical] = canonical
+            if alias:
+                names[alias] = canonical
+    return names
 
 
 def gen_fab_pdf(cli: str, pcb: Path, build: Path, proj: str) -> None:
+    """Plot FAB_PDF_PAGES, in order, into one multipage PDF.
+
+    kicad-cli applies --black-and-white and --common-layers to a whole export, so
+    each run of pages sharing those settings is exported separately and the parts
+    are merged afterwards (needs pypdf; without it the parts are kept as numbered
+    PDFs).
+    """
     out = build / "fab-docs" / f"{proj}-fab.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
-    user_layers = get_user_layers(pcb)
-    if not user_layers:
-        print("[fab-docs] WARNING: No layers containing 'User' found in PCB file.")
+    names = get_layer_names(pcb)
+
+    pages: list[tuple[str, bool]] = []
+    for layer, colored in FAB_PDF_PAGES:
+        canonical = names.get(layer)
+        if canonical:
+            pages.append((canonical, colored))
+        else:
+            print(f"[fab-docs] WARNING: layer '{layer}' not found in PCB file; skipped.")
+    if not pages:
+        print("[fab-docs] WARNING: none of the FAB_PDF_PAGES layers exist in the PCB file.")
         return
 
-    layers_str = ",".join(user_layers)
-    print(f"[fab-docs] exporting layers ({layers_str}) to a single PDF: {out}")
-    run(cli, [
-        "pcb", "export", "pdf",
-        "--layers", layers_str,
-        "--mode-multipage",
-        "--black-and-white",
-        "--include-border-title",
-        "--output", str(out),
-        str(pcb),
-    ])
+    # Group consecutive pages that share the same plot settings.
+    groups: list[tuple[bool, bool, list[str]]] = []
+    for canonical, colored in pages:
+        outline = canonical in FAB_PDF_OUTLINE_LAYERS
+        if groups and groups[-1][0] == colored and groups[-1][1] == outline:
+            groups[-1][2].append(canonical)
+        else:
+            groups.append((colored, outline, [canonical]))
+
+    print(f"[fab-docs] exporting {len(pages)} pages to a single PDF: {out}")
+    parts: list[Path] = []
+    for n, (colored, outline, layers) in enumerate(groups, start=1):
+        part = out.with_name(f"{out.stem}-part{n}.pdf")
+        args = ["pcb", "export", "pdf",
+                "--layers", ",".join(layers),
+                "--mode-multipage",
+                "--include-border-title"]
+        if not colored:
+            args.append("--black-and-white")
+        if outline:
+            args += ["--common-layers", "Edge.Cuts"]
+        run(cli, [*args, "--output", str(part), str(pcb)])
+        parts.append(part)
+
+    if len(parts) == 1:
+        parts[0].replace(out)
+        return
+    try:
+        from pypdf import PdfWriter
+    except ImportError:
+        print("  $ merge skipped: 'pypdf' is not installed; pages left as numbered parts "
+              "(install: py -m pip install pypdf)")
+        return
+    writer = PdfWriter()
+    for part in parts:
+        writer.append(str(part))
+    with open(out, "wb") as fh:
+        writer.write(fh)
+    writer.close()
+    for part in parts:
+        part.unlink()
 
 
 def run_checks(cli: str, sch: Path, pcb: Path, build: Path, gate: bool) -> None:
@@ -401,7 +474,7 @@ def main() -> None:
     # DRAFT and up: schematic outputs.
     gen_schematic(cli, sch, build, proj)
     gen_netlist(cli, sch, build, proj)
-    gen_bom(cli, sch, build, proj, rev)
+    gen_bom(cli, sch, build, proj, rev, text_vars.get("COMPANY", ""))
 
     # PRELIMINARY and up: PCB fabrication outputs.
     if phase_level >= PHASES.index("preliminary"):
