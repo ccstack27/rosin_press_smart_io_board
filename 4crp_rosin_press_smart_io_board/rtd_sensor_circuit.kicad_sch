@@ -3553,6 +3553,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 203.2 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "c5ab0603-147a-4f4f-8835-6a6bbfe9fbcb")
 		)
