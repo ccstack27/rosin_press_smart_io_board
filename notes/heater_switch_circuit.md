@@ -119,8 +119,8 @@ Rev B switch part on 2026-09-09, via `scripts/digikey_search.py`.
 | U18, U19, U20 | UCC27517**DBVT** (SOT-23-5, 250 reel) | 296-30370-2-ND | 10,725 | $0.5952 | 3.3 V → 5 V gate driver |
 | P2, P3, P4 | TE 282841-2 (5.0 mm, ~16 A) | A98342-ND | 21,963 | $1.2400 | Heater output |
 | P5 | TE 282841-2 | A98342-ND | 21,963 | $1.2400 | Heater +24 V input |
-| R67–R69 | 100 Ω 0402 | — | — | — | Gate series / dV-dt damping |
-| R70–R72 | 100 kΩ 0402 | — | — | — | Gate-source pulldown |
+| R67–R69 | 10 Ω 0402 | — | — | — | Gate series / dV-dt damping |
+| R70–R72 | 10 kΩ 0402, Vishay CRCW040210K0FKED | 541-10.0KLDKR-ND | — | — | Gate-source pulldown, at the FET (§5.3) |
 | C62–C64 | 100 nF 0402 | — | — | — | Gate driver decoupling |
 | D7, D9, D11 | SMCJ26A — **restore, deleted in working tree** | — | — | — | Field terminal TVS, cathode on drain / pin 2 |
 | D8, D10, D12 | LED 0603 — **existing, retained** | — | — | — | Zone indicator |
@@ -162,28 +162,28 @@ channel design point holds comfortably.
 | | |
 |---|---:|
 | R<sub>DS(on)</sub> max at 25 °C, V<sub>GS</sub> = 10 V | 2.56 mΩ @ 50 A |
-| R<sub>DS(on)</sub> at V<sub>GS</sub> = 4.5 V | **verify on datasheet** — expect ≈1.5× the 10 V figure |
-| R<sub>DS(on)</sub> hot, ≈2× at 150 °C, 5 V drive | ≈7.7 mΩ (estimated) |
-| P at 10 A | **≈0.77 W** |
+| R<sub>DS(on)</sub> at 25 °C, V<sub>GS</sub> = 4.5 V | 2.90 mΩ typ, **3.60 mΩ max** @ 50 A (Infineon datasheet) |
+| R<sub>DS(on)</sub> hot, ≈2× at 150 °C, 5 V drive | ≈7.2 mΩ (2 × 3.60 mΩ max) |
+| P at 10 A | **≈0.72 W** |
 | Package P<sub>d</sub> | 62 W (T<sub>c</sub>) |
 
 Against the loads actually expected, if the pads keep their 120 VAC wattages:
 
-| Zone | Old rating | Current at 24 V | Loss at 7.7 mΩ |
+| Zone | Old rating | Current at 24 V | Loss at 7.2 mΩ |
 |---|---:|---:|---:|
-| Chamber | 125 W | 5.21 A | 0.21 W |
-| Piston | 20 W | 0.83 A | 0.01 W |
+| Chamber | 125 W | 5.21 A | 0.20 W |
+| Piston | 20 W | 0.83 A | 0.005 W |
 | Filter brace | 30 W | 1.25 A | 0.01 W |
 
 Thermally uneventful in every zone, with the full 10 A of headroom intact. The
 §11 dependency on the manufacturer's final wattages stops being load-bearing —
 any pad up to 240 W per zone is covered, subject only to the §2 supply budget.
 
-**One number to close:** the R<sub>DS(on)</sub> at V<sub>GS</sub> = 4.5 V. The
-part is characterised at both 4.5 V and 10 V, but only the 10 V figure was
-available from the distributor parametrics; the 4.5 V value drives the table
-above. It does not change the conclusion — even at 3× the 10 V figure the
-chamber zone dissipates under 0.5 W — but it belongs in the record.
+**Closed 2026-09-25:** R<sub>DS(on)</sub> at V<sub>GS</sub> = 4.5 V is 2.90 mΩ
+typical, 3.60 mΩ maximum (I<sub>D</sub> 50 A, T<sub>j</sub> 25 °C) per the Infineon
+IAUC100N04S6L025 datasheet. The table above now uses the 3.60 mΩ maximum; the
+earlier ≈1.5× estimate (3.84 mΩ) was slightly pessimistic and the conclusion
+is unchanged.
 
 ### 5.2 Voltage margin — **resolved 2026-09-11, route (a)**
 
@@ -265,13 +265,28 @@ jobs, only one of which is "driver":
 
 Speed is not why it is there. Heater control is a thermal loop at hertz, and
 Q<sub>g</sub> = 34 nC needs microamps at that rate against the driver's 4 A
-source/sink capability; the 100 Ω series resistor
-with C<sub>iss</sub> ≈ 2019 pF gives roughly 0.2 µs edges, which is
-instantaneous relative to the loop and slow enough to keep dV/dt benign.
+source/sink capability; the 10 Ω series resistor
+with C<sub>iss</sub> ≈ 2019 pF gives an RC of roughly 20 ns, so the edges are
+set mainly by the driver. That is instantaneous relative to the loop; at a
+few switchings per second the faster edge has no thermal or EMI consequence
+worth slowing it for.
 
-The 100 kΩ gate-source pulldown holds the FET off if the driver is unpowered,
-the 5 V rail is absent, or the MCU is in reset. Keep it — V<sub>GS(th)</sub> has
-a negative tempco, so a hot FET with a floating gate turns on more readily.
+**Gate-source pulldown: R70–R72, 10 kΩ (fitted 2026-09-25).** The driver covers
+the MCU-in-reset case itself: its inputs have internal pull-downs, and with IN−
+tied to GND a floating or low IN+ holds OUT low. What it cannot cover is an
+unpowered driver, and that happens on **every power-up**: +24 V reaches the
+heater and the drain before the buck brings up +5 V, so for that interval the
+gate would float while the rising drain couples charge onto it through
+C<sub>gd</sub>. V<sub>GS(th)</sub> is at most 2.0 V and falls with temperature. The
+same applies to a failed +5 V rail with +24 V present. TI's typical application
+omits the resistor because it assumes a powered driver.
+
+Value: 10 kΩ rather than 100 kΩ, for a firmer hold-off. It discharges
+C<sub>iss</sub> ≈ 2 nF in ~20 µs (100 kΩ: ~200 µs) and costs 0.5 mA / 2.5 mW
+while the gate is driven. With the 10 Ω series resistor it forms a divider
+that leaves the gate at 5.00 × 10 000 / 10 010 = **4.995 V**, so the drive level
+is unaffected. Placed from the FET side of R67–R69 to source, about 4.5 mm from
+the gate pad; it carries no switching current, so that distance is not critical.
 
 ### 5.4 LED indicator
 
@@ -449,7 +464,7 @@ kHz PWM it is not. Unresolved — see §11.
 | Transient | SMCJ26A per channel (existing D7/D9/D11) | Board, field terminal |
 | Overcurrent | 15 A fuse on the common heater feed | Off-board, cabinet, ahead of P5 |
 | Thermal runaway | One-shot thermal cutoff in series with each pad | Off-board, at the heater |
-| Reset | 100 kΩ gate pulldown | Board |
+| Reset | UCC27517 holds OUT low (IN+ pull-down, IN− tied to GND); 10 kΩ gate pulldown R70–R72 holds the FET off while the driver is unpowered (§5.3) | Board |
 | Firmware | Link watchdog drops heaters on comms loss (already specified) | Firmware |
 
 The thermal cutoff is not optional. Every semiconductor switch in this class
@@ -582,12 +597,12 @@ defect open on lines 18–20 since 2026-08-26.
    the heater element in series with D7 bounds the drain near 30 V. One residual
    — a transient injected directly on the heater return cable — still needs the
    IAUC's E<sub>AS</sub>, which remains unverified.
-2. **R<sub>DS(on)</sub> at V<sub>GS</sub> = 4.5 V (§5.1).** Read it off the
-   Infineon datasheet and replace the estimate in the loss table.
+2. ~~**R<sub>DS(on)</sub> at V<sub>GS</sub> = 4.5 V (§5.1).**~~ **Closed 2026-09-25:**
+   3.60 mΩ max, 2.90 mΩ typ; loss table updated.
 3. **UCC27517 pinout (§5.3).** Input threshold is confirmed (V<sub>IH</sub>
    2.4 V); the IN+/IN− pin numbering for non-inverting wiring is not.
-4. **`sym-lib-table:21`.** Delete the now-unused `MOSFET_TPH1400ANH_L1Q`
-   library entry; it is also a fourth absolute `C:/Users/Asus TUF/...` URI.
+4. ~~**`sym-lib-table:21`.**~~ **Closed 2026-09-25:** the `MOSFET_TPH1400ANH_L1Q`
+   entry and its files are deleted, and every library URI is now project-relative.
 
 ## 13. Field interface protection map (2026-09-09)
 
