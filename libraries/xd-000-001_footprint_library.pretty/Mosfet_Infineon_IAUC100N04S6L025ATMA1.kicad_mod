@@ -421,7 +421,7 @@
 		(uuid "da0b9bad-3f79-4de4-9075-8cd9e2f974d0")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_stp_library/Mosfet_Infineon_IAUC100N04S6L025ATMA1.stp"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/Mosfet_Infineon_IAUC100N04S6L025ATMA1.stp"
 		(offset
 			(xyz 0 0 0)
 		)

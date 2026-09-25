@@ -237,7 +237,7 @@
 		(uuid "3bbcf80c-de25-4af8-a5bd-9ec82e85693c")
 	)
 	(embedded_fonts no)
-	(model "${T_BIRDS_DRONE}/library/3D_model/LMR33630ARNXR.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/LMR33630ARNXR.step"
 		(offset
 			(xyz 0 0 0)
 		)

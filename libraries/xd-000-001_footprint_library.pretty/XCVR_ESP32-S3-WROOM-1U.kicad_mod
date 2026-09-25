@@ -579,7 +579,7 @@
 		(uuid "52069787-8086-4bfe-aa68-3612e50e6513")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/KiCad/8.0/projects/IOTboard-SIM7600-ESP32/Libraries/3D_Models/ESP32-S3-WROOM-1U.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/ESP32-S3-WROOM-1U.step"
 		(offset
 			(xyz 0 0 0)
 		)

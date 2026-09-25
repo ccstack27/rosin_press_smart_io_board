@@ -577,7 +577,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "9dbcc225-b99c-4c45-b4e9-bcf21bc6d1bb")
 	)
-	(model "C:/Users/Asus TUF/Documents/KiCad/8.0/projects/IOTboard-SIM7600-ESP32/Libraries/3D_Models/ESP32-S3-WROOM-1U.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/ESP32-S3-WROOM-1U.step"
 		(offset
 			(xyz 0 0 0)
 		)

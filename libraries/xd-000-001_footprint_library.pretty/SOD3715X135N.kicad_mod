@@ -188,7 +188,7 @@
 		(uuid "5bedb50c-50bb-4158-833c-ab91c110ba67")
 	)
 	(embedded_fonts no)
-	(model "${T_BIRDS_DRONE}/library/3D_model/B140HW-7.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/B140HW-7.step"
 		(offset
 			(xyz 0 0 0.7)
 		)

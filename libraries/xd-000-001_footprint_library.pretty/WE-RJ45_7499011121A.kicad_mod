@@ -335,7 +335,7 @@
 		(uuid "74c70163-2b2d-48b1-ab98-2543a0798c15")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_stp_library/WE-RJ45_7499011121A.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/WE-RJ45_7499011121A.step"
 		(offset
 			(xyz 0 0 6.5)
 		)

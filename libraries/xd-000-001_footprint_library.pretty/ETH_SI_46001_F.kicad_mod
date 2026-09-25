@@ -352,7 +352,7 @@
 		(uuid "2d707341-a932-4389-8cb3-625d0d99f76f")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_stp_library/ETH_SI_46001_F.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/ETH_SI_46001_F.step"
 		(offset
 			(xyz 0 1.75 0)
 		)

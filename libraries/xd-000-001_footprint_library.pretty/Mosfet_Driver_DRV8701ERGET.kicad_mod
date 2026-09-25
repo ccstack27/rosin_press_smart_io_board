@@ -491,7 +491,7 @@
 		(uuid "08004e4d-bc87-496c-9b2e-df9fab99e978")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_stp_library/Mosfet_Driver_DRV8701ERGET.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/Mosfet_Driver_DRV8701ERGET.step"
 		(offset
 			(xyz 0 0 0)
 		)

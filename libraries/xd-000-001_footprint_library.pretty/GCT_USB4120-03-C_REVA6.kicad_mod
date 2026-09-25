@@ -566,7 +566,7 @@
 		(uuid "510a764d-d279-42b8-b882-eaba0947e5d5")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Asus TUF/Documents/Work_Files/Jan_Xtractor_Depot/Projects/rosin_press_smart_io_board/libraries/xd-000-001_stp_library/USB4120-03-C_REVA6.step"
+	(model "${KIPRJMOD}/../libraries/xd-000-001_stp_library/USB4120-03-C_REVA6.step"
 		(offset
 			(xyz 0 0 0)
 		)
