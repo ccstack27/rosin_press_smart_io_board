@@ -5,6 +5,7 @@
 	(uuid "27a7f61a-3fd3-42a6-bafd-46831376c7f9")
 	(paper "A4")
 	(title_block
+		(title "POWER MOSFET CIRCUIT")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -1704,6 +1705,18 @@
 		)
 		(uuid "1d82514e-6d70-459d-97a6-29e9cb3fd40a")
 	)
+	(text "POWER MOSFET CIRCUIT"
+		(exclude_from_sim no)
+		(at 46.228 27.432 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "02f7cf48-5861-450c-b229-01865f23d69c")
+	)
 	(junction
 		(at 165.1 55.88)
 		(diameter 0)
@@ -2262,6 +2275,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 151.13 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Lite-On Inc."
 			(at 151.13 73.66 90)
 			(hide yes)
@@ -2385,6 +2409,50 @@
 				)
 			)
 		)
+		(property "DPN" "1727-5218-6-ND"
+			(at 162.56 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 162.56 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Nexperia USA Inc."
+			(at 162.56 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PMEG6030EP,115"
+			(at 162.56 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "44bc34d5-c26f-48ba-8fa9-01d9dcee85f0")
 		)
@@ -2474,6 +2542,17 @@
 			)
 		)
 		(property "DPN" "311-10.0LRDKR-ND"
+			(at 153.67 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 153.67 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2691,6 +2770,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 172.72 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "TE CONNECTIVITY"
 			(at 172.72 77.47 0)
 			(hide yes)
@@ -2813,6 +2903,17 @@
 			)
 		)
 		(property "DPN" "448-IAUC100N04S6L025ATMA1DKR-ND"
+			(at 165.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 165.1 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2949,6 +3050,17 @@
 			)
 		)
 		(property "DPN" "541-3.30KHDKR-ND"
+			(at 151.13 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 151.13 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3167,6 +3279,50 @@
 				)
 			)
 		)
+		(property "DPN" "296-30370-6-ND"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "UCC27517DBVT"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "8e776b44-e122-438e-9354-50239f55e02e")
 		)
@@ -3265,7 +3421,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 118.11 82.55 90)
 			(hide yes)
 			(show_name no)

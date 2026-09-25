@@ -5,6 +5,7 @@
 	(uuid "5449c14f-4b40-4543-b963-07921c2ff029")
 	(paper "A4")
 	(title_block
+		(title "RTD SENSOR CIRCUIT")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -1417,28 +1418,17 @@
 		)
 		(uuid "961cab7d-1df2-441f-b531-0b9b62d21aef")
 	)
-	(text "REFERENCES"
+	(text "RTD SENSOR CIRCUIT"
 		(exclude_from_sim no)
-		(at 151.892 158.242 0)
+		(at 44.45 28.448 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
+				(size 2.54 2.54)
+				(thickness 0.508)
 				(bold yes)
 			)
 		)
-		(uuid "ddede746-fdf3-499b-ba42-b7e2ab6e6329")
-	)
-	(text "PT100 RTD REFERENCE DESIGN"
-		(exclude_from_sim no)
-		(at 160.782 160.528 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(href "https://www.analog.com/media/en/technical-documentation/data-sheets/max31865.pdf")
-		)
-		(uuid "ff0d4b44-ddac-4cbc-a7a3-e8e48cae47c0")
+		(uuid "fbdec79a-bb6c-47a5-9e42-28237ce33638")
 	)
 	(junction
 		(at 146.05 63.5)
@@ -2336,6 +2326,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 143.51 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Analog Devices Inc./Maxim Integrated"
 			(at 143.51 90.17 0)
 			(hide yes)
@@ -2613,7 +2614,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 137.16 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -2940,7 +2941,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 137.16 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -3107,6 +3108,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 162.56 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 162.56 80.01 0)
 			(hide yes)
@@ -3229,7 +3241,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 163.83 99.06 90)
 			(hide yes)
 			(show_name no)

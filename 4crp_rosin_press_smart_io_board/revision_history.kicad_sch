@@ -5,6 +5,7 @@
 	(uuid "25388e60-1076-4a89-b210-409c72fa2cb5")
 	(paper "A4")
 	(title_block
+		(title "REVISION HISTORY")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")

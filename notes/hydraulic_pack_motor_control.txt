@@ -66,6 +66,10 @@ HAWE Hydraulic Pack Characteristics:
 - Nominal Power: 190 W to 300 W depending on peak load.
   * At 190 W: ~7.9 A nominal current
   * At 300 W: ~12.5 A nominal current
+  * DESIGN FIGURE (decided 2026-09-25): 15 A continuous, 360 W at 24 V.
+    Supersedes the 190 W / 7.9 A planning figure used in notes/structure.md
+    and notes/heater_switch_circuit.md. Covers the 300 W upper load with 20%
+    margin. All power-budget, fuse and connector work uses 15 A.
 - Startup Transient Current: Up to 80 A (stall/startup under pressure load)
 
 Proposed Smart IO Board Motor Driver Specifications:
@@ -76,6 +80,8 @@ and thermal management.
 
 - Input Operating Voltage: 18 V to 36 V DC (suitable for 24 V nominal supply)
 - Continuous Output Current: >= 20 A (recommended: 21 A to 25 A continuous)
+  This is the driver's rating, not the motor's draw: >= 20 A gives 33% margin
+  over the 15 A motor design figure.
 - Peak Output Current (Short-term): >= 40 A to 80 A (to support startup motor stall 
   currents under pressure without triggering overcurrent shutdown)
 - Control Interface: Bidirectional analog voltage input (0 V to 5 V, 2.5 V center)

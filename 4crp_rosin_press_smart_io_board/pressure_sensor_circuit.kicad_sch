@@ -5,6 +5,7 @@
 	(uuid "11b78eb3-759a-40ca-a547-5a2b93d4e066")
 	(paper "A4")
 	(title_block
+		(title "PRESSURE SENSOR CIRCUIT")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -1745,6 +1746,18 @@
 		)
 		(uuid "c156f791-06f5-4376-8004-7038128f7fef")
 	)
+	(text "PRESSURE SENSOR CIRCUIT"
+		(exclude_from_sim no)
+		(at 46.736 23.114 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "17f77eea-d49b-4b9e-899c-791f841f2307")
+	)
 	(text "PRESSURE SENSOR TRANSRECEIVER DESIGN REFERENCE"
 		(exclude_from_sim no)
 		(at 46.99 156.464 0)
@@ -3139,6 +3152,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 110.49 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SMCJ26A"
 			(at 110.49 96.52 90)
 			(hide yes)
@@ -3381,6 +3405,17 @@
 			)
 		)
 		(property "DPN" "A124423-ND"
+			(at 100.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4075,6 +4110,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 194.31 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 194.31 73.66 90)
 			(hide yes)
@@ -4199,6 +4245,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 139.7 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 139.7 92.71 90)
 			(hide yes)
@@ -4313,7 +4370,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 147.32 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -4540,6 +4597,17 @@
 			)
 		)
 		(property "DPN" "RMCF0603FT15R0DKR-ND"
+			(at 130.81 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5149,6 +5217,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 196.85 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 196.85 73.66 90)
 			(hide yes)
@@ -5274,6 +5353,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 123.19 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Littelfuse Inc."
 			(at 123.19 85.09 90)
 			(hide yes)
@@ -5388,7 +5478,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5535,7 +5625,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 189.23 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -5684,6 +5774,17 @@
 			)
 		)
 		(property "DPN" "296-23770-6-ND"
+			(at 166.37 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 166.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5916,6 +6017,17 @@
 			)
 		)
 		(property "DPN" "311-10.0LRDKR-ND"
+			(at 139.7 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 139.7 85.09 90)
 			(hide yes)
 			(show_name no)

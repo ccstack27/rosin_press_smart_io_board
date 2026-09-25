@@ -5,6 +5,7 @@
 	(uuid "edb8c6b6-b215-4156-8a7e-567a8af7e382")
 	(paper "A4")
 	(title_block
+		(title "JOYSTICK PADDLE RECEIVING CIRCUIT")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -1531,15 +1532,17 @@
 		)
 		(uuid "6b663824-d5cc-41da-8360-4563266c0fa2")
 	)
-	(text "https://grayhill.com/wp-content/uploads/media/68b-datasheet.pdf"
+	(text "JOYSTICK PADDLE RECEIVING CIRCUIT"
 		(exclude_from_sim no)
-		(at 180.848 159.512 0)
+		(at 56.896 24.638 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 		)
-		(uuid "02e3d2f0-0b47-4b89-a4ba-db0cc72420d2")
+		(uuid "e3af00bd-212b-49b8-b134-a24e19c4d4e2")
 	)
 	(junction
 		(at 157.48 104.14)
@@ -2482,6 +2485,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 121.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "282837-4"
 			(at 121.92 81.28 0)
 			(hide yes)
@@ -3089,6 +3103,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 157.48 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 157.48 99.06 90)
 			(hide yes)
@@ -3318,6 +3343,17 @@
 			)
 		)
 		(property "DPN" "1655-BAT54SDKR-ND"
+			(at 200.66 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 200.66 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -3865,6 +3901,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 193.04 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 193.04 93.98 90)
 			(hide yes)
@@ -4399,6 +4446,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 157.48 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 157.48 88.9 90)
 			(hide yes)
@@ -4592,7 +4650,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 147.32 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -4739,7 +4797,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 184.15 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -4887,6 +4945,17 @@
 			)
 		)
 		(property "DPN" "18-1206L010/30WRDKR-ND"
+			(at 139.7 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 139.7 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -5421,6 +5490,17 @@
 			)
 		)
 		(property "DPN" "541-10.0KLDKR-ND"
+			(at 193.04 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 193.04 83.82 90)
 			(hide yes)
 			(show_name no)

@@ -5,6 +5,7 @@
 	(uuid "f24b2195-aca0-45ab-87c3-2b46884c884d")
 	(paper "A4")
 	(title_block
+		(title "TRADE-OFF ANALYSIS")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -86,7 +87,7 @@
 				)
 				(uuid "e5d3603e-144f-4ab9-907d-18b6b52d28ad")
 			)
-			(table_cell "2. 120VAC Heater Switching: Internal PCB Relays vs. External Solid-State Relays (SSRs)"
+			(table_cell "2. Heater Switching: On-Board 24VDC MOSFETs vs. External Solid-State Relays (SSRs)"
 				(exclude_from_sim no)
 				(at 20.32 58.42 0)
 				(size 64.77 22.86)
@@ -103,7 +104,7 @@
 				)
 				(uuid "d91fd6c6-7a57-4d23-8a41-655b92d679b3")
 			)
-			(table_cell "The Decision: The Smart IO Board rejects on-board 120VAC switching and internal relays, opting exclusively to output low-voltage DC logic control signals (relay outputs) to command external, panel-mounted 30A solid-state relays (SSRs, Sensata-Crydom DR2224D30U).\n\nPros: Using external panel-mounted SSRs keeps all high-voltage AC mains components off-board. This eliminates safety-critical creepage and clearance hazards, trace heating, and thermal management concerns on the PCB. It ensures compliance with electrical safety guidelines and improves system serviceability.\n\nCons & Mitigation: Mounting the SSRs externally inside the enclosure increases cabinet assembly complexity and requires additional wiring. To mitigate this, standard quick-disconnect terminal blocks are utilized for modular SSR control wiring, and the physical safety disconnect functions as a hardwired E-stop that cuts AC mains directly."
+			(table_cell "The Decision: With the heaters moved from 120VAC to 24VDC, the Smart IO Board switches them on-board with three low-side logic-level MOSFETs (Infineon IAUC100N04S6L025) driven from the +5V rail through UCC27517 gate drivers, replacing the external 30A SSRs (Sensata-Crydom DR2224D30U) of the earlier design.\n\nPros: At 24VDC heater switching is a low-voltage function, so no mains voltage reaches the PCB and the creepage and clearance hazards that originally forced external SSRs no longer apply. Removing three panel-mounted SSRs reduces cabinet wiring, and the MOSFET is the same part used in the H-bridge, so one part number covers all seven switches.\n\nCons & Mitigation: Heater current now flows through the board, adding conduction loss and copper requirements. Each channel is built for 10A with a low on-resistance MOSFET and sized copper, and has a catch diode and an indicator LED. Because the heaters share the 24V supply with the pump, firmware staggers zone activation to stay within the supply budget."
 				(exclude_from_sim no)
 				(at 85.09 58.42 0)
 				(size 191.77 22.86)
@@ -136,7 +137,7 @@
 				)
 				(uuid "30bbf438-1525-4cfc-a183-e1878c8d9daf")
 			)
-			(table_cell "The Decision: The board directly integrates a high-current DC motor driver circuit (using a Pololu Jrk G2 24v21 module or a discrete MOSFET H-bridge design) capable of handling a continuous output current of ≥ 20 A and short-term peak currents of up to 80 A80 A.\n\nPros: This simplifies the wiring harness and creates a unified motion control system for the 24VDC HAWE mini hydraulic power pack. Integrating the driver directly onto the PCB allows the microcontroller to directly read joystick inputs and manage speed/direction without external module packages.\n\nCons & Mitigation: The HAWE pump operations can draw up to 80A peak startup current under heavy 160-bar load, which can cause severe voltage transients and noise on the analog sensor loops. To mitigate this, a higher-power driver (such as the Jrk G2 24v21 or discrete MOSFETs) is selected to provide a safety margin over the prototype, and the PCB layout employs thick copper pours for heatsinking, separate ground planes, and robust transient suppression."
+			(table_cell "The Decision: The board directly integrates a discrete H-bridge motor drive (a DRV8701E gate driver with four Infineon IAUC100N04S6L025 MOSFETs) in place of the external Pololu Jrk G2 module, capable of a continuous output current of ≥ 20 A and short-term peak currents of up to 80 A.\n\nPros: This simplifies the wiring harness and creates a unified motion control system for the 24VDC HAWE mini hydraulic power pack. Integrating the driver directly onto the PCB allows the microcontroller to directly read joystick inputs and manage speed/direction without external module packages.\n\nCons & Mitigation: The HAWE pump operations can draw up to 80A peak startup current under heavy 160-bar load, which can cause severe voltage transients and noise on the analog sensor loops. To mitigate this, a discrete MOSFET H-bridge rated well above the 15 A motor design figure provides a safety margin over the prototype, and the PCB layout employs thick copper pours for heatsinking, a solid ground plane, and robust transient suppression."
 				(exclude_from_sim no)
 				(at 85.09 81.28 0)
 				(size 191.77 25.4)
@@ -153,7 +154,7 @@
 				)
 				(uuid "c3fa3c9d-add7-46d5-98f2-09d88d7795f7")
 			)
-			(table_cell "4. 120V Routing and Quick Disconnects"
+			(table_cell "4. Mains Routing and Quick Disconnects"
 				(exclude_from_sim no)
 				(at 20.32 106.68 0)
 				(size 64.77 24.13)
@@ -169,7 +170,7 @@
 				)
 				(uuid "10574920-d45a-4947-a5b6-c99691c2ca4a")
 			)
-			(table_cell "The Decision: 120VAC routing on the PCB is completely rejected. Only low-voltage control signals (3-32VDC relay outputs) and sensor loops connect to the PCB, while the 120VAC heater power supply lines are routed strictly off-board to terminal blocks and external SSRs.\n\nPros: Rejects 120VAC on the PCB, satisfying the strict safety rules that prohibit mains voltage on the control board. It prevents high-voltage noise from coupling into the sensitive 24VDC and 4-20mA analog sensor circuits.\n\nCons & Mitigation: To still achieve the requirement of having the heaters easily removable, heavy-duty quick-disconnect plugs are mounted externally on the enclosure walls. These connect to the off-board solid-state relays, while the low-voltage temperature sensors connect directly to the Smart IO Board through dedicated low-voltage connectors."
+			(table_cell "The Decision: 120VAC routing on the PCB is completely rejected. Mains power ends at the off-board power entry, circuit breaker and 24VDC power supply; the board receives only 24VDC power, low-voltage control signals and sensor loops, and the 24VDC heater outputs leave the board on dedicated terminal blocks.\n\nPros: Rejects 120VAC on the PCB, satisfying the strict safety rules that prohibit mains voltage on the control board. It prevents high-voltage noise from coupling into the sensitive 4-20mA and RTD analog sensor circuits.\n\nCons & Mitigation: To still achieve the requirement of having the heaters easily removable, heavy-duty quick-disconnect plugs are mounted externally on the enclosure walls. These connect to the board's 24VDC heater terminals, while the low-voltage temperature sensors connect directly to the Smart IO Board through dedicated low-voltage connectors."
 				(exclude_from_sim no)
 				(at 85.09 106.68 0)
 				(size 191.77 24.13)

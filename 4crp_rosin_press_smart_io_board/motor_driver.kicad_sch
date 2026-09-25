@@ -5,6 +5,7 @@
 	(uuid "58028492-d83d-4f68-a272-745880c0b733")
 	(paper "A4")
 	(title_block
+		(title "MOTOR DRIVER")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -1876,6 +1877,18 @@
 		)
 		(uuid "59f703c1-bc0c-4363-a447-2a2ddf53bfac")
 	)
+	(text "DC MOTOR DRIVER AND FULL BRIDGE CONTROL CIRCUIT"
+		(exclude_from_sim no)
+		(at 84.328 23.114 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "8ae19888-56f6-4e19-a788-0ee83f794b87")
+	)
 	(text "R2"
 		(exclude_from_sim no)
 		(at 63.754 98.044 0)
@@ -1891,12 +1904,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01a6f395-8545-4c5d-8f5d-642dc4d898f4")
-	)
-	(junction
-		(at 142.24 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "10552b56-01bd-4645-a574-01c5ce604a78")
 	)
 	(junction
 		(at 215.9 97.79)
@@ -3938,7 +3945,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -4090,6 +4097,17 @@
 			)
 		)
 		(property "DPN" "311-10.0LRDKR-ND"
+			(at 243.84 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 243.84 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -4547,6 +4565,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 189.23 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 189.23 91.44 90)
 			(hide yes)
@@ -4663,6 +4692,17 @@
 			)
 		)
 		(property "DPN" "CSNL2512FT1L00DKR-ND"
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5282,6 +5322,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 67.31 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 67.31 97.79 90)
 			(hide yes)
@@ -5481,96 +5532,6 @@
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6"
 					(reference "#FLG09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 142.24 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "7f946c25-07cf-4336-9eb8-c2a4dff74004")
-		(property "Reference" "TP17"
-			(at 144.78 36.0679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VM"
-			(at 144.78 38.6079 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "xd-000-001_footprint_library:Front_Testing_1.5mm"
-			(at 147.32 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 142.24 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 142.24 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40d69a2e-da1d-4f34-8664-0b9bc4066735")
-		)
-		(instances
-			(project "4crp_rosin_press_smart_io_board"
-				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6"
-					(reference "TP17")
 					(unit 1)
 				)
 			)
@@ -6215,6 +6176,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 67.31 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Panasonic Industry"
 			(at 67.31 87.63 90)
 			(hide yes)
@@ -6329,6 +6301,17 @@
 			)
 		)
 		(property "DPN" "448-IAUC100N04S6L025ATMA1DKR-ND"
+			(at 199.39 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 199.39 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6515,6 +6498,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "3314J-1-103E"
 			(at 107.95 85.09 0)
 			(hide yes)
@@ -6687,7 +6681,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 163.83 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -6834,6 +6828,17 @@
 			)
 		)
 		(property "DPN" "311-10.0LRDKR-ND"
+			(at 189.23 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 189.23 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -7375,6 +7380,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 76.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 76.2 81.28 0)
 			(hide yes)
@@ -7490,6 +7506,17 @@
 			)
 		)
 		(property "DPN" "448-IAUC100N04S6L025ATMA1DKR-ND"
+			(at 233.68 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 233.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8033,6 +8060,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 147.32 82.55 90)
 			(hide yes)
@@ -8147,7 +8185,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 83.82 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -8294,7 +8332,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 158.75 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -8382,7 +8420,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -8535,7 +8573,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -8770,6 +8808,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Infineon Technologies"
 			(at 199.39 91.44 0)
 			(hide yes)
@@ -8898,6 +8947,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 233.68 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Infineon Technologies"
 			(at 233.68 76.2 0)
 			(hide yes)
@@ -9015,7 +9075,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 137.16 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -9162,6 +9222,17 @@
 			)
 		)
 		(property "DPN" "311-10.0LRDKR-ND"
+			(at 243.84 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 243.84 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -9453,7 +9524,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 135.89 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10016,6 +10087,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 147.32 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 147.32 74.93 90)
 			(hide yes)
@@ -10074,7 +10156,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fdf19622-aac5-4109-8139-dfeb5ec43dd0")
 		(property "Reference" "M1"
 			(at 217.17 76.2 90)
@@ -10096,8 +10177,8 @@
 				)
 			)
 		)
-		(property "Footprint" "xd-000-001_footprint_library:terminal_p2_282837_2"
-			(at 216.916 83.82 0)
+		(property "Footprint" "xd-000-001_footprint_library:terminal_282856_2"
+			(at 267.97 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10129,7 +10210,18 @@
 				)
 			)
 		)
-		(property "DPN" "A113320-ND"
+		(property "DPN" "A98355-ND"
+			(at 214.63 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 214.63 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +10243,7 @@
 				)
 			)
 		)
-		(property "MPN" "282837-2"
+		(property "MPN" "282856-2"
 			(at 214.63 83.82 90)
 			(hide yes)
 			(show_name no)

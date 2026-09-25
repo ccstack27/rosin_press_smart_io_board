@@ -52,21 +52,21 @@
         "zones": {
           "border_display_style": 0,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 1.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.254,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 1.0
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.2,
+          "thermal_relief_spoke_width": 2.0
         }
       },
       "diff_pair_dimensions": [
@@ -288,6 +288,22 @@
   },
   "erc": {
     "erc_exclusions": [
+      [
+        "pin_to_pin|1016000|482600|3ca491ca-eefc-4206-90f6-a3e34d2754b0|97030fe0-c6d3-4c4b-878c-a50ea400d194|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/c68ff47d-8459-4519-b365-a9f81538877f|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/c68ff47d-8459-4519-b365-a9f81538877f|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/cb561777-351c-465d-9b35-0c3fdc019ec5",
+        ""
+      ],
+      [
+        "pin_to_pin|1651000|965200|38ff9639-e42d-4578-9ed7-27a25eda0214|38ff9639-e42d-4578-9ed7-27a25eda0214|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/0799d4cb-bf1f-4e78-abfd-efcb23b6f434|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/0799d4cb-bf1f-4e78-abfd-efcb23b6f434|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/633bec9d-2104-4d6d-856c-732e03d7983c",
+        ""
+      ],
+      [
+        "pin_to_pin|1651000|965200|38ff9639-e42d-4578-9ed7-27a25eda0214|38ff9639-e42d-4578-9ed7-27a25eda0214|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/8b631c10-d47d-465b-a68a-666afd9ed82a|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/8b631c10-d47d-465b-a68a-666afd9ed82a|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/633bec9d-2104-4d6d-856c-732e03d7983c",
+        ""
+      ],
+      [
+        "pin_to_pin|1651000|965200|38ff9639-e42d-4578-9ed7-27a25eda0214|919a256e-5511-4359-8a81-0f8bd3cec566|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/633bec9d-2104-4d6d-856c-732e03d7983c|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/633bec9d-2104-4d6d-856c-732e03d7983c|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/cb561777-351c-465d-9b35-0c3fdc019ec5",
+        ""
+      ],
       [
         "pin_to_pin|1993900|965200|0c3fc991-09d3-4502-840d-ded51174866d|2c673f6b-daf1-45a3-b9c3-ec11fd410a45|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6|/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/bd1f00a3-e04c-4476-aca8-6d0f80207ed6",
         ""
@@ -547,7 +563,7 @@
       {
         "clearance": 0.15,
         "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.127,
+        "diff_pair_width": 0.1778,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "100 ohms",
@@ -1091,7 +1107,7 @@
         "uuid": "52dd98d3-cffc-4215-9e19-c21f1569bb9c"
       }
     ],
-    "used_designators": "#FLG1-10,R1-69,R108-109,L1,D1-18,D20-22,BT1,T1-2,#PWR1-73,C1-65,C68-76,FL1-4,P1-7,TP1-28,U1-25,J1-8,J11-12,Y1-2,Q1-7,SW1-2,M1,RV1,F1-5,JP1-10,H1-4,CR1,FID1-2",
+    "used_designators": "#FLG1-12,R1-69,R108-109,L1,D1-18,D20-22,BT1,T1-2,#PWR1-73,C1-65,C68-76,FL1-4,P1-7,TP1-28,U1-25,J1-12,Y1-2,Q1-7,SW1-2,M1,RV1,F1-5,JP1-10,H1-4,CR1,FID1-2",
     "variants": []
   },
   "sheets": [
@@ -1194,10 +1210,6 @@
     [
       "e155c490-0e83-4632-a86e-c7a0101fd579",
       "Joystick Receiving Circuit"
-    ],
-    [
-      "55aa2fb0-0e06-46c7-a2e8-b5da9faae911",
-      "Block Diagram Code"
     ]
   ],
   "text_variables": {
@@ -1206,7 +1218,7 @@
     "COMPANY": "XTRACTOR DEPOT",
     "DESIGNED_BY": "CARLO C.",
     "DRAWN_BY": "CARLO C.",
-    "FAB_PRESET": "sierra_standard",
+    "FAB_PRESET": "~",
     "PART_NUM": "4CRP-PCB001",
     "PROJ_TITLE": "4CRP ROSIN PRESS SMART IO BOARD",
     "REV": "A",

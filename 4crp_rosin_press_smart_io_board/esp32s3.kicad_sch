@@ -5,6 +5,7 @@
 	(uuid "0a7f9359-76f9-4196-82c1-0aa8ebefdcfb")
 	(paper "A4")
 	(title_block
+		(title "MICROCONTROLLER CIRCUIT")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -5684,7 +5685,7 @@
 	)
 	(text "MICROCONTROLLER CIRCUIT"
 		(exclude_from_sim no)
-		(at 53.594 20.828 0)
+		(at 44.45 21.082 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5719,7 +5720,7 @@
 		(uuid "13fc3365-267d-451e-9106-234e83620058")
 	)
 	(junction
-		(at 111.76 48.26)
+		(at 113.03 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a7e1ce9-3505-42eb-8864-3d89898d50e1")
@@ -5767,7 +5768,7 @@
 		(uuid "4ce8096b-5d23-47a4-b225-d0076fbe3501")
 	)
 	(junction
-		(at 115.57 48.26)
+		(at 116.84 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52c81ed4-01dd-472c-82da-d89982973649")
@@ -5779,7 +5780,7 @@
 		(uuid "5a9f12b1-8388-40cd-be5f-6d1af7afe0c0")
 	)
 	(junction
-		(at 111.76 53.34)
+		(at 113.03 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ab4cfea-a3de-48ec-8feb-502de05d9c8d")
@@ -5807,12 +5808,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71ee8107-7570-4e6e-a04d-271983dbea6f")
-	)
-	(junction
-		(at 93.98 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a90df11-10ca-463a-a33c-ae10db79752e")
 	)
 	(junction
 		(at 30.48 115.57)
@@ -5851,7 +5846,7 @@
 		(uuid "8de2748b-10fc-4840-a1d7-150dda715675")
 	)
 	(junction
-		(at 115.57 72.39)
+		(at 116.84 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f2f88b7-ddcd-409a-a603-063d1d14b6a8")
@@ -5875,7 +5870,7 @@
 		(uuid "98c224e9-2cf6-47e1-8522-235726b43f8e")
 	)
 	(junction
-		(at 115.57 67.31)
+		(at 116.84 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b2e7027-c949-4734-af99-1f862a68fb17")
@@ -5929,7 +5924,7 @@
 		(uuid "b4a73675-1f3e-4b12-bdad-54dfe5033f08")
 	)
 	(junction
-		(at 111.76 67.31)
+		(at 113.03 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b847893f-f0fd-4428-957d-80035dad911a")
@@ -6017,6 +6012,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ddce7871-e79a-4271-96d6-6e335e8a86dc")
+	)
+	(junction
+		(at 102.87 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddd150be-9cc1-45b5-a5e7-ee2c8ec1dfca")
 	)
 	(junction
 		(at 88.9 107.95)
@@ -6160,7 +6161,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 48.26) (xy 115.57 48.26)
+			(xy 113.03 48.26) (xy 116.84 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6240,7 +6241,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 67.31) (xy 115.57 67.31)
+			(xy 113.03 67.31) (xy 116.84 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6260,7 +6261,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 67.31) (xy 111.76 63.5)
+			(xy 113.03 67.31) (xy 113.03 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6280,7 +6281,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 67.31) (xy 115.57 63.5)
+			(xy 116.84 67.31) (xy 116.84 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6430,7 +6431,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 67.31) (xy 115.57 72.39)
+			(xy 116.84 67.31) (xy 116.84 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6690,7 +6691,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 43.18) (xy 115.57 48.26)
+			(xy 116.84 43.18) (xy 116.84 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6720,7 +6721,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 72.39) (xy 115.57 88.9)
+			(xy 116.84 72.39) (xy 116.84 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6730,7 +6731,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 59.69) (xy 93.98 67.31)
+			(xy 93.98 58.42) (xy 93.98 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6810,7 +6811,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 55.88) (xy 111.76 53.34)
+			(xy 113.03 55.88) (xy 113.03 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6850,6 +6851,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 59.69) (xy 102.87 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2c2c50-2aac-4028-a630-4993aa1c6c56")
+	)
+	(wire
+		(pts
 			(xy 207.01 39.37) (xy 218.44 39.37)
 		)
 		(stroke
@@ -6860,7 +6871,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 67.31) (xy 111.76 67.31)
+			(xy 93.98 67.31) (xy 113.03 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7050,7 +7061,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 55.88) (xy 115.57 48.26)
+			(xy 116.84 55.88) (xy 116.84 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7250,7 +7261,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 53.34) (xy 101.6 53.34)
+			(xy 104.14 53.34) (xy 101.6 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7307,6 +7318,16 @@
 			(type default)
 		)
 		(uuid "8dfc9327-cc7e-4be3-9350-660ea48446c5")
+	)
+	(wire
+		(pts
+			(xy 102.87 59.69) (xy 102.87 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed25126-975c-4050-9353-f02f07b55d46")
 	)
 	(wire
 		(pts
@@ -7480,7 +7501,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 53.34) (xy 111.76 53.34)
+			(xy 111.76 53.34) (xy 113.03 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7610,16 +7631,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 59.69) (xy 93.98 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab72daec-112e-4be4-ac31-4e8bc6127653")
-	)
-	(wire
-		(pts
 			(xy 218.44 74.93) (xy 215.9 74.93)
 		)
 		(stroke
@@ -7690,7 +7701,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 48.26) (xy 111.76 53.34)
+			(xy 113.03 48.26) (xy 113.03 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7710,7 +7721,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 88.9) (xy 115.57 88.9)
+			(xy 80.01 88.9) (xy 116.84 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7940,6 +7951,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 48.26) (xy 113.03 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8912a10-8b51-4db2-99eb-15cec24e619f")
+	)
+	(wire
+		(pts
 			(xy 97.79 107.95) (xy 88.9 107.95)
 		)
 		(stroke
@@ -7950,17 +7971,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 58.42) (xy 93.98 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca8fad46-b45f-4c83-9aae-7fa349dab5cc")
-	)
-	(wire
-		(pts
-			(xy 101.6 48.26) (xy 111.76 48.26)
+			(xy 101.6 48.26) (xy 102.87 48.26)
 		)
 		(stroke
 			(width 0)
@@ -9926,6 +9937,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 40.64 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 40.64 115.57 90)
 			(hide yes)
@@ -10447,6 +10469,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 19.05 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Johanson Dielectrics Inc."
 			(at 19.05 82.55 0)
 			(hide yes)
@@ -10752,6 +10785,17 @@
 			)
 		)
 		(property "DPN" "160-LTST-C190GKTDKR-ND"
+			(at 187.96 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -11293,6 +11337,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 77.47 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Aratas (Formerly Omron Components)"
 			(at 77.47 127 0)
 			(hide yes)
@@ -11434,6 +11489,17 @@
 			)
 		)
 		(property "DPN" "4878-MMBT2222ADKR-ND"
+			(at 53.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 53.34 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11588,6 +11654,17 @@
 			)
 		)
 		(property "DPN" "497-5235-6-ND"
+			(at 80.01 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 80.01 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -12140,6 +12217,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 207.01 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 207.01 33.02 0)
 			(hide yes)
@@ -12672,6 +12760,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 187.96 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 187.96 83.82 90)
 			(hide yes)
@@ -12821,6 +12920,17 @@
 			)
 		)
 		(property "DPN" "160-LTST-C190GKTDKR-ND"
+			(at 270.51 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 270.51 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -13101,7 +13211,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 88.9 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -13666,6 +13776,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 266.7 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 266.7 53.34 90)
 			(hide yes)
@@ -14198,6 +14319,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 184.15 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 184.15 83.82 90)
 			(hide yes)
@@ -14412,6 +14544,17 @@
 			)
 		)
 		(property "DPN" "296-53541-6-ND"
+			(at 93.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14965,6 +15108,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 77.47 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Aratas (Formerly Omron Components)"
 			(at 77.47 107.95 0)
 			(hide yes)
@@ -15498,6 +15652,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 127 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 127 105.41 0)
 			(hide yes)
@@ -15548,7 +15713,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 115.57 72.39 90)
+		(at 116.84 72.39 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -15559,7 +15724,7 @@
 		(dnp yes)
 		(uuid "5815d16c-2472-462b-a8f1-696ad88e59ed")
 		(property "Reference" "TP11"
-			(at 110.9979 74.93 0)
+			(at 112.2679 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15570,7 +15735,7 @@
 			)
 		)
 		(property "Value" "TP_GND"
-			(at 113.5379 74.93 0)
+			(at 114.8079 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15581,7 +15746,7 @@
 			)
 		)
 		(property "Footprint" "xd-000-001_footprint_library:Front_Testing_1.5mm"
-			(at 115.57 77.47 0)
+			(at 116.84 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15592,7 +15757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 77.47 0)
+			(at 116.84 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15603,7 +15768,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 115.57 72.39 0)
+			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15614,7 +15779,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" ""
-			(at 115.57 72.39 0)
+			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15625,7 +15790,7 @@
 			)
 		)
 		(property "JLCPCB PART #" ""
-			(at 115.57 72.39 0)
+			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15636,7 +15801,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 115.57 72.39 0)
+			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15653,6 +15818,93 @@
 			(project "4crp_rosin_press_smart_io_board"
 				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/c68ff47d-8459-4519-b365-a9f81538877f"
 					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 254 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "5915ad6a-2106-4c35-b950-e41e8b792bfb")
+		(property "Reference" "FID2"
+			(at 256.54 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 256.54 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
+			(at 254 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 254 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 254 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4crp_rosin_press_smart_io_board"
+				(path "/52dd98d3-cffc-4215-9e19-c21f1569bb9c/cdaae520-a569-40b1-8c12-9ad2360219c2/c68ff47d-8459-4519-b365-a9f81538877f"
+					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -15738,7 +15990,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 59.69 0)
+		(at 116.84 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15748,7 +16000,7 @@
 		(dnp no)
 		(uuid "5efd1178-6f2b-44e0-bb56-51bee921d942")
 		(property "Reference" "C27"
-			(at 117.602 57.404 90)
+			(at 118.872 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15759,7 +16011,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 117.602 66.548 90)
+			(at 118.872 66.548 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15770,7 +16022,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 116.5352 63.5 0)
+			(at 117.8052 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15781,7 +16033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 59.69 0)
+			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15792,7 +16044,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 115.57 59.69 0)
+			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15802,8 +16054,8 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
-			(at 115.57 59.69 90)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15814,7 +16066,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02J"
-			(at 115.57 59.69 90)
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15825,7 +16077,7 @@
 			)
 		)
 		(property "DPN" "490-14514-6-ND"
-			(at 115.57 59.69 90)
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15836,7 +16088,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata Electronics"
-			(at 115.57 59.69 90)
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15847,7 +16099,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 115.57 59.69 90)
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15858,7 +16110,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 115.57 59.69 90)
+			(at 116.84 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16357,6 +16609,17 @@
 			)
 		)
 		(property "DPN" "336-5890-6-ND"
+			(at 156.21 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 156.21 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -17247,6 +17510,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 270.51 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 270.51 53.34 90)
 			(hide yes)
@@ -17778,6 +18052,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 127 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Bourns Inc."
 			(at 127 92.71 0)
 			(hide yes)
@@ -18105,6 +18390,17 @@
 			)
 		)
 		(property "DPN" "1965-ESP32-S3-WROOM-1U-N16R8DKR-ND"
+			(at 233.68 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 233.68 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -18515,7 +18811,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 195.58 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -18710,7 +19006,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 115.57 43.18 0)
+		(at 116.84 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18721,7 +19017,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ae0f3e7-c4b7-4d75-9239-b22b96b56058")
 		(property "Reference" "#PWR019"
-			(at 115.57 46.99 0)
+			(at 116.84 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18732,7 +19028,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 115.57 38.1 0)
+			(at 116.84 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18742,7 +19038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 43.18 0)
+			(at 116.84 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18753,7 +19049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 43.18 0)
+			(at 116.84 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18764,7 +19060,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 115.57 43.18 0)
+			(at 116.84 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18852,7 +19148,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 262.89 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -18935,7 +19231,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 53.34 90)
+		(at 107.95 53.34 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18946,7 +19242,7 @@
 		(dnp no)
 		(uuid "90229921-1a96-4ad8-adc5-c4d55d856cc7")
 		(property "Reference" "R23"
-			(at 106.68 58.42 90)
+			(at 107.95 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18956,7 +19252,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 106.68 55.88 90)
+			(at 107.95 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18966,7 +19262,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 106.68 51.562 90)
+			(at 107.95 51.562 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18977,7 +19273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 53.34 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18988,7 +19284,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 53.34 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18999,7 +19295,7 @@
 			)
 		)
 		(property "JLCPCB PART #" "C25905"
-			(at 106.68 53.34 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19010,7 +19306,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" ""
-			(at 106.68 53.34 90)
+			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19021,7 +19317,18 @@
 			)
 		)
 		(property "DPN" "P5.10KLDKR-ND"
-			(at 106.68 53.34 90)
+			(at 107.95 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19032,7 +19339,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic Industry"
-			(at 106.68 53.34 90)
+			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19043,7 +19350,7 @@
 			)
 		)
 		(property "MPN" "ERJ-2RKF5101X"
-			(at 106.68 53.34 90)
+			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19054,7 +19361,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 106.68 53.34 90)
+			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19631,6 +19938,17 @@
 			)
 		)
 		(property "DPN" "311-330HRDKR-ND"
+			(at 191.77 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 191.77 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -20285,6 +20603,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 142.24 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "YAGEO"
 			(at 142.24 77.47 0)
 			(hide yes)
@@ -20817,6 +21146,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 173.99 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Vishay Dale"
 			(at 173.99 127 0)
 			(hide yes)
@@ -20867,7 +21207,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 111.76 59.69 0)
+		(at 113.03 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20877,7 +21217,7 @@
 		(dnp no)
 		(uuid "adf8aa3e-72a2-4d5d-8fa4-5ad0fed1c12e")
 		(property "Reference" "C26"
-			(at 113.538 57.404 90)
+			(at 114.808 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20888,7 +21228,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 113.538 66.294 90)
+			(at 114.808 66.294 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20899,7 +21239,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 112.7252 63.5 0)
+			(at 113.9952 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20910,7 +21250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 59.69 0)
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20921,7 +21261,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 111.76 59.69 0)
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20931,8 +21271,8 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
-			(at 111.76 59.69 0)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20943,7 +21283,7 @@
 			)
 		)
 		(property "MPN" "CL31B106KOHVPNE"
-			(at 111.76 59.69 0)
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20954,7 +21294,7 @@
 			)
 		)
 		(property "DPN" "1276-6797-6-ND"
-			(at 111.76 59.69 0)
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20965,7 +21305,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 111.76 59.69 0)
+			(at 113.03 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20976,7 +21316,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 111.76 59.69 90)
+			(at 113.03 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20987,7 +21327,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 111.76 59.69 90)
+			(at 113.03 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21190,7 +21530,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 171.45 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -21364,6 +21704,17 @@
 			)
 		)
 		(property "DPN" "4878-MMBT2222ADKR-ND"
+			(at 53.34 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 53.34 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -21647,6 +21998,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 266.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Lite-On Inc."
 			(at 266.7 68.58 0)
 			(hide yes)
@@ -21761,7 +22123,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 259.08 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -22020,7 +22382,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 130.81 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -22191,6 +22553,17 @@
 			)
 		)
 		(property "DPN" "P5.10KLDKR-ND"
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 59.69 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -22393,7 +22766,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 167.64 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -22610,6 +22983,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 36.83 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "USB4120-03-C"
 			(at 36.83 60.96 0)
 			(hide yes)
@@ -22769,6 +23153,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 223.52 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Diodes Incorporated"
 			(at 223.52 152.4 0)
 			(hide yes)
@@ -22844,7 +23239,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -23041,6 +23436,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 62.23 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Panasonic Industry"
 			(at 62.23 81.28 0)
 			(hide yes)
@@ -23098,7 +23504,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e805ef03-848d-4547-af5a-d0ebfc67847f")
 		(property "Reference" "FID1"
@@ -23242,7 +23648,7 @@
 				)
 			)
 		)
-		(property "DISTRIBUTOR" ""
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 88.9 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -23434,6 +23840,17 @@
 				)
 			)
 		)
+		(property "DISTRIBUTOR" "DigiKey"
+			(at 191.77 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MANUFACTURER" "Lite-On Inc."
 			(at 191.77 99.06 0)
 			(hide yes)
@@ -23583,6 +24000,17 @@
 			)
 		)
 		(property "DPN" "160-LTST-C190GKTDKR-ND"
+			(at 184.15 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 184.15 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -24226,6 +24654,17 @@
 			)
 		)
 		(property "DPN" "541-10.0KLDKR-ND"
+			(at 40.64 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DISTRIBUTOR" "DigiKey"
 			(at 40.64 129.54 90)
 			(hide yes)
 			(show_name no)

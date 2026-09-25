@@ -50,13 +50,22 @@ chamber if the wattage is preserved. If a zone returns above 240 W, revisit.
 | | |
 |---|---:|
 | Power supply | 480 W |
-| Hydraulic motor | ~190 W |
+| Hydraulic motor | **360 W (15 A)** — design figure, decided 2026-09-25 |
 | Logic and sensors | ~15 W |
-| **Available for heaters** | **275 W → 11.5 A total at 24 V** |
+| **Available for heaters, pump running** | **105 W → 4.4 A total at 24 V** |
+| **Available for heaters, pump idle** | **465 W → 19.4 A total at 24 V** |
 
-Each channel is built for 10 A, but **all three together cannot exceed ~11.5 A.**
-Firmware must stagger zone activation so the sum of energised zones stays inside
-that budget. The heater feed is fused at 15 A — above the supply's usable budget
+**Pump current fixed at 15 A (2026-09-25).** This replaces the ~190 W (7.9 A)
+planning figure and closes the discrepancy with
+`hydraulic_pack_motor_control.txt`, whose ≥20 A figure is the *driver* rating,
+not the motor's draw. The earlier 275 W / 11.5 A heater budget below assumed the
+190 W motor and no longer holds.
+
+Each channel is built for 10 A, but the heaters share the supply with the pump.
+**While the pump runs, all three zones together cannot exceed ~4.4 A** — less
+than the chamber zone alone (5.21 A at 125 W). With the pump idle the budget is
+~19.4 A. Firmware must stagger zone activation, and shed or duty-limit heater
+load while the pump runs, so the sum stays inside the supply. The heater feed is fused at 15 A — above the supply's usable budget
 and below the connector rating, so the fuse protects the wiring without
 nuisance-tripping.
 
@@ -341,7 +350,8 @@ With the heater feed split onto P5, P1 carries motor + logic only:
 
 | | Current | % of 15 A |
 |---|---:|---:|
-| Nominal (motor 190 W + logic) | 8.5 A | 57 % |
+| Nominal (motor 15 A design figure + logic) | 15.6 A | **104 %** |
+| ~~Nominal (motor 190 W + logic)~~ — superseded 2026-09-25 | ~~8.5 A~~ | ~~57 %~~ |
 | Worst case (motor 300 W) | 13.1 A | 87 % |
 | Starting, supply-limited | 20 A | 133 % |
 | Hard fault, supply-limited | ~21-24 A | 140-160 % |
@@ -376,6 +386,10 @@ ahead of D2.
 
 - The PPTC is removed, so the buck branch has no dedicated overcurrent device.
   Decide between a small series fuse and the LMR33630's internal limit.
+- **15 A pump figure (2026-09-25) breaks F3 and P1.** Motor + logic is 15.6 A
+  continuous: 104 % of the 15 A F3 and 116 % of P1's 13.5 A rating. F3 must
+  step up (20 A blade: 78 %) and P1 needs a connector rated above ~20 A, or
+  the pump figure must come down. Not yet resolved.
 - **P1 is a 282837-2, rated 13.5 A**, 28-16 AWG. It must carry motor + logic
   only (8.5 A nominal, 20 A starting) for that rating to hold. If the heater feed
   stays on the internal `+24V` net, P1 sees 20 A continuous and is over rating.
@@ -593,6 +607,11 @@ evaluating the TI TVS2700DRV flat-clamp as a board-wide TVS.
 | **M1** | `motor_driver` | **Hydraulic pump motor** | **none** | ❌ **Gap** |
 
 ### The two gaps
+
+> **Decision 2026-09-25: released without protection on either gap.** Both
+> interfaces ship as drawn for this revision — no clamps or series resistance on
+> the nine RTD wires, no TVS or snubber across `M1`. Accepted as a known risk;
+> revisit on the next board revision or on any field failure at these pins.
 
 1. **RTD inputs.** Three 3-pin terminals run off-board to PT100 sensors and
    straight into three MAX31865 converters — precision parts with no input

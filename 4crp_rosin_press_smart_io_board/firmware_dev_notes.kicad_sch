@@ -5,6 +5,7 @@
 	(uuid "0be86732-2d55-436e-8409-25e0bccaa8c2")
 	(paper "A4")
 	(title_block
+		(title "FIRMWARE DEVELOPMENT NOTES")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")

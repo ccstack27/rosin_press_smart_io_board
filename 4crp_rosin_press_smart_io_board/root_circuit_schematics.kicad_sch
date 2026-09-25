@@ -5,6 +5,7 @@
 	(uuid "564ff7a9-fa7e-4104-a121-001d6dcca3ed")
 	(paper "A4")
 	(title_block
+		(title "ROOT SCHEMATIC")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")

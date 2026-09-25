@@ -5,6 +5,7 @@
 	(uuid "58db83a2-8995-4f59-add6-cabc8d9ac660")
 	(paper "A4")
 	(title_block
+		(title "TIMELINE")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
@@ -342,7 +343,7 @@
 				)
 				(uuid "1fa9c291-4e98-48d1-8ec2-71121f1cb167")
 			)
-			(table_cell "August 28, 2026 (GMT+8)"
+			(table_cell "September 25, 2026 (GMT+8)\n"
 				(exclude_from_sim no)
 				(at 208.28 69.85 0)
 				(size 63.5 10.16)
@@ -393,7 +394,7 @@
 				)
 				(uuid "6f0adc85-5b53-4627-ba2d-7b1b832e31c4")
 			)
-			(table_cell "September 25, 2026 (GMT+8)\n"
+			(table_cell ""
 				(exclude_from_sim no)
 				(at 208.28 80.01 0)
 				(size 63.5 10.16)

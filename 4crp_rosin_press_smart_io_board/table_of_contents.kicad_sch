@@ -5,6 +5,7 @@
 	(uuid "2f16fef8-3a2a-4102-966f-ac39ee7d4b20")
 	(paper "A4")
 	(title_block
+		(title "TABLE OF CONTENTS")
 		(date "2026-07-16")
 		(rev "${REV}")
 		(company "${COMPANY}")
