@@ -29,7 +29,10 @@ jobs:
           cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
       - name: Install Python build dependencies
         run: |
-          python3 -m pip install --break-system-packages pypdf openpyxl \n            || (apt-get update && apt-get install -y python3-pip \n                && python3 -m pip install --break-system-packages pypdf openpyxl) \n            || echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
+          python3 -m pip install --break-system-packages pypdf openpyxl ||
+            (apt-get update && apt-get install -y python3-pip &&
+              python3 -m pip install --break-system-packages pypdf openpyxl) ||
+            echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
       - name: Build (checked - gates on ERC/DRC)
         run: python3 scripts/build.py --phase checked
       - name: Upload docs + check reports for review
@@ -58,7 +61,10 @@ jobs:
           cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
       - name: Install Python build dependencies
         run: |
-          python3 -m pip install --break-system-packages pypdf openpyxl \n            || (apt-get update && apt-get install -y python3-pip \n                && python3 -m pip install --break-system-packages pypdf openpyxl) \n            || echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
+          python3 -m pip install --break-system-packages pypdf openpyxl ||
+            (apt-get update && apt-get install -y python3-pip &&
+              python3 -m pip install --break-system-packages pypdf openpyxl) ||
+            echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
       - name: Build (preliminary - report only)
         run: python3 scripts/build.py --phase preliminary
       - uses: actions/upload-artifact@v4
@@ -84,7 +90,10 @@ jobs:
           cp /usr/share/kicad/template/fp-lib-table ~/.config/kicad/10.0/fp-lib-table
       - name: Install Python build dependencies
         run: |
-          python3 -m pip install --break-system-packages pypdf openpyxl \n            || (apt-get update && apt-get install -y python3-pip \n                && python3 -m pip install --break-system-packages pypdf openpyxl) \n            || echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
+          python3 -m pip install --break-system-packages pypdf openpyxl ||
+            (apt-get update && apt-get install -y python3-pip &&
+              python3 -m pip install --break-system-packages pypdf openpyxl) ||
+            echo "WARNING: pypdf/openpyxl not installed; fab PDF stays in parts, Sierra BOM skipped"
       - name: Build (released - checked gate + zip package)
         run: python3 scripts/build.py --phase released --rev "${GITHUB_REF_NAME}"
       - name: Publish fab package to Release
