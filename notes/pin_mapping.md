@@ -2,6 +2,12 @@
 
 This document specifies the pin assignment and signal direction/type from the perspective of the ESP32-S3 microcontroller for the 4CRP Rosin Press Smart IO Board.
 
+> **Firmware link.** This file is the source of truth for the firmware repo
+> (`rosin_press_smart_io_firmware`, sibling folder; GitHub
+> `ccstack27/rosin_press_smart_io_firmware`). Its `docs/hardware_interface.md`
+> mirrors this table against hardware tag `v1.0.0`. Any pin change here must be
+> mirrored there in the same sitting.
+
 ## 1. SPI Bus (Shared)
 *   **SPI MOSI / SDI** (GPIO1 / Pin 39): **Output** (Master Out Slave In)
 *   **SPI MISO / SDO** (GPIO2 / Pin 38): **Input** (Master In Slave Out)
@@ -33,7 +39,7 @@ This document specifies the pin assignment and signal direction/type from the pe
 *   **SNSOUT (Sense Comparator)** (GPIO41 / Pin 34): **Input**
 ## 6. Joystick Interface Pins
 *   **JOY_IN1 (Joystick Output 1)** (GPIO15 / Pin 8): **Input** (Analog input to ADC)
-*   **JOY_IN2 (Joystick Output 2)** (GPIO16 / Pin 9): **Input** (Analog input to ADC)
+*   **JOY_IN2 (Joystick Output 2)** (GPIO16 / Pin 9): **Input** (Analog input to ADC). Unused by firmware since 2026-10-02: only JOY_IN1 controls the pump, and the harness may leave J6.4 unconnected.
 
 ## 7. Heater Switch Outputs
 Formerly "SSR Switch Outputs". The heaters changed from 120VAC switched by external Crydom DR2224D30U SSRs to 24VDC switched on-board by three low-side MOSFET channels rated 10A each (see `notes/heater_switch_circuit.md`). GPIO assignments are unchanged, and the `SSR_SIG` net names are retained so the schematic, netlist and HMI register map stay consistent.
@@ -56,4 +62,6 @@ Six uncommitted GPIOs are routed to the J7 expansion header behind D17, an eight
 *   **SPARE6** (GPIO46 / Pin 16): **Unassigned** (J7 pin 6)
 
 Note that GPIO19 and GPIO20 are the ESP32-S3's native USB D- and D+ pins, and GPIO46 is a strapping pin sampled at reset. Both constraints apply if these spares are ever populated.
+
+J7 carries the six GPIOs only, with **no power or ground pins**. For an off-board signal, take GND from TP11 or J6.3 and +3V3 from TP4. +5V reaches a connector only at J6.1, the joystick supply behind polyfuse F2. A dry-contact input (for example the pump motor thermal switch, if it is ever monitored) needs just a GPIO with internal pull-up plus GND. Candidate for Rev B: add +3V3 and GND pins to J7.
 

@@ -24,7 +24,7 @@ flowchart TB
     n16 -- "24VDC Switched" --> n10["Silicone Heater Chamber"]
     n17 -- "24VDC Switched" --> n8["Silicone Heater Piston"]
     n19 -- "24VDC Switched" --> n7["Silicone Heater Filter Brace"]
-    n15 -- "0V - 5V" --> n27["DC Motor Driver"]
+    n15 -- "PH / EN PWM" --> n27["DC Motor Driver"]
     n11 --> n23["24VDC Board Input"]
     n29["Joystick Paddle PN: GH7881-ND"] -- "0.5V - 4.5V" --> n15
     n30["HMI PN: MT8072iP"] -- ETH --> n15

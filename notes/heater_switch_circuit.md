@@ -72,6 +72,16 @@ nuisance-tripping.
 If Jan's final heater ratings put total demand above 275 W, the power supply
 must grow. That is a cabinet and cost change, not a board change.
 
+**Firmware decision (2026-10-02).** Mandatory staggering is **overridden** for
+the initial firmware. All four high loads (three heater zones and the pump) may
+run at once, as the board stress test requires. In its place, firmware provides
+a configurable **power cap per load**: a maximum on-time share per heater zone
+and a maximum PWM duty for the pump, all defaulting to 100 % (uncapped). Above
+the budget in the table, the supply can reach its current limit. The 24 V rail
+then sags, and the MCU (fed from the same rail) may brown out and reset to the
+safe, all-off state. The 15 A heater feed fuse still bounds total heater
+current. Details are in the firmware repo, `docs/decisions.md`.
+
 **Designer's note (2026-09-08).** The 480 W supply was chosen with roughly 20%
 margin over the design load and is expected to sit near 50% of its rating in
 normal operation, since heaters duty-cycle rather than draw continuously once a
@@ -495,14 +505,14 @@ identical. Three consequential edits:
 
 1. **Wording.** Coils `0x0002`–`0x0004` and discrete inputs `1x0001`–`1x0003`
    say "SSR". They are now on-board heater outputs.
-2. **New firmware rule.** Total energised heater current must stay within the
-   ~11.5 A supply budget, so zones must be staggered rather than run
-   concurrently. This is a behavioural constraint the HMI screens must not
-   contradict — it belongs in the map's conventions section and should be
-   confirmed with Jan as a D7 decision.
-3. **Zone state bits.** `1x0001`–`1x0003` stay command echoes unless the
-   optional INA219 in §4 is fitted, in which case they become real feedback and
-   `3x0011` gains a per-zone open-load fault code.
+2. **Firmware power rule.** ~~Total energised heater current must stay within the
+   ~11.5 A supply budget, so zones must be staggered.~~ The 11.5 A figure
+   assumed the 190 W motor. The current budget is §2 (~19.4 A pump idle, ~4.4 A
+   pump running). On 2026-10-02 mandatory staggering was overridden in favour
+   of configurable per-load power caps (§2, *Firmware decision*).
+3. **Zone state bits.** `1x0001`–`1x0003` are command echoes. The optional
+   INA219 in §4 was not fitted on Rev A (designator U21 went to a heater
+   MOSFET), so there is no per-zone current feedback.
 
 ## 9. Documents this change invalidates
 
