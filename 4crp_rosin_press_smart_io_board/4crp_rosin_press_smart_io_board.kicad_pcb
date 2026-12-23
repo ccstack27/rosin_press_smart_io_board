@@ -9998,7 +9998,7 @@
 				)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10032,7 +10032,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10474,7 +10474,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10500,7 +10500,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10526,7 +10526,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10539,7 +10539,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31433,7 +31433,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
+		(property "LCSC Part Number" "C23631"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31875,7 +31875,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" ""
+		(property "JLCPCB PART #" "C23631"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31901,7 +31901,7 @@
 				)
 			)
 		)
-		(property "DPN" "709-VPDD202W102K1GV001EDKR-ND"
+		(property "DPN" "311-1487-6-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31927,7 +31927,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Johanson Dielectrics Inc."
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31940,7 +31940,7 @@
 				)
 			)
 		)
-		(property "MPN" "VPDD202W102K1GV001E"
+		(property "MPN" "CC1206KKX7RDBB102"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36668,7 +36668,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C107097"
+		(property "LCSC Part Number" "C161171"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37110,7 +37110,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C1542"
+		(property "JLCPCB PART #" "C161171"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37136,7 +37136,7 @@
 				)
 			)
 		)
-		(property "DPN" "490-14516-6-ND"
+		(property "DPN" "490-11152-6-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37175,7 +37175,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM155R71H683KE02D"
+		(property "MPN" "GCM155R71H682KA55D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60725,7 +60725,7 @@
 				)
 			)
 		)
-		(property "Value" "DRV8701ERGET"
+		(property "Value" "DRV8701ERGER"
 			(at 10.835 3.635 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -60811,7 +60811,7 @@
 				)
 			)
 		)
-		(property "DPN" "3314J-103EDKR-ND"
+		(property "DPN" "296-46292-6-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60837,7 +60837,7 @@
 				)
 			)
 		)
-		(property "MPN" "3314J-1-103E"
+		(property "MPN" "DRV8701ERGER"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63789,7 +63789,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C107097"
+		(property "LCSC Part Number" "C161171"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64231,7 +64231,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C1542"
+		(property "JLCPCB PART #" "C161171"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64257,7 +64257,7 @@
 				)
 			)
 		)
-		(property "DPN" "490-14516-6-ND"
+		(property "DPN" "490-11152-6-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64296,7 +64296,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM155R71H683KE02D"
+		(property "MPN" "GCM155R71H682KA55D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66725,7 +66725,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
+		(property "LCSC Part Number" "C23631"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67167,7 +67167,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" ""
+		(property "JLCPCB PART #" "C23631"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67193,7 +67193,7 @@
 				)
 			)
 		)
-		(property "DPN" "709-VPDD202W102K1GV001EDKR-ND"
+		(property "DPN" "311-1487-6-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67219,7 +67219,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Johanson Dielectrics Inc."
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67232,7 +67232,7 @@
 				)
 			)
 		)
-		(property "MPN" "VPDD202W102K1GV001E"
+		(property "MPN" "CC1206KKX7RDBB102"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78415,7 +78415,7 @@
 				)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78449,7 +78449,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78891,7 +78891,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78917,7 +78917,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78943,7 +78943,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78956,7 +78956,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83181,7 +83181,7 @@
 				)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83215,7 +83215,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83657,7 +83657,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83683,7 +83683,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83709,7 +83709,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83722,7 +83722,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86585,7 +86585,7 @@
 				)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86619,7 +86619,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87061,7 +87061,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87087,7 +87087,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87113,7 +87113,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87126,7 +87126,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

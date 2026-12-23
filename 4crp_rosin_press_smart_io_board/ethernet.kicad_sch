@@ -5814,7 +5814,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 151.892 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5858,7 +5858,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 149.86 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6232,7 +6232,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 149.86 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6254,7 +6254,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 149.86 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6276,7 +6276,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 149.86 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6287,7 +6287,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 149.86 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6347,7 +6347,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 156.718 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6391,7 +6391,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 153.67 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6765,7 +6765,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 153.67 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6787,7 +6787,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 153.67 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -6809,7 +6809,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 153.67 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -6820,7 +6820,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 153.67 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -6924,7 +6924,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C107097"
+		(property "LCSC Part Number" "C161171"
 			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7298,7 +7298,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C1542"
+		(property "JLCPCB PART #" "C161171"
 			(at 156.21 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -7320,7 +7320,7 @@
 				)
 			)
 		)
-		(property "DPN" "490-14516-6-ND"
+		(property "DPN" "490-11152-6-ND"
 			(at 156.21 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -7353,7 +7353,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM155R71H683KE02D"
+		(property "MPN" "GCM155R71H682KA55D"
 			(at 156.21 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -7413,7 +7413,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 162.56 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,7 +7457,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 153.67 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7831,7 +7831,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 153.67 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7853,7 +7853,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 153.67 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -7875,7 +7875,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 153.67 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -7886,7 +7886,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 153.67 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -9211,7 +9211,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C107097"
+		(property "LCSC Part Number" "C161171"
 			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9585,7 +9585,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C1542"
+		(property "JLCPCB PART #" "C161171"
 			(at 156.21 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -9607,7 +9607,7 @@
 				)
 			)
 		)
-		(property "DPN" "490-14516-6-ND"
+		(property "DPN" "490-11152-6-ND"
 			(at 156.21 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -9640,7 +9640,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM155R71H683KE02D"
+		(property "MPN" "GCM155R71H682KA55D"
 			(at 156.21 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -17070,7 +17070,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
+		(property "LCSC Part Number" "C23631"
 			(at 212.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -17444,7 +17444,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" ""
+		(property "JLCPCB PART #" "C23631"
 			(at 212.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -17466,7 +17466,7 @@
 				)
 			)
 		)
-		(property "DPN" "709-VPDD202W102K1GV001EDKR-ND"
+		(property "DPN" "311-1487-6-ND"
 			(at 212.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -17488,7 +17488,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Johanson Dielectrics Inc."
+		(property "MANUFACTURER" "YAGEO"
 			(at 212.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -17499,7 +17499,7 @@
 				)
 			)
 		)
-		(property "MPN" "VPDD202W102K1GV001E"
+		(property "MPN" "CC1206KKX7RDBB102"
 			(at 212.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -19983,7 +19983,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9R"
 			(at 145.542 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20027,7 +20027,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C2930109"
+		(property "LCSC Part Number" "C87044"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20401,7 +20401,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" "C2906873"
+		(property "JLCPCB PART #" "C87044"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20423,7 +20423,7 @@
 				)
 			)
 		)
-		(property "DPN" "P49.9KLDKR-ND"
+		(property "DPN" "311-49.9LRDKR-ND"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20445,7 +20445,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Panasonic Industry"
+		(property "MANUFACTURER" "YAGEO"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20456,7 +20456,7 @@
 				)
 			)
 		)
-		(property "MPN" "ERJ-2RKF4992X"
+		(property "MPN" "RC0402FR-0749R9L"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)

@@ -6395,7 +6395,7 @@
 				)
 			)
 		)
-		(property "Value" "DRV8701ERGET"
+		(property "Value" "DRV8701ERGER"
 			(at 107.95 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6487,7 +6487,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DPN" "3314J-103EDKR-ND"
+		(property "DPN" "296-46292-6-ND"
 			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6509,7 +6509,7 @@
 				)
 			)
 		)
-		(property "MPN" "3314J-1-103E"
+		(property "MPN" "DRV8701ERGER"
 			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)

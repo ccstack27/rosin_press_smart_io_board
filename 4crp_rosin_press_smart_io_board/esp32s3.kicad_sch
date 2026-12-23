@@ -10062,7 +10062,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
+		(property "LCSC Part Number" "C23631"
 			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10436,7 +10436,7 @@
 				)
 			)
 		)
-		(property "JLCPCB PART #" ""
+		(property "JLCPCB PART #" "C23631"
 			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10458,7 +10458,7 @@
 				)
 			)
 		)
-		(property "DPN" "709-VPDD202W102K1GV001EDKR-ND"
+		(property "DPN" "311-1487-6-ND"
 			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10480,7 +10480,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Johanson Dielectrics Inc."
+		(property "MANUFACTURER" "YAGEO"
 			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10491,7 +10491,7 @@
 				)
 			)
 		)
-		(property "MPN" "VPDD202W102K1GV001E"
+		(property "MPN" "CC1206KKX7RDBB102"
 			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
