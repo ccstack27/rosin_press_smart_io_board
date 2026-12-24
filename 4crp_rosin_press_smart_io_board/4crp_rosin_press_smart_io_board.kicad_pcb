@@ -15694,7 +15694,7 @@
 				)
 			)
 		)
-		(property "DPN" "282837-3"
+		(property "DPN" "A113321-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50056,7 +50056,7 @@
 				)
 			)
 		)
-		(property "DPN" "282837-3"
+		(property "DPN" "A113321-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61694,7 +61694,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "1655-BAT54SDKR-ND"
+		(property "MANUFACTURER" "SMC Diode Solutions"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69483,7 +69483,7 @@
 				)
 			)
 		)
-		(property "DPN" "282837-3"
+		(property "DPN" "A113321-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

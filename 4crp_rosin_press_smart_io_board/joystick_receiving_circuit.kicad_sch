@@ -3364,7 +3364,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "1655-BAT54SDKR-ND"
+		(property "MANUFACTURER" "SMC Diode Solutions"
 			(at 200.66 88.9 90)
 			(hide yes)
 			(show_name no)
