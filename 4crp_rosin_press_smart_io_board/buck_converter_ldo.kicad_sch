@@ -3525,6 +3525,18 @@
 		)
 		(uuid "5bc6a2d8-7c62-4869-bb0b-69fc177edc6f")
 	)
+	(text "LDO should get power from +5V net"
+		(exclude_from_sim no)
+		(at 220.218 81.788 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "725506f6-eff9-4746-a528-721ee630c562")
+	)
 	(text "2A"
 		(exclude_from_sim no)
 		(at 109.474 84.836 0)

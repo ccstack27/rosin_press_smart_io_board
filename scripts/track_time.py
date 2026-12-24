@@ -1006,7 +1006,17 @@ def _render_pdf(model: dict, path: Path) -> None:
     headers, widths = ["Date", "Task", "Shift"], [12, 44, 17]
     table_rows = [[disp_date(e["date"]), e["task"], to_12h(disp_shift(e["start"], e["end"]))]
                   for e in model["entries"]]
+    bottom = 0.6 * inch
+
+    def room(needed):
+        # Start a new page when the next `needed` points would run off this one.
+        nonlocal y
+        if y - needed < bottom:
+            c.showPage()
+            y = H - mt
+
     for i, line in enumerate(ascii_table(headers, table_rows, widths)):
+        room(11)
         c.setFont("Courier-Bold" if i == 1 else "Courier", 9)
         c.drawString(ml, y, line); y -= 11
     y -= 0.15 * inch
@@ -1017,6 +1027,7 @@ def _render_pdf(model: dict, path: Path) -> None:
                      ("Evaluation date", model["eval_date"])):
         if not v:
             continue
+        room(12 * len(_wrap_text(v, 52)) if label == "Task Summary" else lh)
         c.setFont("Courier-Bold", 10); c.drawString(ml, y, label)
         c.setFont("Courier", 10)
         if label == "Task Summary":
